@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-12-22T11:06:40Z",
+  "repoUrl": "https://github.com/JDombriz/ai-news-radar",
+  "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
+  "latestDaily": "2026-12-22",
+  "latestWeekly": null,
+  "daily": [
+    {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "dateDisplay": "22 de diciembre de 2026",
+      "title": "AI & WIRED News Radar",
+      "path": "data/daily/2026-12-22.json",
+      "itemCount": 14,
+      "topTitle": "Anthropic Claude Opus 5.6 y Sonnet 5.6: nuevo techo en el Artificial Analysis Intelligence Index"
+    },
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "dateDisplay": "18 de diciembre de 2026",
+      "title": "AI & WIRED News Radar",
+      "path": "data/daily/2026-12-18.json",
+      "itemCount": 18,
+      "topTitle": "Mistral 5 Nano y Flash: modelos abiertos coentrenados con Nvidia que superan a Large 4"
+    }
+  ],
+  "weekly": []
+}

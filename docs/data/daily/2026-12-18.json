@@ -1,0 +1,709 @@
+{
+  "schemaVersion": "2.0",
+  "editionType": "daily",
+  "meta": {
+    "id": "2026-12-18",
+    "title": "AI & WIRED News Radar",
+    "subtitle": "Mistral 5 con pesos abiertos junto a Nvidia, las 270 hipótesis biológicas de Claude Conjectures y el pulso regulatorio sobre pesos abiertos (TRACE Act).",
+    "date": "2026-12-18",
+    "dateDisplay": "18 de diciembre de 2026",
+    "sourcesConfigured": [
+      "WIRED",
+      "DeepLearning.AI (The Batch)",
+      "VentureBeat AI",
+      "Ars Technica AI",
+      "The Verge AI",
+      "MIT Technology Review AI",
+      "Simon Willison’s Weblog",
+      "Ahead of AI (Sebastian Raschka)",
+      "Import AI (Jack Clark)",
+      "Hugging Face Blog y Daily Papers"
+    ],
+    "sourcesStatus": [
+      {
+        "name": "WIRED",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-17",
+        "note": "Muro de pago: noticia ampliada con anuncio oficial abierto de Anthropic y cobertura gratuita."
+      },
+      {
+        "name": "DeepLearning.AI (The Batch)",
+        "cadence": "weekly",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-18",
+        "note": "Nueva edición semanal publicada hoy."
+      },
+      {
+        "name": "VentureBeat AI",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 2,
+        "lastSeenDate": "2026-12-18",
+        "note": "Incluye nota marcada como Partner Content de Microsoft/NVIDIA."
+      },
+      {
+        "name": "Ars Technica AI",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 2,
+        "lastSeenDate": "2026-12-17"
+      },
+      {
+        "name": "The Verge AI",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 4,
+        "lastSeenDate": "2026-12-17",
+        "note": "Enlazado vía fuentes abiertas verificadas al estar la portada bloqueada para lectura directa."
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-18",
+        "note": "Muro de pago: investigación sobre metano contrastada en medios abiertos."
+      },
+      {
+        "name": "Simon Willison’s Weblog",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 2,
+        "lastSeenDate": "2026-12-18"
+      },
+      {
+        "name": "Ahead of AI (Sebastian Raschka)",
+        "cadence": "weekly",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-16",
+        "note": "Análisis técnico del blog del 16 dic (dentro de ventana semanal de 7 días)."
+      },
+      {
+        "name": "Import AI (Jack Clark)",
+        "cadence": "weekly",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "lastSeenDate": "2026-12-07",
+        "note": "Última edición pública verificada: Import AI #484 (7 de diciembre de 2026)."
+      },
+      {
+        "name": "Hugging Face Blog y Daily Papers",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 4,
+        "lastSeenDate": "2026-12-18"
+      }
+    ],
+    "topStoryIds": [
+      "n-01",
+      "n-06",
+      "n-11"
+    ]
+  },
+  "items": [
+    {
+      "id": "n-01",
+      "title": "Mistral 5 Nano y Flash: modelos abiertos coentrenados con Nvidia que superan a Large 4",
+      "source": "VentureBeat AI",
+      "coveredBy": [
+        "VentureBeat AI",
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Modelos y Lanzamientos",
+      "date": "2026-12-18",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Mistral AI lanzó las vistas previas de pesos abiertos Mistral 5 Flash (422,1B parámetros totales, 24,1B activos) y Mistral 5 Nano (95,2B totales, 6,7B activos), apodados familia NemoChonk y preentrenados junto a Nvidia mediante la Nemotron Coalition. Ambos admiten texto e imagen con ventana de 1M de tokens y tres niveles de razonamiento. Según las fichas en Hugging Face, Flash alcanza 40,4 en Artificial Analysis Intelligence Index frente a 40,6 de DeepSeek V4.1 Flash, mientras que Nano logra 35,7 y cabe en una sola GPU H100 o H200. La licencia MIT modificada permite uso comercial, exigiendo acuerdo separado para servicios alojados o empresas con ingresos anuales superiores a 1.000 M$.",
+      "whyItMatters": "Demuestra que el eje Europa-EE. UU. vuelve a competir en la frontera de pesos abiertos por eficiencia frente a DeepSeek, aunque la cláusula de ingresos reabre el debate sobre qué tan abierto es el licenciamiento.",
+      "tags": [
+        "Mistral 5",
+        "Nvidia",
+        "Pesos abiertos",
+        "MoE",
+        "DeepSeek"
+      ],
+      "openSources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship"
+        },
+        {
+          "name": "Hugging Face Model Card",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        }
+      ]
+    },
+    {
+      "id": "n-17",
+      "title": "Kimi K3.1 Pro frente a DeepSeek V4.1 Flash: inteligencia pura contra coste de inferencia",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "coveredBy": [
+        "Ahead of AI (Sebastian Raschka)"
+      ],
+      "url": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Modelos y Lanzamientos",
+      "date": "2026-12-16",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "En una comparativa basada en datos independientes de Artificial Analysis, Sebastian Raschka contrasta los dos pesos abiertos chinos más comentados: Kimi K3.1 Pro mantiene la delantera en inteligencia con 46,6 puntos frente a 40,6 de DeepSeek V4.1 Flash 1214 (que sube desde los 32,4 de su versión previa). Sin embargo, pese a emitir casi tres veces más tokens de salida por tarea (208k frente a 72k), DeepSeek reduce el coste a 0,86 $ por tarea frente a los 3,68 $ de Kimi. Raschka también señala la pista de hardware: DeepSeek afirma haber entrenado V4.1 Flash tanto en GPUs Nvidia como en chips Huawei Ascend.",
+      "whyItMatters": "A la hora de desplegar agentes a escala, el coste por tarea resuelta pesa tanto como la puntuación máxima en benchmarks de razonamiento.",
+      "tags": [
+        "DeepSeek",
+        "Kimi K3.1 Pro",
+        "Sebastian Raschka",
+        "Inferencia",
+        "Benchmarks"
+      ],
+      "openSources": [
+        {
+          "name": "daily.dev",
+          "url": "https://daily.dev/posts/kimi-wins-on-intelligence-deepseek-on-efficiency-okmfvvyi3"
+        }
+      ]
+    },
+    {
+      "id": "n-03",
+      "title": "Anthropic añade Claude Quick Write y traducción en vivo con voz en 60 idiomas",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Agentes y Producto",
+      "date": "2026-12-17",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Anthropic actualizó la aplicación de escritorio de Claude (Mac, Windows y Linux) con Quick Write en beta para planes personales: al mantener pulsada una tecla y hablar, Claude escribe texto pulido directamente en casi cualquier aplicación. Paralelamente, la app móvil incorpora traducción simultánea en conversaciones en tiempo real para suscriptores Pro y amplía el dictado y modo de voz de 23 a 60 idiomas, añadiendo además capacidad de disparar tareas y redactar correos desde voz. Las cuentas Team y Enterprise aún no reciben Quick Write.",
+      "whyItMatters": "Convierte a Claude en una capa de entrada por voz transversal al sistema operativo, compitiendo directamente con herramientas dedicadas de dictado y con la integración vocal de OpenAI.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Voz",
+        "Traducción en vivo"
+      ],
+      "openSources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/"
+        },
+        {
+          "name": "DataNorth AI",
+          "url": "https://datanorth.ai/news/claude-quick-write-dictation-any-app"
+        }
+      ]
+    },
+    {
+      "id": "n-04",
+      "title": "Meta lleva su agente Muse a las gafas Ray-Ban y Oakley Meta en beta en EE. UU.",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "url": "https://emergent.sh/news/meta-muse-agent-rolls-out-glasses-us-beta",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Agentes y Producto",
+      "date": "2026-12-17",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Meta inició el despliegue en beta en Estados Unidos de su agente conversacional Muse en seis modelos de gafas inteligentes, incluidos Ray-Ban Meta (Gen 2 y Gen 3), Ray-Ban Meta Audio, Oakley Meta HSTN y Oakley Meta Vanguard. Los usuarios pueden alternar entre Muse y Meta AI desde los ajustes, pero solo un asistente permanece activo cada vez. En esta fase inicial faltan funciones como Live AI, autocaptura, navegación y varias integraciones musicales, reflejando que la compañía prioriza una experiencia acotada para recopilar feedback.",
+      "whyItMatters": "Es una prueba temprana de hasta qué punto los usuarios aceptan un agente persistente en wearables antes de que ofrezca paridad funcional con el asistente clásico.",
+      "tags": [
+        "Meta",
+        "Muse",
+        "Gafas inteligentes",
+        "Agentes"
+      ],
+      "openSources": [
+        {
+          "name": "Metaverse Watcher",
+          "url": "https://www.metaversewatcher.io/meta-muse-ray-ban-meta-glasses-us-beta/"
+        }
+      ]
+    },
+    {
+      "id": "n-06",
+      "title": "Anthropic publica Claude Conjectures: 270 hipótesis biológicas y hasta 100 M$ en subvenciones",
+      "source": "WIRED",
+      "coveredBy": [
+        "WIRED",
+        "The Verge AI"
+      ],
+      "url": "https://www.anthropic.com/conjectures",
+      "urlSource": "official_open_alternative",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-17",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": true,
+      "summary": "Reportado por WIRED bajo suscripción («Anthropic Wants to Solve Biology. It Needs Scientists' Help»), Anthropic publicó oficialmente el catálogo abierto Claude Conjectures con 270 hipótesis biológicas filtradas a partir de 2,3 millones de pistas generadas por agentes Claude sobre datos públicos de ADN y proteínas. El trabajo —respaldado por un documento técnico de 53 páginas y la liberación del algoritmo VIA-align— incluye evidencia preliminar de laboratorio para cuatro casos (como una nueva familia de enzimas guiadas por ARN llamada FRIDGE). Anthropic ofrece hasta 100 M$ en total (120.000 $ en efectivo más 100.000 $ en créditos Claude por proyecto) para que laboratorios externos las prueben y publiquen incluso resultados negativos en seis meses.",
+      "whyItMatters": "Marca un giro de la IA científica hacia la generación masiva de hipótesis originales; el cuello de botella deja de ser proponer ideas y pasa a ser la validación experimental independiente.",
+      "tags": [
+        "Anthropic",
+        "Claude Conjectures",
+        "Biología",
+        "Ciencia con IA",
+        "WIRED"
+      ],
+      "openSources": [
+        {
+          "name": "Maccus Analysis",
+          "url": "https://maccus.fr/en/claude-conjectures/"
+        },
+        {
+          "name": "Meteora Web",
+          "url": "https://meteoraweb.com/en/news/claude-conjectures-anthropic-biology-ideas-100-million-grants"
+        }
+      ]
+    },
+    {
+      "id": "n-05",
+      "title": "AASIST4 baja en 4x la tasa de error en detección de deepfakes de voz y abre Speech Anti-Spoofing Arena",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.23279",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-18",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "El paper destacado hoy en Hugging Face Daily Papers presenta AASIST4, un detector de voz sintética evaluado en 15 benchmarks públicos y cinco adicionales (árabe, ruso y habla disártrica). Logra un EER combinado del 4,05%, cuatro veces inferior al mejor sistema abierto previo (16,3%), manteniéndose por debajo del 1% en diez pruebas. Tras entrenar más de 80 modelos, los autores concluyen que los datos de entrenamiento y el front-end acústico explican casi toda la mejora, liberando modelo, código, tres datasets (LRLspoof en 66 idiomas, EchoOfDysarthria y RuASD) y la clasificación abierta Speech Anti-Spoofing Arena.",
+      "whyItMatters": "Aporta una referencia reproducible y multilingüe clave para combatir fraudes de clonación vocal justo cuando los asistentes de voz se generalizan.",
+      "tags": [
+        "Deepfakes",
+        "Audio",
+        "Hugging Face",
+        "Benchmarks",
+        "AASIST4"
+      ],
+      "openSources": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.23279"
+        }
+      ]
+    },
+    {
+      "id": "n-16",
+      "title": "ESPA: un asistente personal local ejecuta modelos de 1,6T en portátil y 748B en móvil",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.29160",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-18",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Publicado en Hugging Face Daily Papers y arXiv, ESPA propone tres componentes para reducir el movimiento de datos en agentes locales: LUMI (caché jerárquica de expertos para inferencia bit-exacta que excede la memoria nativa), Log-Structured Context (reutilización incremental de contexto) y FusedSearch (recuperación acotada en una sola operación). Los autores reportan ejecutar un modelo de 1,6T parámetros en un portátil con GPU de 24 GB y uno de 748B en un teléfono con 12 GB, acelerando la decodificación hasta 15x frente a oMLX y reduciendo el primer token de seguimiento por debajo de 0,1 segundos.",
+      "whyItMatters": "Si estas técnicas se consolidan fuera del entorno académico, acercan asistentes personales verdaderamente grandes y privados al hardware doméstico sin depender de la nube.",
+      "tags": [
+        "On-Device",
+        "Inferencia",
+        "ESPA",
+        "Privacidad",
+        "Hugging Face"
+      ],
+      "openSources": [
+        {
+          "name": "arXiv 2612.29160",
+          "url": "https://arxiv.org/abs/2612.29160"
+        }
+      ]
+    },
+    {
+      "id": "n-18",
+      "title": "Recurva: un protocolo de bucles anidados para auditar la auto-mejora recursiva (RSI)",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.29132",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-18",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Recurva formaliza la auto-mejora recursiva (RSI) mediante capas de bucles anidados que separan estrictamente la retroalimentación visible para el método (X) de una evaluación sellada y oculta (Y), con registros inmutables y contabilidad jerárquica de recursos. Al instanciar el algoritmo Harness^2, los investigadores elevan la tasa de reproducción en CyberGym del 28,47% al 42,87%, pero no observan ganancias significativas en Harvey LAB ni generalización limpia fuera de la señal visible, demostrando el riesgo de sobreajuste en bucles autónomos.",
+      "whyItMatters": "Baja a tierra el debate sobre RSI con un marco experimental diagnosticable que distingue mejoras reales de simple sobreajuste a métricas internas.",
+      "tags": [
+        "RSI",
+        "Evaluación",
+        "Agentes",
+        "Hugging Face"
+      ],
+      "openSources": [
+        {
+          "name": "Hugging Face Papers",
+          "url": "https://huggingface.co/papers/2612.29132"
+        }
+      ]
+    },
+    {
+      "id": "n-02",
+      "title": "Hugging Face libera SmolSwarm (9B, Apache 2.0): 4 agentes autodestilados igualan a 16 base",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/blog/smolswarm",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Open-Source y Herramientas",
+      "date": "2026-12-17",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Hugging Face publicó SmolSwarm, una receta y un modelo abierto de 9B parámetros ajustado desde Qwen3.5-9B bajo licencia Apache 2.0 para que varias instancias colaboren sobre un tablón de mensajes compartido. Entrenado exclusivamente en matemáticas de competición, un equipo de 4 agentes SmolSwarm promedia un 76,0% en AoPS-400 (frente a 67,7% del modelo base) e iguala el rendimiento de 16 agentes sin entrenar (74,6%) usando aproximadamente 4,8 veces menos tokens de salida. La evaluación se limita a matemáticas, no a chat general ni programación.",
+      "whyItMatters": "Ofrece una vía práctica y abierta para exprimir sistemas multi-agente en modelos pequeños reduciendo drásticamente el consumo de tokens.",
+      "tags": [
+        "Hugging Face",
+        "SmolSwarm",
+        "Multi-agente",
+        "Apache 2.0",
+        "Open Source"
+      ],
+      "openSources": [
+        {
+          "name": "Minerka",
+          "url": "https://minerka.com/stories/huggingface-smolswarm-9b/"
+        }
+      ]
+    },
+    {
+      "id": "n-07",
+      "title": "Simon Willison actualiza llm-openai-via-codex 0.1a1 para usar tu suscripción de ChatGPT desde CLI",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Open-Source y Herramientas",
+      "date": "2026-12-18",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Simon Willison corrigió su plugin de terceros llm-openai-via-codex para restaurar la compatibilidad con las últimas versiones de la herramienta CLI llm. El complemento reutiliza el token de sesión de una suscripción existente de OpenAI Codex o ChatGPT (Plus, Pro o Business) para ejecutar modelos desde la terminal sin facturar por separado mediante una clave de API tradicional, respetando las cuotas de uso del plan mensual.",
+      "whyItMatters": "Simplifica los flujos de scripting y automatización local para desarrolladores que ya pagan una suscripción mensual y prefieren evitar doble facturación por token.",
+      "tags": [
+        "Simon Willison",
+        "OpenAI",
+        "CLI",
+        "Codex",
+        "Open Source"
+      ],
+      "openSources": [
+        {
+          "name": "GitHub (simonw/llm-openai-via-codex)",
+          "url": "https://github.com/simonw/llm-openai-via-codex"
+        }
+      ]
+    },
+    {
+      "id": "n-08",
+      "title": "Datasette Paper: documentos Markdown colaborativos con tablas y consultas SQL incrustadas",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Open-Source y Herramientas",
+      "date": "2026-12-17",
+      "impact": "Contexto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Dentro de la serie Datasette Advent (día 17), Alex Garcia y Simon Willison mostraron Datasette Paper, un plugin para editar documentos Markdown de forma colaborativa en tiempo real directamente dentro de Datasette. Permite pegar la URL de una tabla filtrada para incrustarla en el texto, usar comandos de barra diagonal para insertar consultas SQL en vivo y combinar widgets personalizados como mapas interactivos Leaflet.",
+      "whyItMatters": "Amplía el ecosistema open-source de análisis de datos local con una interfaz tipo cuaderno ligero que facilita informes auditables sin salir de SQLite.",
+      "tags": [
+        "Datasette",
+        "SQLite",
+        "Simon Willison",
+        "Open Source"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "n-09",
+      "title": "La presidenta de Signal advierte que los agentes de SO podrían acabar con la mensajería privada en 2 años",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "url": "https://aiweekly.co/alerts/signals-whittaker-warns-os-level-ai-agents-threaten-privacy",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2026-12-17",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "En una entrevista en el pódcast Decoder de The Verge con Nilay Patel, la presidenta de Signal, Meredith Whittaker, alertó de que los agentes de IA integrados a nivel de sistema operativo que exigen acceso a correos, calendarios y mensajes se comportan de forma muy similar al malware desde el punto de vista de la seguridad. Whittaker sostuvo que, si esta arquitectura se impone, apps cifradas extremo a extremo como Signal podrían dejar de ofrecer privacidad real en un plazo de uno o dos años.",
+      "whyItMatters": "Pone el foco en la tensión estructural entre agentes con contexto total del dispositivo y las garantías del cifrado extremo a extremo.",
+      "tags": [
+        "Signal",
+        "Privacidad",
+        "Agentes",
+        "Seguridad",
+        "Cifrado"
+      ],
+      "openSources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-18"
+        },
+        {
+          "name": "Geo TV",
+          "url": "https://www.geo.tv/latest/695637-ai-could-end-private-messaging-within-two-years-warns-signal-chief-should-whatsapp-users-worry"
+        }
+      ]
+    },
+    {
+      "id": "n-11",
+      "title": "The Batch: la propuesta TRACE Act en EE. UU. y la carta abierta de más de 1.580 líderes por los pesos abiertos",
+      "source": "DeepLearning.AI (The Batch)",
+      "coveredBy": [
+        "DeepLearning.AI (The Batch)"
+      ],
+      "url": "https://www.deeplearning.ai/the-batch/tag/dec-18-2026",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2026-12-18",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "La edición semanal de The Batch del 18 de diciembre destaca la amenaza regulatoria sobre el movimiento open-weight: el proyecto bipartidista TRACE Act obligaría a plataformas como GitHub o Hugging Face a recopilar datos de identidad (KYC) de quienes descarguen o publiquen determinados modelos extranjeros. En paralelo, la Open Intelligence Foundation impulsó una carta abierta firmada por más de 1.580 personas —incluidos Yann LeCun, Jeff Dean, Andrew Ng y Clément Delangue— pidiendo al Congreso rechazar la verificación obligatoria por atentar contra la investigación anónima y la privacidad.",
+      "whyItMatters": "Define si la descarga de modelos abiertos seguirá siendo un bien público anónimo similar a leer un paper científico o quedará sometida a controles de identidad centralizados.",
+      "tags": [
+        "TRACE Act",
+        "Pesos abiertos",
+        "Regulación",
+        "The Batch",
+        "Andrew Ng"
+      ],
+      "openSources": [
+        {
+          "name": "Open Intelligence Foundation",
+          "url": "https://openintelligence.foundation/protect-open-models/"
+        },
+        {
+          "name": "Zeniteq",
+          "url": "https://www.zeniteq.com/news/open-letter-urges-congress-to-drop-ai-model-id-checks-3arwna"
+        }
+      ]
+    },
+    {
+      "id": "n-10",
+      "title": "Google pacta 1.000 M$ con la FTC por Gemini para menores y permitirá desactivar IA en Search escolar",
+      "source": "Ars Technica AI",
+      "coveredBy": [
+        "Ars Technica AI",
+        "The Verge AI"
+      ],
+      "url": "https://emergent.sh/news/google-settles-ftc-gemini-kids-fine",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2026-12-16",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Google acordó pagar 1.000 millones de dólares para cerrar una investigación de la FTC sobre el despliegue de Gemini para menores de 13 años y el cumplimiento de la ley COPPA. El pacto obliga a eliminar datos personales de menores recopilados sin consentimiento parental salvo gestión escolar autorizada, y establece un programa formal de cumplimiento. Además, Google anunció que escuelas y padres (vía Family Link) podrán activar una versión de Search sin IA generativa, manteniendo Gemini desactivado por defecto en entornos escolares.",
+      "whyItMatters": "Fija un precedente multimillonario sobre cómo deben desplegarse asistentes generativos en entornos educativos y abre la puerta a controles explícitos de exclusión en búsquedas.",
+      "tags": [
+        "Google",
+        "FTC",
+        "COPPA",
+        "Educación",
+        "Privacidad"
+      ],
+      "openSources": [
+        {
+          "name": "Newscord",
+          "url": "https://newscord.org/article/google-agrees-to-1-billion-ftc-settlement-lets-schools-disable-search-ai--Story_20261216_Googlewillletschoolsfdd8f768"
+        }
+      ]
+    },
+    {
+      "id": "n-15",
+      "title": "El Comité Bancario del Senado de EE. UU. pide testimonio público a la junta de Nvidia por desvío de chips",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2026-12-17",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Los senadores Tim Scott y Elizabeth Warren solicitaron formalmente que el presidente del consejo de Nvidia, Harvey Jones, su asesor jurídico principal Tim Teter y tres consejeros comparezcan en audiencia pública en enero de 2027, bajo amenaza de citación judicial (subpoena) si rechazan acudir voluntariamente. La investigación bipartidista analiza la supervisión de las exportaciones de chips de IA ante el presunto desvío hacia China a través de la empresa de nube Megaspeed, con sede en Singapur.",
+      "whyItMatters": "Escala el escrutinio legislativo sobre la gobernanza de las cadenas de suministro de GPUs, un riesgo regulatorio directo para la disponibilidad global de cómputo.",
+      "tags": [
+        "Nvidia",
+        "Controles de exportación",
+        "Senado EE. UU.",
+        "China",
+        "Regulación"
+      ],
+      "openSources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/senate-banking-nvidia-board-subpoena-chip-smuggling-121726"
+        }
+      ]
+    },
+    {
+      "id": "n-12",
+      "title": "OpenAI retrasa su primer altavoz inteligente de IA al menos hasta marzo o abril de 2027",
+      "source": "Ars Technica AI",
+      "coveredBy": [
+        "Ars Technica AI"
+      ],
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Hardware y Negocio",
+      "date": "2026-12-17",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Según informó The Information en un reporte recogido por Ars Technica, OpenAI volvió a posponer el lanzamiento de su altavoz inteligente sin pantalla (descrito como un dispositivo en torno a 300 $ con piezas móviles) al menos hasta marzo o abril de 2027. El aplazamiento coincide con deliberaciones internas sobre si orientar parte de la propuesta del hardware hacia casos de uso empresariales más allá del hogar.",
+      "whyItMatters": "Evidencia lo complejo que sigue siendo convertir modelos de frontera en hardware de consumo atractivo con un caso de negocio claro.",
+      "tags": [
+        "OpenAI",
+        "Hardware",
+        "Altavoz IA",
+        "Ars Technica"
+      ],
+      "openSources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/openai-smart-speaker-reportedly-delayed-as-business-use-is-weighed/"
+        },
+        {
+          "name": "ZDNET",
+          "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/"
+        }
+      ]
+    },
+    {
+      "id": "n-13",
+      "title": "Microsoft y NVIDIA amplían en Azure el acceso a sistemas Vera Rubin NVL72 y Nemotron 3.5 en Foundry",
+      "source": "VentureBeat AI",
+      "coveredBy": [
+        "VentureBeat AI"
+      ],
+      "url": "https://venturebeat.com/infrastructure/microsoft-and-nvidia-are-redefining-where-ai-runs",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Hardware y Negocio",
+      "date": "2026-12-17",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "En el marco de Microsoft Ignite 2026 (nota editorial patrocinada en VentureBeat), Microsoft y NVIDIA detallaron máquinas virtuales de Azure con racks NVIDIA Vera Rubin NVL72, nuevas opciones para desplegar agentes en local (Azure Local con GPUs RTX PRO 6000 Blackwell, Jetson Thor y Orin) y soporte ampliado para modelos abiertos Nemotron 3.5 y pesos personalizados en Microsoft Foundry.",
+      "whyItMatters": "Refuerza la tendencia corporativa hacia despliegues híbridos nube-local que permiten conservar control de datos y cambiar de modelo sin reescribir la pila.",
+      "tags": [
+        "Microsoft",
+        "Nvidia",
+        "Vera Rubin",
+        "Azure",
+        "Infraestructura"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "n-14",
+      "title": "MIT Technology Review cuantifica la huella de metano de los centros de datos de IA fuera de red",
+      "source": "MIT Technology Review AI",
+      "coveredBy": [
+        "MIT Technology Review AI"
+      ],
+      "url": "https://shattered.io/data-center-methane-math-2-8-percent-slip-380-million-tons-dec-18/",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Hardware y Negocio",
+      "date": "2026-12-18",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": true,
+      "summary": "Una investigación de MIT Technology Review publicada hoy (bajo muro de pago) cuantifica la brecha entre los compromisos de energía limpia de las grandes tecnológicas y el auge real de más de un centenar de propuestas de centros de datos de IA alimentados con generadores de gas fuera de red eléctrica (off-grid). Los resúmenes abiertos destacan el impacto climático de las fugas de metano en estas instalaciones exprés y subrayan que optar por fuentes contaminantes responde a decisiones tempranas de compra para acelerar plazos.",
+      "whyItMatters": "El cuello de botella energético está empujando la infraestructura de IA hacia gas aislado de la red, poniendo en tensión tanto los objetivos ESG como la regulación ambiental futura.",
+      "tags": [
+        "Centros de datos",
+        "Energía",
+        "Metano",
+        "MIT Technology Review",
+        "Infraestructura"
+      ],
+      "openSources": [
+        {
+          "name": "Orhan's Morning Brief",
+          "url": "https://buttondown.com/orhan/archive/orhans-morning-brief-december-18-2026/"
+        },
+        {
+          "name": "Winzheng Summary",
+          "url": "https://www.winzheng.com/en/article/data-center-methane-emissions-ai-boom"
+        }
+      ]
+    }
+  ]
+}
