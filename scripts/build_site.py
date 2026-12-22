@@ -47,7 +47,12 @@ def _truncate(text: str, max_len: int) -> str:
     cleaned = " ".join(str(text or "").split())
     if len(cleaned) <= max_len:
         return cleaned
-    return cleaned[: max_len - 1].rstrip(" ,;:") + "…"
+    cut = cleaned[: max_len - 1]
+    if max_len - 1 < len(cleaned) and not cleaned[max_len - 1].isspace():
+        last_space = cut.rfind(" ")
+        if last_space >= max_len // 2:
+            cut = cut[:last_space]
+    return cut.rstrip(" ,;:.…-—") + "…"
 
 
 def _format_spanish_range(start_d: dt.date, end_d: dt.date, week_num: int) -> str:
@@ -284,7 +289,21 @@ def build_trends(daily_dir: Path, out_path: Path) -> int:
             "inLatest": tag in latest_tags,
             "isNewInLatest": (tag in latest_tags) and (tag not in prev_tags) and bool(prev_tags),
         }
-        for tag, count in tag_totals.most_common(18)
+        for tag, count in tag_totals.most_common(12)
+    ]
+
+    emerging_tags = [
+        {
+            "tag": tag,
+            "count": tag_totals[tag],
+            "editionsCount": 1,
+            "inLatest": True,
+            "isNewInLatest": True,
+        }
+        for tag in sorted(
+            (tg for tg in latest_tags if tg not in prev_tags and bool(prev_tags)),
+            key=lambda tg: (-tag_totals[tg], tg.lower()),
+        )[:8]
     ]
 
     payload = {
@@ -295,6 +314,7 @@ def build_trends(daily_dir: Path, out_path: Path) -> int:
         "categoryTotals": dict(category_totals.most_common()),
         "sourceTotals": dict(source_totals.most_common()),
         "topTags": top_tags,
+        "emergingTags": emerging_tags,
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -510,11 +530,16 @@ def cmd_build_weekly(
         sample_titles = "; ".join(_truncate(it.get("title", ""), 68) for it in cat_items[:2])
         cat_tags = Counter(tg for it in cat_items for tg in (it.get("tags") or []))
         top_t = ", ".join(t for t, _ in cat_tags.most_common(3))
+        lead_clause = f", liderado por: {sample_titles}" if sample_titles else ""
+        if lead_clause and not lead_clause.endswith(("…", ".")):
+            lead_clause += "."
+        elif not lead_clause:
+            lead_clause = "."
         dominant_trends.append({
             "title": f"{cat_name} ({cat_cnt} noticias)",
             "summary": (
                 f"Concentró el eje de la semana alrededor de {top_t or 'múltiples frentes'}"
-                + (f", liderado por: {sample_titles}." if sample_titles else ".")
+                f"{lead_clause}"
             ),
         })
     while len(dominant_trends) < 3:
@@ -544,7 +569,7 @@ def cmd_build_weekly(
         "editionType": "weekly",
         "meta": {
             "id": edition_id,
-            "title": "AI & WIRED News Radar — Síntesis Semanal",
+            "title": "AI & WIRED News Radar",
             "subtitle": subtitle,
             "date": end_str,
             "dateDisplay": _format_spanish_range(start_date, end_date, week_num),

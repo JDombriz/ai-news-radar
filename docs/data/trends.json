@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:18:27Z",
+  "updatedAt": "2026-12-22T12:35:34Z",
   "editionsCount": 2,
   "totalItems": 32,
   "dailyVolume": [
@@ -135,48 +135,64 @@
       "editionsCount": 1,
       "inLatest": false,
       "isNewInLatest": false
-    },
+    }
+  ],
+  "emergingTags": [
     {
-      "tag": "Sebastian Raschka",
-      "count": 2,
-      "editionsCount": 2,
-      "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Inferencia",
+      "tag": "Open Weights",
       "count": 2,
       "editionsCount": 1,
-      "inLatest": false,
-      "isNewInLatest": false
+      "inLatest": true,
+      "isNewInLatest": true
     },
     {
-      "tag": "Meta",
-      "count": 2,
-      "editionsCount": 2,
+      "tag": "Agentic Breakout",
+      "count": 1,
+      "editionsCount": 1,
       "inLatest": true,
-      "isNewInLatest": false
+      "isNewInLatest": true
     },
     {
-      "tag": "WIRED",
-      "count": 2,
-      "editionsCount": 2,
+      "tag": "Agentic Commerce",
+      "count": 1,
+      "editionsCount": 1,
       "inLatest": true,
-      "isNewInLatest": false
+      "isNewInLatest": true
     },
     {
-      "tag": "Datasette",
-      "count": 2,
-      "editionsCount": 2,
+      "tag": "Ahead of AI",
+      "count": 1,
+      "editionsCount": 1,
       "inLatest": true,
-      "isNewInLatest": false
+      "isNewInLatest": true
     },
     {
-      "tag": "SQLite",
-      "count": 2,
-      "editionsCount": 2,
+      "tag": "AI Governance",
+      "count": 1,
+      "editionsCount": 1,
       "inLatest": true,
-      "isNewInLatest": false
+      "isNewInLatest": true
+    },
+    {
+      "tag": "AI Infrastructure",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "AI Policy",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "AI Safety",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
     }
   ]
 }

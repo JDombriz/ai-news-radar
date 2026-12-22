@@ -94,6 +94,17 @@ class TestBuildSite(unittest.TestCase):
             self.assertEqual(trends["editionsCount"], 2)
             self.assertEqual(trends["totalItems"], 32)
             self.assertTrue(len(trends["topTags"]) > 0)
+            self.assertTrue(len(trends["emergingTags"]) > 0)
+            self.assertTrue(all(tg["isNewInLatest"] for tg in trends["emergingTags"]))
+
+    def test_truncate_respects_word_boundaries(self) -> None:
+        sample = "Anthropic Claude Opus 5.6 y Sonnet 5.6: nuevo techo en el Artificial Analysis Intelligence Index"
+        out = build_site._truncate(sample, 68)
+        self.assertTrue(out.endswith("…"))
+        self.assertNotIn("….", out)
+        # Ensure we didn't slice mid-word (last token before … must appear verbatim in sample)
+        last_word = out[:-1].split()[-1]
+        self.assertIn(last_word, sample.split())
 
     def test_build_weekly_produces_valid_schema(self) -> None:
         with tempfile.TemporaryDirectory() as td:
@@ -109,6 +120,9 @@ class TestBuildSite(unittest.TestCase):
             self.assertEqual(rc, 0)
             payload = json.loads(out_file.read_text(encoding="utf-8"))
             self.assertEqual(payload["editionType"], "weekly")
+            self.assertEqual(payload["meta"]["title"], "AI & WIRED News Radar")
+            for trend in payload["meta"]["weeklyHighlights"]["dominantTrends"]:
+                self.assertNotIn("….", trend["summary"])
             self.assertLessEqual(len(payload["items"]), 12)
             errs = validate_digest.validate_digest(payload)
             self.assertEqual(errs, [], errs)

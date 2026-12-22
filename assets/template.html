@@ -2697,6 +2697,208 @@
       }
     }
 
+
+    /* === ITERATION 2 POLISH === */
+    #search-input::-webkit-search-cancel-button,
+    #search-input::-webkit-search-decoration {
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .history-nav-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    @media (max-width: 639px) {
+      .history-group {
+        width: 100%;
+      }
+      .history-nav-wrap {
+        width: 100%;
+      }
+      .history-nav-wrap #edition-select {
+        flex: 1 1 auto;
+        min-width: 0;
+        max-width: calc(100% - 72px);
+      }
+      .masthead-id {
+        display: grid;
+        grid-template-columns: 50px minmax(0, 1fr);
+        column-gap: 12px;
+        row-gap: 8px;
+        align-items: center;
+      }
+      .masthead-copy {
+        display: contents;
+      }
+      .masthead-emblem-btn {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        align-self: start;
+      }
+      .kicker-meta {
+        grid-column: 2;
+        grid-row: 1;
+        margin-bottom: 0;
+      }
+      #digest-title {
+        grid-column: 2;
+        grid-row: 2;
+        font-size: 24px;
+      }
+      #digest-subtitle {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        margin-top: 2px;
+      }
+    }
+
+    .filters-box {
+      padding: 14px 16px;
+    }
+
+    .tabs-strip {
+      gap: 5px;
+    }
+
+    .tab-btn {
+      padding: 5px 10px;
+      font-size: 11.5px;
+      gap: 5px;
+    }
+
+    .top3-foot-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .top3-mini-btn {
+      width: 26px;
+      height: 26px;
+      padding: 0;
+      border-radius: 6px;
+      border: 1px solid var(--card-border);
+      background: transparent;
+      color: var(--muted-foreground);
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.13s ease, background 0.13s ease, color 0.13s ease;
+    }
+
+    .top3-mini-btn:hover {
+      border-color: var(--border);
+      background: var(--content);
+      color: var(--foreground);
+    }
+
+    .top3-mini-btn.fav-active {
+      border-color: color-mix(in srgb, var(--warning) 55%, transparent);
+      background: color-mix(in srgb, var(--warning) 14%, var(--card));
+      color: var(--warning);
+    }
+
+    .top3-mini-btn.read-active {
+      border-color: color-mix(in srgb, var(--success) 48%, transparent);
+      background: color-mix(in srgb, var(--success) 12%, var(--card));
+      color: var(--success);
+    }
+
+    .cat-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--card-border);
+      font-size: 11.5px;
+      color: var(--muted-foreground);
+    }
+
+    .cat-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .cat-legend-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .emerging-block {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--card-border);
+    }
+
+    .cross-chip-uptime {
+      border-color: color-mix(in srgb, #2DD4BF 42%, transparent);
+      color: #5EEAD4;
+      background: color-mix(in srgb, #2DD4BF 9%, var(--card));
+    }
+
+    html.standalone-light .cross-chip-uptime {
+      border-color: rgba(15, 118, 110, 0.32);
+      color: #0F766E;
+      background: rgba(15, 118, 110, 0.08);
+    }
+
+    mark.search-hl {
+      background: color-mix(in srgb, #DDFF55 34%, transparent);
+      color: inherit;
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    html.standalone-light mark.search-hl {
+      background: rgba(221, 255, 85, 0.62);
+      color: #001C2B;
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 20px;
+      bottom: 22px;
+      z-index: 50;
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--foreground);
+      font-size: 16px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--surface-shadow, 0 8px 20px rgba(0, 12, 20, 0.3));
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+    }
+
+    .back-to-top:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: var(--secondary);
+    }
+
+    @media print {
+      .back-to-top,
+      .top3-foot-actions {
+        display: none !important;
+      }
+    }
   </style>
 </head>
 <body data-mode="artifact">
@@ -2724,7 +2926,7 @@
         </div>
         <a class="suite-repo-link" href="https://github.com/JDombriz/ai-news-radar" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         <button id="btn-theme-toggle" type="button" class="theme-btn hidden" aria-label="Cambiar tema">
-          ☀️ Claro
+          ☀ Claro
         </button>
       </div>
     </div>
@@ -2812,9 +3014,11 @@
             <button id="btn-mode-daily" type="button" class="active" data-i18n="tab_daily">Diarias</button>
             <button id="btn-mode-weekly" type="button" data-i18n="tab_weekly">Semanales</button>
           </div>
-          <button id="btn-prev-edition" type="button" class="history-nav-btn" title="Edición anterior" aria-label="Edición anterior">←</button>
-          <select id="edition-select" class="control" aria-label="Seleccionar edición"></select>
-          <button id="btn-next-edition" type="button" class="history-nav-btn" title="Edición siguiente" aria-label="Edición siguiente">→</button>
+          <div class="history-nav-wrap">
+            <button id="btn-prev-edition" type="button" class="history-nav-btn" title="Edición anterior" aria-label="Edición anterior">←</button>
+            <select id="edition-select" class="control" aria-label="Seleccionar edición"></select>
+            <button id="btn-next-edition" type="button" class="history-nav-btn" title="Edición siguiente" aria-label="Edición siguiente">→</button>
+          </div>
         </div>
         <div id="history-meta" class="mono-note"></div>
       </div>
@@ -2907,8 +3111,12 @@
             <span id="trends-note" class="section-note">Cargando tendencias…</span>
           </div>
           <div id="trends-bars" class="trends-bars"></div>
-          <div class="mono-note" style="margin-bottom:8px;font-weight:700;" data-i18n="trends_entities_label">Entidades recurrentes y emergentes</div>
+          <div class="mono-note" style="margin-bottom:8px;font-weight:700;" data-i18n="trends_entities_label">Entidades recurrentes</div>
           <div id="trends-tags" class="tag-cloud"></div>
+          <div id="trends-emerging-wrap" class="emerging-block hidden">
+            <div class="mono-note" style="margin-bottom:8px;font-weight:700;" data-i18n="trends_emerging_label">Nuevas en la última edición</div>
+            <div id="trends-emerging" class="tag-cloud"></div>
+          </div>
         </section>
       </div>
     </div>
@@ -3124,6 +3332,7 @@
     </div>
   </div>
 
+  <button id="btn-back-to-top" type="button" class="back-to-top hidden" aria-label="Volver arriba" title="Volver arriba">↑</button>
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
   <script>
@@ -3184,7 +3393,8 @@
           tag_cloud_title: "Top temas y entidades",
           tag_cloud_note: "Los 15 más frecuentes · clic para filtrar",
           trends_title: "Pulso histórico entre ediciones",
-          trends_entities_label: "Entidades recurrentes y emergentes",
+          trends_entities_label: "Entidades recurrentes",
+          trends_emerging_label: "Nuevas en la última edición",
           scope_current: "Esta edición",
           scope_archive: "Todo el archivo",
           search_placeholder: "Buscar por titular, resumen, entidad o fuente…",
@@ -3256,6 +3466,7 @@
           update_lbl: "Actualización:",
           paywall_badge: "Pago · ampliado",
           copied_toast: "Copiado al portapapeles",
+          copied_btn: "✓ Copiado",
           link_copied_toast: "Enlace directo copiado",
           empty_title: "No hay noticias que coincidan con los filtros",
           empty_sub: "Ajusta la búsqueda o restablece los filtros para volver a ver toda la edición.",
@@ -3268,8 +3479,8 @@
           briefing_btn: "Briefing ↗",
           favs_btn_prefix: "★ Favoritas",
           data_btn: "Datos ▾",
-          theme_light: "☀️ Claro",
-          theme_dark: "🌙 Oscuro",
+          theme_light: "☀ Claro",
+          theme_dark: "☾ Oscuro",
           filters_open: "Filtros ▴",
           filters_closed: "Filtros ▾",
           results_showing: "Mostrando",
@@ -3305,7 +3516,8 @@
           tag_cloud_title: "Top topics & entities",
           tag_cloud_note: "Top 15 most frequent · click to filter",
           trends_title: "Cross-edition historical pulse",
-          trends_entities_label: "Recurring & emerging entities",
+          trends_entities_label: "Recurring entities",
+          trends_emerging_label: "Emerging in latest edition",
           scope_current: "This edition",
           scope_archive: "Full archive",
           search_placeholder: "Search headline, summary, entity, or source…",
@@ -3377,6 +3589,7 @@
           update_lbl: "Update:",
           paywall_badge: "Paywall · expanded",
           copied_toast: "Copied to clipboard",
+          copied_btn: "✓ Copied",
           link_copied_toast: "Direct link copied",
           empty_title: "No stories match these filters",
           empty_sub: "Adjust the query or reset filters to view the full edition again.",
@@ -3389,8 +3602,8 @@
           briefing_btn: "Briefing ↗",
           favs_btn_prefix: "★ Starred",
           data_btn: "Data ▾",
-          theme_light: "☀️ Light",
-          theme_dark: "🌙 Dark",
+          theme_light: "☀ Light",
+          theme_dark: "☾ Dark",
           filters_open: "Filters ▴",
           filters_closed: "Filters ▾",
           results_showing: "Showing",
@@ -3443,6 +3656,32 @@
         return appState.lang === "en" ? (CAT_EN_MAP[name] || name) : name;
       }
 
+      function impactLabel(impact) {
+        if (appState.lang !== "en") return impact;
+        if (impact === "Alto") return "High";
+        if (impact === "Medio") return "Medium";
+        if (impact === "Contexto") return "Context";
+        return impact;
+      }
+
+      function highlightText(raw) {
+        const escaped = escapeHtml(raw);
+        const q = (appState.searchQuery || "").trim();
+        if (q.length < 2) return escaped;
+        const safeQ = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        try {
+          return escaped.replace(new RegExp(`(${safeQ})`, "gi"), '<mark class="search-hl">$1</mark>');
+        } catch (_err) {
+          return escaped;
+        }
+      }
+
+      function renderCategoryLegendHtml() {
+        return `<div class="cat-legend" aria-label="Leyenda de categorías">${CATEGORIES.map((c) =>
+          `<span class="cat-legend-item"><span class="cat-legend-dot" style="background:${c.colorVar};"></span>${escapeHtml(catLabel(c.name))}</span>`
+        ).join("")}</div>`;
+      }
+
       function loadLang() {
         try {
           const saved = localStorage.getItem(STORAGE_KEY_SUITE_LANG);
@@ -3458,6 +3697,7 @@
           localStorage.setItem(STORAGE_KEY_SUITE_LANG, appState.lang);
         } catch (_err) {}
         applyStaticI18n();
+        renderHistoryBar();
         if (appState.currentData) renderAll();
       }
 
@@ -3603,6 +3843,7 @@
         saveUserMarks();
         updateFavCount();
         updateReadProgress();
+        renderHighlights();
         renderNews();
       }
 
@@ -3621,6 +3862,7 @@
         });
         saveUserMarks();
         updateReadProgress();
+        renderHighlights();
         renderNews();
       }
 
@@ -3983,7 +4225,7 @@
               </div>
               <p style="margin:0;font-size:14px;line-height:1.65;color:var(--foreground);">${escapeHtml(wh.executiveSummary || "")}</p>
               ${trendsHtml ? `<div class="trends-grid">${trendsHtml}</div>` : ""}
-              ${evoHtml ? `<div class="evo-chart"><div class="mono-note" style="font-weight:700;">${escapeHtml(tr("weekly_evo"))}</div>${evoHtml}</div>` : ""}
+              ${evoHtml ? `<div class="evo-chart"><div class="mono-note" style="font-weight:700;">${escapeHtml(tr("weekly_evo"))}</div>${evoHtml}${renderCategoryLegendHtml()}</div>` : ""}
             </div>
           `;
           section.classList.remove("hidden");
@@ -4017,7 +4259,7 @@
                 <div class="top3-meta">
                   <span class="top3-rank">${rankLabel}</span>
                   <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center;">
-                    <span class="badge ${impactClass}">${escapeHtml(item.impact)}</span>
+                    <span class="badge ${impactClass}">${escapeHtml(impactLabel(item.impact))}</span>
                     <span class="badge"><span class="group-dot" style="width:7px;height:7px;background:${dotColor};"></span>${escapeHtml(item.source)}</span>
                   </div>
                 </div>
@@ -4027,7 +4269,18 @@
               </div>
               <div class="top3-foot">
                 <span>${coverageText}</span>
-                ${href ? `<a class="top3-lead-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(isLead ? tr("read_lead") : tr("read_article"))}</a>` : ""}
+                <div class="top3-foot-actions">
+                  ${(() => {
+                    const mk = getMark(item);
+                    const k = itemKey(item);
+                    return `
+                      <button type="button" class="top3-mini-btn ${mk.fav ? "fav-active" : ""}" data-action="toggle-fav" data-key="${escapeHtml(k)}" title="${escapeHtml(mk.fav ? tr("saved_fav") : tr("save_fav"))}" aria-label="${escapeHtml(mk.fav ? tr("saved_fav") : tr("save_fav"))}">${mk.fav ? "★" : "☆"}</button>
+                      <button type="button" class="top3-mini-btn ${mk.read ? "read-active" : ""}" data-action="toggle-read" data-key="${escapeHtml(k)}" title="${escapeHtml(mk.read ? tr("marked_read") : tr("mark_read"))}" aria-label="${escapeHtml(mk.read ? tr("marked_read") : tr("mark_read"))}">✓</button>
+                      <button type="button" class="top3-mini-btn" data-action="scroll-to-story" data-item-id="${escapeHtml(item.id)}" title="${appState.lang === "en" ? "Jump to card" : "Ir a la ficha"}" aria-label="Ir a la ficha">↓</button>
+                    `;
+                  })()}
+                  ${href ? `<a class="top3-lead-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(isLead ? tr("read_lead") : tr("read_article"))}</a>` : ""}
+                </div>
               </div>
             </article>
           `;
@@ -4243,10 +4496,26 @@
         }).join("");
 
         const tags = Array.isArray(td.topTags) ? td.topTags : [];
-        document.getElementById("trends-tags").innerHTML = tags.map((tg) => {
-          const badge = tg.isNewInLatest ? `<span class="tag-emerging">${escapeHtml(tr("emerging_tag"))}</span>` : "";
-          return `<button type="button" class="tag-btn" data-action="archive-tag" data-tag="${escapeHtml(tg.tag)}">${escapeHtml(tg.tag)} · ${tg.count}${badge}</button>`;
-        }).join("");
+        const barsEl = document.getElementById("trends-bars");
+        if (barsEl && vol.length) {
+          barsEl.insertAdjacentHTML("beforeend", renderCategoryLegendHtml());
+        }
+        document.getElementById("trends-tags").innerHTML = tags.map((tg) =>
+          `<button type="button" class="tag-btn" data-action="archive-tag" data-tag="${escapeHtml(tg.tag)}">${escapeHtml(tg.tag)} · ${tg.count}</button>`
+        ).join("");
+        const emWrap = document.getElementById("trends-emerging-wrap");
+        const emEl = document.getElementById("trends-emerging");
+        const emTags = Array.isArray(td.emergingTags) ? td.emergingTags : [];
+        if (emWrap && emEl) {
+          if (emTags.length > 0) {
+            emEl.innerHTML = emTags.map((tg) =>
+              `<button type="button" class="tag-btn" data-action="archive-tag" data-tag="${escapeHtml(tg.tag)}">${escapeHtml(tg.tag)} · ${tg.count}<span class="tag-emerging">${escapeHtml(tr("emerging_tag"))}</span></button>`
+            ).join("");
+            emWrap.classList.remove("hidden");
+          } else {
+            emWrap.classList.add("hidden");
+          }
+        }
       }
 
       async function ensureSearchIndexLoaded() {
@@ -4282,7 +4551,9 @@
       }
 
       function renderCategoryTabs() {
-        const items = appState.currentData.items;
+        const items = (appState.searchScope === "archive" && appState.searchIndexData && Array.isArray(appState.searchIndexData.items))
+          ? appState.searchIndexData.items
+          : appState.currentData.items;
         const tabs = document.getElementById("category-tabs");
         const defs = [{ name: "all", label: tr("all_cats"), count: items.length }]
           .concat(CATEGORIES.map((c) => ({
@@ -4396,7 +4667,12 @@
           return true;
         });
 
-        document.getElementById("results-count").textContent = `${matches.length} ${tr("archive_showing")} (${appState.searchIndexData.editionsCount} ${appState.lang === "en" ? "editions" : "ediciones"})`;
+        const edN = appState.searchIndexData.editionsCount;
+        const edWord = appState.lang === "en" ? (edN === 1 ? "edition" : "editions") : (edN === 1 ? "edición" : "ediciones");
+        const matchWord = appState.lang === "en"
+          ? (matches.length === 1 ? "match across full archive" : "matches across full archive")
+          : (matches.length === 1 ? "coincidencia en todo el archivo" : "coincidencias en todo el archivo");
+        document.getElementById("results-count").textContent = `${matches.length} ${matchWord} (${edN} ${edWord})`;
 
         if (matches.length === 0) {
           container.innerHTML = `
@@ -4423,14 +4699,14 @@
                   <div class="archive-card-head">
                     <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
                       <span class="archive-edition-pill">${escapeHtml(item.editionId)}</span>
-                      <span class="badge ${impactClass}">${escapeHtml(item.impact)}</span>
+                      <span class="badge ${impactClass}">${escapeHtml(impactLabel(item.impact))}</span>
                       <span class="badge">${escapeHtml(item.source)}</span>
                       <span class="badge">${escapeHtml(catLabel(item.category))}</span>
                     </div>
                     <button type="button" class="btn btn-ghost btn-sm" data-action="jump-story" data-edition="${escapeHtml(item.editionId)}" data-item-id="${escapeHtml(item.id)}">${escapeHtml(tr("open_edition"))}</button>
                   </div>
-                  <h3 class="card-title" style="margin:0;">${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>` : escapeHtml(item.title)}</h3>
-                  <p class="card-summary">${escapeHtml(item.summary)}</p>
+                  <h3 class="card-title" style="margin:0;">${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${highlightText(item.title)}</a>` : highlightText(item.title)}</h3>
+                  <p class="card-summary">${highlightText(item.summary)}</p>
                   ${item.tags && item.tags.length ? `<div class="card-tags">${item.tags.slice(0, 4).map((tg) => `<button type="button" class="card-tag-inline" data-action="filter-tag" data-tag="${escapeHtml(tg)}">#${escapeHtml(tg)}</button>`).join("")}</div>` : ""}
                 </article>
               `;
@@ -4461,17 +4737,20 @@
         for (const pr of provRules) {
           if (pr.re.test(hay) && ci.providers && ci.providers[pr.slug]) {
             const p = ci.providers[pr.slug];
+            const up = Number(p.uptime_30d_pct || 0);
             if (p.status && p.status !== "operational" && p.status !== "unknown") {
               const isOut = p.status === "major_outage";
               const stText = isOut ? (appState.lang === "en" ? "Outage" : "Caída") : (appState.lang === "en" ? "Degraded" : "Degradado");
               chips.push(`<a class="cross-chip cross-chip-status ${isOut ? "is-outage" : ""}" href="https://jdombriz.github.io/ai-status-radar/" target="_blank" rel="noopener noreferrer" title="${escapeHtml(p.name + ": " + (p.status_description || p.status) + " · " + p.uptime_30d_pct + "% 30d")}">⚠ ${escapeHtml(p.name)}: ${stText} ↗</a>`);
+            } else if (up > 0 && up < 95) {
+              chips.push(`<a class="cross-chip cross-chip-uptime" href="https://jdombriz.github.io/ai-status-radar/" target="_blank" rel="noopener noreferrer" title="${escapeHtml(p.name + " · 30d uptime")}">● ${escapeHtml(p.name)} ${up.toFixed(1)}% 30d ↗</a>`);
             }
           }
           if (chips.length >= 2) break;
         }
 
         // 2. Deprecation alerts for exact mentioned model families (<=90d)
-        if (chips.length < 3 && Array.isArray(ci.deprecations)) {
+        if (chips.length < 2 && Array.isArray(ci.deprecations)) {
           for (const d of ci.deprecations) {
             if (d.key && hay.includes(d.key)) {
               chips.push(`<a class="cross-chip cross-chip-depr" href="https://jdombriz.github.io/ai-deprecation-radar/" target="_blank" rel="noopener noreferrer" title="${escapeHtml(d.id + " · " + d.platform + " · " + d.shutdown_date)}">⏳ ${escapeHtml(d.label)} ${d.days}d ↗</a>`);
@@ -4480,17 +4759,17 @@
           }
         }
 
-        // 3. Pricing context for flagship families mentioned
-        if (chips.length < 3 && ci.priceFamilies) {
+        // 3. Pricing context for flagship families mentioned (broadened for versioned tags like Qwen4)
+        if (chips.length < 2 && ci.priceFamilies) {
           const famRules = [
             { k: "claude", label: "Claude", re: /\bclaude\b/ },
-            { k: "gpt-5", label: "GPT-5", re: /\bgpt-5\b/ },
-            { k: "gpt-4o", label: "GPT-4o", re: /\bgpt-4o\b/ },
+            { k: "gpt-5", label: "GPT-5", re: /\bgpt-?5\b/ },
+            { k: "gpt-4o", label: "GPT-4o", re: /\bgpt-?4o\b/ },
             { k: "gemini", label: "Gemini", re: /\bgemini\b/ },
             { k: "mistral", label: "Mistral", re: /\bmistral\b/ },
             { k: "deepseek", label: "DeepSeek", re: /\bdeepseek\b/ },
-            { k: "qwen", label: "Qwen", re: /\bqwen\b/ },
-            { k: "llama", label: "Llama", re: /\bllama\b/ }
+            { k: "qwen", label: "Qwen", re: /\bqwen[\d.]*\b/ },
+            { k: "llama", label: "Llama", re: /\bllama[\d.]*\b/ }
           ];
           for (const fr of famRules) {
             if (fr.re.test(hay) && ci.priceFamilies[fr.k] !== undefined) {
@@ -4502,17 +4781,20 @@
           }
         }
 
-        return chips.length ? `<div class="card-cross-intel">${chips.slice(0, 3).join("")}</div>` : "";
+        return chips.length ? `<div class="card-cross-intel">${chips.slice(0, 2).join("")}</div>` : "";
       }
 
       function renderNews() {
         const markBtn = document.getElementById("btn-mark-all-read");
+        const resultsRight = document.querySelector(".results-right");
         if (appState.searchScope === "archive" && appState.mode === "pages") {
           if (markBtn) markBtn.classList.add("hidden");
+          if (resultsRight) resultsRight.classList.add("hidden");
           renderArchiveResults();
           return;
         }
         if (markBtn) markBtn.classList.remove("hidden");
+        if (resultsRight) resultsRight.classList.remove("hidden");
 
         const container = document.getElementById("news-container");
         const filtered = getFilteredItems();
@@ -4596,13 +4878,13 @@
             <div class="compact-main">
               <span class="compact-dot" style="background:${dotColor};" title="${escapeHtml(catLabel(item.category))}"></span>
               <div class="compact-center">
-                <div class="compact-title">${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>` : escapeHtml(item.title)}</div>
+                <div class="compact-title">${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${highlightText(item.title)}</a>` : highlightText(item.title)}</div>
                 <div class="compact-meta">
                   <span>${escapeHtml(item.source)}</span>
                   <span>·</span>
                   <span>${escapeHtml(item.date)}</span>
                   <span>·</span>
-                  <span>${escapeHtml(item.impact)}</span>
+                  <span>${escapeHtml(impactLabel(item.impact))}</span>
                   ${item.paywalled ? `<span>· ${escapeHtml(tr("paywall_badge"))}</span>` : ""}
                 </div>
               </div>
@@ -4615,7 +4897,7 @@
             </div>
             ${isExpanded ? `
               <div class="compact-details">
-                <p>${escapeHtml(item.summary)}</p>
+                <p>${highlightText(item.summary)}</p>
                 ${item.whyItMatters ? `<div class="callout-why"><strong>${escapeHtml(tr("why_matters"))}</strong> ${escapeHtml(item.whyItMatters)}</div>` : ""}
                 ${getCrossIntelChips(item)}
               </div>
@@ -4658,8 +4940,8 @@
           : "";
 
         const titleHtml = href
-          ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`
-          : escapeHtml(item.title);
+          ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${highlightText(item.title)}</a>`
+          : highlightText(item.title);
 
         const impactMod = item.impact === "Alto" ? "impact-high" : (item.impact === "Contexto" ? "impact-context" : "");
         const tagsHtml = (item.tags || []).slice(0, 3).map((t) =>
@@ -4678,7 +4960,7 @@
                 </div>
                 <div class="card-badges">
                   <span class="card-date">${escapeHtml(item.date)}</span>
-                  <span class="badge ${impactClass}">${escapeHtml(item.impact)}</span>
+                  <span class="badge ${impactClass}">${escapeHtml(impactLabel(item.impact))}</span>
                   ${item.isUpdate ? `<span class="badge badge-accent">${appState.lang === "en" ? "Update" : "Actualización"}</span>` : ""}
                   ${item.paywalled ? `<span class="badge badge-warning">${escapeHtml(tr("paywall_badge"))}</span>` : ""}
                 </div>
@@ -4686,7 +4968,7 @@
 
               <div class="card-body">
                 <h3 class="card-title">${titleHtml}</h3>
-                <p class="card-summary">${escapeHtml(item.summary)}</p>
+                <p class="card-summary">${highlightText(item.summary)}</p>
                 ${whyBox}
                 ${updateBox}
                 ${coverageHtml}
@@ -4844,9 +5126,11 @@
           prevBtn.disabled = curPos < 0 || curPos >= list.length - 1;
           nextBtn.disabled = curPos <= 0;
         }
+        const dLen = (idx.daily || []).length;
+        const wLen = (idx.weekly || []).length;
         document.getElementById("history-meta").textContent = appState.lang === "en"
-          ? `${(idx.daily || []).length} daily · ${(idx.weekly || []).length} weekly`
-          : `${(idx.daily || []).length} diarias · ${(idx.weekly || []).length} semanales`;
+          ? `${dLen} daily · ${wLen} weekly`
+          : `${dLen} ${dLen === 1 ? "diaria" : "diarias"} · ${wLen} ${wLen === 1 ? "semanal" : "semanales"}`;
         bar.classList.remove("hidden");
       }
 
@@ -4993,15 +5277,23 @@
           window.scrollTo({ top: 0, behavior: "smooth" });
         });
 
-        // Reading scroll progress bar
+        // Reading scroll progress bar + back-to-top visibility
         window.addEventListener("scroll", () => {
           const bar = document.getElementById("read-progress-fill");
-          if (!bar) return;
-          const doc = document.documentElement;
-          const max = Math.max(1, doc.scrollHeight - doc.clientHeight);
-          const pct = Math.min(100, Math.max(0, (window.scrollY / max) * 100));
-          bar.style.width = `${pct.toFixed(1)}%`;
+          if (bar) {
+            const doc = document.documentElement;
+            const max = Math.max(1, doc.scrollHeight - doc.clientHeight);
+            const pct = Math.min(100, Math.max(0, (window.scrollY / max) * 100));
+            bar.style.width = `${pct.toFixed(1)}%`;
+          }
+          const topBtn = document.getElementById("btn-back-to-top");
+          if (topBtn) topBtn.classList.toggle("hidden", window.scrollY < 480);
         }, { passive: true });
+
+        const topBtnEl = document.getElementById("btn-back-to-top");
+        if (topBtnEl) {
+          topBtnEl.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+        }
 
         // Histórico Pages
         document.getElementById("btn-mode-daily").addEventListener("click", () => {
@@ -5069,12 +5361,14 @@
         document.getElementById("btn-scope-current").addEventListener("click", () => {
           appState.searchScope = "current";
           renderScopeButtons();
+          renderCategoryTabs();
           renderNews();
         });
         document.getElementById("btn-scope-archive").addEventListener("click", () => {
           appState.searchScope = "archive";
           renderScopeButtons();
-          ensureSearchIndexLoaded();
+          ensureSearchIndexLoaded().then(() => renderCategoryTabs());
+          renderCategoryTabs();
           renderNews();
         });
 
@@ -5176,11 +5470,15 @@
             appState.selectedTag = btn.getAttribute("data-tag");
             appState.searchScope = "archive";
             renderScopeButtons();
-            ensureSearchIndexLoaded();
+            ensureSearchIndexLoaded().then(() => renderCategoryTabs());
+            renderCategoryTabs();
             renderNews();
+          } else if (action === "scroll-to-story") {
+            flashStory(btn.getAttribute("data-item-id"));
           } else if (action === "scope-current") {
             appState.searchScope = "current";
             renderScopeButtons();
+            renderCategoryTabs();
             renderNews();
           } else if (action === "clear-filter") {
             const k = btn.getAttribute("data-filter");
@@ -5264,11 +5562,15 @@
             briefFb.classList.add("hidden");
           });
         });
-        document.getElementById("btn-copy-briefing").addEventListener("click", async () => {
+        const briefCopyBtn = document.getElementById("btn-copy-briefing");
+        let briefCopyTimer = null;
+        briefCopyBtn.addEventListener("click", async () => {
           const ok = await copyTextResilient(briefArea.value);
           if (ok) {
+            briefCopyBtn.textContent = tr("copied_btn");
             briefFb.textContent = tr("copied_toast");
-            showToast(tr("copied_toast"));
+            if (briefCopyTimer) clearTimeout(briefCopyTimer);
+            briefCopyTimer = setTimeout(() => { briefCopyBtn.textContent = tr("btn_copy_briefing"); }, 1800);
           } else {
             briefArea.select();
             briefFb.textContent = appState.lang === "en" ? "Selected — press Ctrl/Cmd+C" : "Texto seleccionado: pulsa Ctrl/Cmd+C";
@@ -5344,11 +5646,15 @@
         const closeFavs = () => favModal.classList.add("hidden");
         document.getElementById("btn-close-favs").addEventListener("click", closeFavs);
         document.getElementById("btn-close-favs-2").addEventListener("click", closeFavs);
-        document.getElementById("btn-copy-favs").addEventListener("click", async () => {
+        const favCopyBtn = document.getElementById("btn-copy-favs");
+        let favCopyTimer = null;
+        favCopyBtn.addEventListener("click", async () => {
           const ok = await copyTextResilient(favArea.value);
           if (ok) {
+            favCopyBtn.textContent = tr("copied_btn");
             favFeedback.textContent = tr("copied_toast");
-            showToast(tr("copied_toast"));
+            if (favCopyTimer) clearTimeout(favCopyTimer);
+            favCopyTimer = setTimeout(() => { favCopyBtn.textContent = tr("btn_copy_md"); }, 1800);
           } else {
             favArea.select();
             favFeedback.textContent = appState.lang === "en" ? "Selected — press Ctrl/Cmd+C" : "Texto seleccionado: pulsa Ctrl/Cmd+C";
@@ -5442,6 +5748,12 @@
       async function loadCrossRadarIntel() {
         if (appState.mode !== "pages") return;
         const TTL_MS = 15 * 60 * 1000;
+        try {
+          const cachedPulse = JSON.parse(sessionStorage.getItem("ai-radar-suite-pulse-v1") || "null");
+          if (cachedPulse && Date.now() - cachedPulse.ts < TTL_MS && cachedPulse.data) {
+            applySuitePulse(cachedPulse.data);
+          }
+        } catch (_err) {}
         try {
           const cached = JSON.parse(sessionStorage.getItem(CROSS_CACHE_KEY) || "null");
           if (cached && Date.now() - cached.ts < TTL_MS && cached.data) {
