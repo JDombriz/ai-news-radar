@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import copy
 import json
+import struct
 import sys
 import tempfile
 import unittest
@@ -149,9 +150,30 @@ class TestTemplateInvariants(unittest.TestCase):
         tpl_html = (REPO_ROOT / "assets" / "template.html").read_text(encoding="utf-8")
         self.assertEqual(docs_html, tpl_html, "docs/index.html and assets/template.html are out of sync")
         self.assertNotIn(":root", docs_html, "Template must not define :root CSS variables")
+        self.assertNotIn("=== ITERATION 2 POLISH ===", docs_html, "Consolidated template should drop legacy override banner")
+        for req_id in (
+            'id="reader-drawer"',
+            'id="modal-watchlist"',
+            'id="audio-player-bar"',
+            'id="btn-toggle-hide-top3"',
+            'id="btn-my-radar"',
+            'id="btn-toggle-filters"',
+            'id="filters-secondary"',
+            'id="drawer-note"',
+        ):
+            self.assertIn(req_id, docs_html, f"Missing required v3 element: {req_id}")
         self.assertTrue((REPO_ROOT / "docs" / "manifest.webmanifest").exists())
         self.assertTrue((REPO_ROOT / "docs" / "assets" / "icon-192.png").exists())
         self.assertTrue((REPO_ROOT / "docs" / "assets" / "icon-512.png").exists())
+
+    def test_og_card_png_dimensions(self) -> None:
+        og_path = REPO_ROOT / "docs" / "assets" / "og-card.png"
+        self.assertTrue(og_path.exists(), "Missing docs/assets/og-card.png")
+        header = og_path.read_bytes()[:24]
+        self.assertEqual(header[:8], b"\x89PNG\r\n\x1a\n", "og-card.png is not a valid PNG")
+        self.assertEqual(header[12:16], b"IHDR", "og-card.png missing IHDR chunk")
+        width, height = struct.unpack(">II", header[16:24])
+        self.assertEqual((width, height), (1200, 630), f"Unexpected og-card.png size: {(width, height)}")
 
 
 if __name__ == "__main__":
