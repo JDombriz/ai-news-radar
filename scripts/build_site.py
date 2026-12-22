@@ -9,7 +9,9 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from email.utils import format_datetime
 from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
 
 REPO_URL = "https://github.com/JDombriz/ai-news-radar"
 PAGES_URL = "https://jdombriz.github.io/ai-news-radar/"
@@ -83,7 +85,88 @@ def cmd_rebuild_index(repo_dir: Path) -> int:
     out_path = repo_dir / "docs" / "data" / "index.json"
     out_path.write_text(json.dumps(index_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"OK: {out_path} generado ({len(daily_entries)} diarias, {len(weekly_entries)} semanales).")
+    build_rss_feed(daily_dir, repo_dir / "docs" / "data" / "feed.xml")
     return 0
+
+
+
+def build_rss_feed(daily_dir: Path, out_path: Path, limit: int = 25) -> int:
+    """Genera un feed RSS 2.0 válido a partir de las ediciones diarias más recientes."""
+    editions = sorted(daily_dir.glob("*.json"), key=lambda p: p.stem, reverse=True)
+    seen_urls: set[str] = set()
+    entries: list[dict] = []
+
+    for path in editions:
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        meta = data.get("meta") or {}
+        fallback_date = meta.get("date") or path.stem
+        for item in data.get("items") or []:
+            if not isinstance(item, dict):
+                continue
+            url = str(item.get("url") or "").strip()
+            if not url or url in seen_urls:
+                continue
+            seen_urls.add(url)
+            entries.append({
+                "id": str(item.get("id") or url),
+                "title": str(item.get("title") or "Sin titular"),
+                "url": url,
+                "source": str(item.get("source") or "AI News Radar"),
+                "category": str(item.get("category") or "AI"),
+                "date": str(item.get("date") or fallback_date),
+                "summary": str(item.get("summary") or ""),
+                "whyItMatters": str(item.get("whyItMatters") or ""),
+                "editionId": str(meta.get("id") or path.stem),
+            })
+            if len(entries) >= limit:
+                break
+        if len(entries) >= limit:
+            break
+
+    now_rfc = format_datetime(dt.datetime.now(dt.timezone.utc))
+    items_xml: list[str] = []
+    for e in entries:
+        try:
+            d = dt.date.fromisoformat(e["date"][:10])
+            pub_dt = dt.datetime(d.year, d.month, d.day, 8, 0, 0, tzinfo=dt.timezone.utc)
+        except ValueError:
+            pub_dt = dt.datetime.now(dt.timezone.utc)
+        desc = e["summary"]
+        if e["whyItMatters"]:
+            desc = f"{desc}\n\nPor qué importa: {e['whyItMatters']}"
+        desc = f"{desc}\n\nFuente: {e['source']} · Edición: {e['editionId']}"
+        items_xml.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(e['title'])}</title>\n"
+            f"      <link>{xml_escape(e['url'])}</link>\n"
+            f'      <guid isPermaLink="false">{xml_escape(e["id"])}</guid>\n'
+            f"      <pubDate>{format_datetime(pub_dt)}</pubDate>\n"
+            f"      <category>{xml_escape(e['category'])}</category>\n"
+            f"      <description>{xml_escape(desc)}</description>\n"
+            "    </item>"
+        )
+
+    rss_url = f"{PAGES_URL}data/feed.xml"
+    xml_doc = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        "    <title>AI &amp; WIRED News Radar</title>\n"
+        f"    <link>{xml_escape(PAGES_URL)}</link>\n"
+        "    <description>Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED.</description>\n"
+        "    <language>es</language>\n"
+        f"    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
+        f'    <atom:link href="{xml_escape(rss_url)}" rel="self" type="application/rss+xml" />\n'
+        + "\n".join(items_xml)
+        + "\n  </channel>\n</rss>\n"
+    )
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(xml_doc, encoding="utf-8")
+    print(f"OK: {out_path} generado ({len(entries)} entradas RSS).")
+    return len(entries)
 
 
 def cmd_build_artifact(data_path: Path, template_path: Path, output_path: Path) -> int:
