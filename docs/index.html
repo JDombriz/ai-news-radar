@@ -3,59 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED con histórico interactivo y validación estricta de fuentes." />
   <title>AI &amp; WIRED News Radar</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='14' fill='%23002233'/%3E%3Ccircle cx='32' cy='32' r='22' stroke='%23C0D6EA' stroke-opacity='0.28' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='13' stroke='%23C0D6EA' stroke-opacity='0.36' stroke-width='2'/%3E%3Cpath d='M32 10 A22 22 0 0 1 51 21' stroke='%23E86A58' stroke-width='3' stroke-linecap='round'/%3E%3Cline x1='32' y1='32' x2='47.5' y2='16.5' stroke='%23E86A58' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='43.5' cy='20.5' r='3.5' fill='%23DDFF55'/%3E%3Ccircle cx='32' cy='32' r='2.5' fill='%23F6F2E8'/%3E%3C/svg%3E" />
   <style>
-    /* Paletas standalone usadas únicamente en GitHub Pages o navegadores externos
+    /* Paletas standalone (MP206 Editorial Técnico) usadas únicamente en GitHub Pages o navegadores externos
        cuando el contenedor anfitrión no inyecta variables semánticas. */
     html.standalone-dark {
-      --background: #0b0f17;
-      --content: #111827;
-      --card: #151c2c;
-      --card-border: #263147;
-      --border: #2d3a54;
-      --foreground: #f1f5f9;
-      --muted-foreground: #94a3b8;
-      --primary: #60a5fa;
-      --primary-foreground: #0b1120;
-      --secondary: #1e293b;
-      --secondary-foreground: #e2e8f0;
-      --accent: #38bdf8;
-      --link: #7dd3fc;
-      --success: #34d399;
-      --warning: #fbbf24;
-      --error: #f87171;
-      --chart-1: #60a5fa;
-      --chart-2: #a78bfa;
-      --chart-3: #34d399;
-      --chart-4: #fbbf24;
-      --chart-5: #f87171;
-      --chart-6: #38bdf8;
+      --background: #001C2B;
+      --content: #042436;
+      --card: #072C40;
+      --card-border: rgba(192, 214, 234, 0.14);
+      --border: rgba(192, 214, 234, 0.24);
+      --foreground: #F6F2E8;
+      --muted-foreground: #AFC8DE;
+      --primary: #DDFF55;
+      --primary-foreground: #002233;
+      --secondary: #0E3A52;
+      --secondary-foreground: #F6F2E8;
+      --accent: #E86A58;
+      --link: #C0D6EA;
+      --success: #5EEAD4;
+      --warning: #FBBF24;
+      --error: #F87171;
+      --chart-1: #DDFF55;
+      --chart-2: #56CCF2;
+      --chart-3: #5EEAD4;
+      --chart-4: #FFAA5C;
+      --chart-5: #E86A58;
+      --chart-6: #C0D6EA;
+      --page-glow: radial-gradient(ellipse 80% 38% at 50% -12%, rgba(17, 66, 93, 0.72), transparent),
+                   radial-gradient(ellipse 40% 22% at 90% 0%, rgba(232, 106, 88, 0.11), transparent);
+      --surface-shadow: 0 12px 32px rgba(0, 12, 20, 0.36), inset 0 1px 0 rgba(246, 242, 232, 0.05);
       color-scheme: dark;
     }
 
     html.standalone-light {
-      --background: #f4f6fa;
-      --content: #edf1f7;
-      --card: #ffffff;
-      --card-border: #d5dce6;
-      --border: #c5cedb;
-      --foreground: #0f172a;
-      --muted-foreground: #475569;
-      --primary: #1d4ed8;
-      --primary-foreground: #ffffff;
-      --secondary: #e2e8f0;
-      --secondary-foreground: #0f172a;
-      --accent: #0284c7;
-      --link: #1d4ed8;
-      --success: #047857;
-      --warning: #b45309;
-      --error: #b91c1c;
-      --chart-1: #2563eb;
-      --chart-2: #7c3aed;
-      --chart-3: #059669;
-      --chart-4: #d97706;
-      --chart-5: #dc2626;
-      --chart-6: #0284c7;
+      --background: #F6F2E8;
+      --content: #EDE7DA;
+      --card: #FCFBF7;
+      --card-border: rgba(0, 34, 51, 0.11);
+      --border: rgba(0, 34, 51, 0.20);
+      --foreground: #002233;
+      --muted-foreground: #35556B;
+      --primary: #002233;
+      --primary-foreground: #F6F2E8;
+      --secondary: #E3DDD0;
+      --secondary-foreground: #002233;
+      --accent: #C94635;
+      --link: #0E4D6B;
+      --success: #0F766E;
+      --warning: #B45309;
+      --error: #B91C1C;
+      --chart-1: #002233;
+      --chart-2: #0284C7;
+      --chart-3: #0F766E;
+      --chart-4: #D97706;
+      --chart-5: #C94635;
+      --chart-6: #475569;
+      --page-glow: radial-gradient(ellipse 80% 34% at 50% -10%, rgba(192, 214, 234, 0.44), transparent);
+      --surface-shadow: 0 4px 18px rgba(0, 34, 51, 0.06);
       color-scheme: light;
     }
 
@@ -66,15 +73,25 @@
     html, body {
       margin: 0;
       padding: 0;
+      overflow-x: hidden;
     }
 
     body {
-      background: var(--background);
+      --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background-color: var(--background);
+      background-image: var(--page-glow, none);
+      background-repeat: no-repeat;
       color: var(--foreground);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-family: var(--font-sans);
       font-size: 14px;
-      line-height: 1.5;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
+    }
+
+    body[data-mode="artifact"] .pages-only {
+      display: none !important;
     }
 
     a {
@@ -95,73 +112,297 @@
       cursor: pointer;
     }
 
+    .hidden {
+      display: none !important;
+    }
+
+    /* Barra superior unificada de suite (AI Radar Suite) */
+    .suite-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      width: 100%;
+      background: var(--background);
+      background: color-mix(in srgb, var(--background) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .suite-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 44px;
+    }
+
+    @media (min-width: 768px) {
+      .suite-inner {
+        padding: 0 24px;
+      }
+    }
+
+    .suite-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .suite-brand {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted-foreground);
+      white-space: nowrap;
+      flex-shrink: 0;
+      display: none;
+    }
+
+    @media (min-width: 960px) {
+      .suite-brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .suite-brand::after {
+        content: "";
+        width: 1px;
+        height: 14px;
+        background: var(--card-border);
+      }
+    }
+
+    .suite-tabs {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      white-space: nowrap;
+      min-width: 0;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .suite-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .suite-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 11px 10px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted-foreground);
+      border-bottom: 2px solid transparent;
+      flex-shrink: 0;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .suite-tab:hover {
+      color: var(--foreground);
+      text-decoration: none;
+    }
+
+    .suite-tab.active {
+      color: var(--foreground);
+      border-bottom-color: var(--accent);
+    }
+
+    .suite-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .suite-repo-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted-foreground);
+      white-space: nowrap;
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .suite-repo-link {
+        display: inline-flex;
+        align-items: center;
+      }
+    }
+
+    .suite-repo-link:hover {
+      color: var(--foreground);
+      text-decoration: none;
+    }
+
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--card-border);
+      background: var(--card);
+      color: var(--foreground);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--border);
+      background: var(--secondary);
+    }
+
+    /* Contenedor principal */
     .app-shell {
       max-width: 1220px;
       margin: 0 auto;
-      padding: 16px 14px 48px;
+      padding: 20px 14px 56px;
     }
 
     @media (min-width: 768px) {
       .app-shell {
-        padding: 24px 24px 56px;
+        padding: 32px 24px 68px;
       }
     }
 
     .surface {
       background: var(--card);
-      border: 1px solid var(--border);
+      border: 1px solid var(--card-border);
       border-radius: 14px;
-      padding: 16px;
+      padding: 18px;
+      box-shadow: var(--surface-shadow, none);
     }
 
-    .hidden {
-      display: none !important;
-    }
-
-    /* Header */
+    /* Masthead editorial */
     .header {
-      padding-bottom: 18px;
-      margin-bottom: 18px;
-      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 2px solid var(--border);
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
     }
 
     .header-top {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
     }
 
-    @media (min-width: 860px) {
+    @media (min-width: 900px) {
       .header-top {
         flex-direction: row;
-        align-items: flex-start;
+        align-items: flex-end;
         justify-content: space-between;
+        gap: 24px;
       }
     }
 
-    .meta-badges {
+    .masthead-id {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .masthead-emblem {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      display: block;
+      margin-top: 4px;
+      box-shadow: var(--surface-shadow, none);
+    }
+
+    .masthead-copy {
+      min-width: 0;
+    }
+
+    .kicker-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted-foreground);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 6px;
+    }
+
+    .kicker-accent {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .kicker-sep {
+      opacity: 0.45;
+      user-select: none;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 30px;
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--foreground);
+    }
+
+    @media (min-width: 768px) {
+      h1 {
+        font-size: 40px;
+      }
+    }
+
+    .subtitle {
+      margin: 8px 0 0;
+      color: var(--muted-foreground);
+      font-size: 15px;
+      line-height: 1.5;
+      max-width: 680px;
+    }
+
+    .toolbar-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       align-items: center;
-      margin-bottom: 8px;
+      flex-shrink: 0;
     }
 
+    /* Botones y badges */
     .badge {
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      padding: 3px 9px;
-      border-radius: 999px;
+      padding: 2px 8px;
+      border-radius: 6px;
       font-size: 12px;
       font-weight: 600;
-      line-height: 1.3;
+      line-height: 1.35;
       border: 1px solid var(--card-border);
       background: var(--content);
-      color: var(--foreground);
+      color: var(--muted-foreground);
       white-space: nowrap;
     }
 
@@ -172,59 +413,27 @@
     }
 
     .badge-success {
-      border-color: var(--success);
+      border-color: color-mix(in srgb, var(--success) 38%, transparent);
       color: var(--success);
-      background: var(--content);
-      background: color-mix(in srgb, var(--success) 12%, var(--card));
+      background: color-mix(in srgb, var(--success) 10%, var(--card));
     }
 
     .badge-warning {
-      border-color: var(--warning);
+      border-color: color-mix(in srgb, var(--warning) 42%, transparent);
       color: var(--warning);
-      background: var(--content);
-      background: color-mix(in srgb, var(--warning) 14%, var(--card));
+      background: color-mix(in srgb, var(--warning) 10%, var(--card));
     }
 
     .badge-error {
-      border-color: var(--error);
-      color: var(--error);
-      background: var(--content);
-      background: color-mix(in srgb, var(--error) 12%, var(--card));
-    }
-
-    .badge-accent {
-      border-color: var(--accent);
+      border-color: color-mix(in srgb, var(--accent) 48%, transparent);
       color: var(--accent);
-      background: var(--content);
       background: color-mix(in srgb, var(--accent) 12%, var(--card));
     }
 
-    h1 {
-      margin: 0;
-      font-size: 24px;
-      line-height: 1.22;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    @media (min-width: 768px) {
-      h1 {
-        font-size: 28px;
-      }
-    }
-
-    .subtitle {
-      margin: 6px 0 0;
-      color: var(--muted-foreground);
-      font-size: 14px;
-      max-width: 720px;
-    }
-
-    .toolbar-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
+    .badge-accent {
+      border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 10%, var(--card));
     }
 
     .btn {
@@ -232,20 +441,21 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 8px 12px;
-      border-radius: 9px;
+      padding: 7px 12px;
+      border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--card);
       color: var(--foreground);
       font-size: 12px;
       font-weight: 600;
-      line-height: 1.2;
-      transition: border-color 0.15s ease, background 0.15s ease, opacity 0.15s ease;
+      line-height: 1.25;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+      white-space: nowrap;
     }
 
     .btn:hover {
       background: var(--secondary);
-      border-color: var(--primary);
+      border-color: var(--foreground);
       text-decoration: none;
     }
 
@@ -259,34 +469,35 @@
       opacity: 0.92;
       background: var(--primary);
       color: var(--primary-foreground);
+      border-color: var(--primary);
     }
 
     .btn-ghost {
-      background: var(--content);
+      background: transparent;
       border-color: var(--card-border);
       color: var(--foreground);
+    }
+
+    .btn-ghost:hover {
+      background: var(--secondary);
+      border-color: var(--border);
     }
 
     .btn-sm {
       padding: 5px 10px;
       font-size: 12px;
-      border-radius: 8px;
+      border-radius: 7px;
     }
 
-    .btn-active {
-      background: var(--primary);
-      color: var(--primary-foreground);
-      border-color: var(--primary);
-    }
-
+    /* Barra de histórico en modo GitHub Pages */
     .history-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       align-items: center;
       justify-content: space-between;
-      padding: 10px 14px;
-      border-radius: 12px;
+      padding: 9px 12px;
+      border-radius: 10px;
       background: var(--card);
       border: 1px solid var(--card-border);
     }
@@ -300,8 +511,8 @@
 
     .segmented {
       display: inline-flex;
-      border: 1px solid var(--border);
-      border-radius: 9px;
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
       overflow: hidden;
       background: var(--content);
     }
@@ -310,9 +521,10 @@
       border: 0;
       background: transparent;
       color: var(--muted-foreground);
-      padding: 6px 12px;
+      padding: 5px 11px;
       font-size: 12px;
       font-weight: 600;
+      transition: background 0.15s ease, color 0.15s ease;
     }
 
     .segmented button.active {
@@ -323,8 +535,8 @@
     .control {
       background: var(--content);
       border: 1px solid var(--card-border);
-      border-radius: 9px;
-      padding: 8px 10px;
+      border-radius: 8px;
+      padding: 7px 10px;
       font-size: 13px;
       color: var(--foreground);
       min-width: 0;
@@ -336,26 +548,24 @@
       border-color: var(--primary);
     }
 
-    /* Highlight Banner (Top 3 daily / Weekly Executive Summary) */
-    .highlight-section {
-      margin-bottom: 18px;
-    }
-
+    /* Encabezados de sección */
     .section-head {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
+      align-items: baseline;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 12px;
-      padding-bottom: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 9px;
       border-bottom: 1px solid var(--card-border);
     }
 
     .section-head h2 {
       margin: 0;
-      font-size: 15px;
+      font-family: var(--font-serif);
+      font-size: 19px;
       font-weight: 700;
+      letter-spacing: -0.015em;
     }
 
     .section-note {
@@ -363,47 +573,115 @@
       color: var(--muted-foreground);
     }
 
+    /* Portada editorial asimétrica (sin .surface envolvente) */
+    .highlight-section {
+      margin-bottom: 24px;
+    }
+
+    .highlight-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .highlight-kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
     .top3-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 12px;
+      gap: 14px;
     }
 
-    @media (min-width: 860px) {
+    @media (min-width: 900px) {
       .top3-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
+        gap: 16px;
+        align-items: stretch;
       }
     }
 
     .top3-card {
-      background: var(--content);
+      background: var(--card);
       border: 1px solid var(--card-border);
-      border-radius: 12px;
-      padding: 14px;
+      border-radius: 14px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      min-width: 0;
+      box-shadow: var(--surface-shadow, none);
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+
+    .top3-card:hover {
+      border-color: var(--border);
+      transform: translateY(-1px);
+    }
+
+    .top3-card.top3-lead {
+      padding: 22px 24px;
+      border-top: 3px solid var(--accent);
+    }
+
+    @media (min-width: 900px) {
+      .top3-card.top3-lead {
+        grid-row: span 2;
+      }
+    }
+
+    .top3-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 8px;
     }
 
     .top3-rank {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 24px;
-      height: 24px;
-      border-radius: 8px;
-      background: var(--primary);
-      color: var(--primary-foreground);
+      font-family: var(--font-mono);
       font-size: 12px;
-      font-weight: 800;
-      flex-shrink: 0;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted-foreground);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .top3-lead .top3-rank {
+      color: var(--accent);
     }
 
     .top3-title {
       margin: 0;
-      font-size: 14px;
+      font-family: var(--font-serif);
+      font-size: 18px;
       font-weight: 700;
-      line-height: 1.35;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+      overflow-wrap: anywhere;
+    }
+
+    .top3-lead .top3-title {
+      font-size: 24px;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    @media (min-width: 768px) {
+      .top3-lead .top3-title {
+        font-size: 26px;
+      }
     }
 
     .top3-title a {
@@ -411,21 +689,70 @@
     }
 
     .top3-title a:hover {
-      color: var(--link);
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .top3-summary {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--muted-foreground);
     }
 
     .top3-why {
       margin: 0;
+      padding: 2px 0 2px 12px;
+      border-left: 2px solid var(--accent);
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--foreground);
+    }
+
+    .top3-why span {
+      color: var(--muted-foreground);
+      font-weight: 600;
+    }
+
+    .top3-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--card-border);
       font-size: 12px;
       color: var(--muted-foreground);
-      line-height: 1.45;
+    }
+
+    .top3-lead-link {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--foreground);
+      white-space: nowrap;
+    }
+
+    .top3-lead-link:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Síntesis semanal */
+    .weekly-surface {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-top: 3px solid var(--accent);
+      border-radius: 14px;
+      padding: 20px 22px;
+      box-shadow: var(--surface-shadow, none);
     }
 
     .trends-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 12px;
-      margin-top: 14px;
+      gap: 14px;
+      margin-top: 16px;
     }
 
     @media (min-width: 720px) {
@@ -435,97 +762,98 @@
     }
 
     .trend-card {
-      background: var(--content);
-      border: 1px solid var(--card-border);
-      border-radius: 12px;
-      padding: 12px;
+      padding: 6px 0 6px 14px;
+      border-left: 2px solid var(--card-border);
     }
 
     .trend-card h3 {
       margin: 0 0 6px;
-      font-size: 13px;
+      font-family: var(--font-serif);
+      font-size: 16px;
       font-weight: 700;
     }
 
     .trend-card p {
       margin: 0;
-      font-size: 12px;
+      font-size: 13px;
       color: var(--muted-foreground);
     }
 
     .evo-chart {
-      margin-top: 14px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--card-border);
       display: grid;
       gap: 8px;
     }
 
     .evo-row {
       display: grid;
-      grid-template-columns: 92px 1fr 48px;
+      grid-template-columns: 92px 1fr 42px;
       align-items: center;
       gap: 10px;
       font-size: 12px;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
     }
 
     .evo-track {
       display: flex;
-      height: 14px;
+      height: 10px;
       border-radius: 999px;
       overflow: hidden;
       background: var(--content);
-      border: 1px solid var(--card-border);
     }
 
     .evo-seg {
       height: 100%;
     }
 
-    /* KPIs */
+    /* Cinta compacta de telemetría (KPIs unificados) */
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 18px;
+      gap: 1px;
+      background: var(--card-border);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 20px;
+      box-shadow: var(--surface-shadow, none);
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 860px) {
       .kpi-grid {
         grid-template-columns: repeat(4, minmax(0, 1fr));
       }
     }
 
-    .kpi-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      min-width: 0;
-    }
-
+    .kpi-card,
     .kpi-card-btn {
-      width: 100%;
-      text-align: left;
       background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px 16px;
+      border: 0;
+      border-radius: 0;
+      padding: 14px 18px;
       display: flex;
       flex-direction: column;
       gap: 4px;
       min-width: 0;
+      text-align: left;
+      width: 100%;
+      transition: background 0.15s ease;
     }
 
     .kpi-card-btn:hover {
-      border-color: var(--primary);
+      background: var(--content);
     }
 
     .kpi-label {
+      font-family: var(--font-mono);
       font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       color: var(--muted-foreground);
-      font-weight: 600;
+      font-weight: 500;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -533,20 +861,23 @@
     }
 
     .kpi-value {
+      font-family: var(--font-mono);
       font-size: 24px;
-      font-weight: 800;
+      font-weight: 700;
       font-variant-numeric: tabular-nums;
-      line-height: 1.2;
+      line-height: 1.15;
       color: var(--foreground);
     }
 
     .kpi-value-sm {
-      font-size: 16px;
+      font-family: var(--font-serif);
+      font-size: 18px;
       font-weight: 700;
-      line-height: 1.3;
+      line-height: 1.25;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
+      color: var(--foreground);
     }
 
     .kpi-detail {
@@ -554,15 +885,15 @@
       color: var(--muted-foreground);
     }
 
-    /* Expandable Source Status Panel */
+    /* Panel desplegable: estado de fuentes */
     .source-status-panel {
-      margin-bottom: 18px;
+      margin-bottom: 20px;
     }
 
     .source-status-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 8px;
+      gap: 10px;
     }
 
     @media (min-width: 640px) {
@@ -582,9 +913,9 @@
       flex-direction: column;
       gap: 4px;
       padding: 10px 12px;
-      border-radius: 10px;
+      border-left: 2px solid var(--card-border);
       background: var(--content);
-      border: 1px solid var(--card-border);
+      border-radius: 0 8px 8px 0;
       font-size: 12px;
     }
 
@@ -594,6 +925,7 @@
       justify-content: space-between;
       gap: 8px;
       font-weight: 700;
+      color: var(--foreground);
     }
 
     .status-row-meta {
@@ -601,12 +933,12 @@
       font-size: 12px;
     }
 
-    /* Charts */
+    /* Gráficos interactivos */
     .charts-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 14px;
-      margin-bottom: 18px;
+      gap: 16px;
+      margin-bottom: 20px;
     }
 
     @media (min-width: 860px) {
@@ -618,7 +950,7 @@
     .bar-list {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 6px;
     }
 
     .bar-item {
@@ -626,16 +958,21 @@
       text-align: left;
       background: transparent;
       border: 1px solid transparent;
-      border-radius: 9px;
+      border-radius: 8px;
       padding: 6px 8px;
       display: flex;
       flex-direction: column;
       gap: 5px;
+      transition: background 0.14s ease, border-color 0.14s ease;
     }
 
     .bar-item:hover, .bar-item.active {
       background: var(--content);
-      border-color: var(--primary);
+      border-color: var(--border);
+    }
+
+    .bar-item.active {
+      border-color: var(--accent);
     }
 
     .bar-item-top {
@@ -655,6 +992,7 @@
     }
 
     .bar-count {
+      font-family: var(--font-mono);
       color: var(--muted-foreground);
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
@@ -663,10 +1001,9 @@
 
     .bar-track {
       width: 100%;
-      height: 8px;
+      height: 6px;
       border-radius: 999px;
       background: var(--content);
-      border: 1px solid var(--card-border);
       overflow: hidden;
     }
 
@@ -676,7 +1013,7 @@
       transition: width 0.35s ease;
     }
 
-    /* Tag cloud */
+    /* Nube de temas */
     .tag-cloud {
       display: flex;
       flex-wrap: wrap;
@@ -688,13 +1025,16 @@
       border-radius: 999px;
       font-size: 12px;
       font-weight: 500;
-      background: var(--content);
-      color: var(--foreground);
+      background: transparent;
+      color: var(--muted-foreground);
       border: 1px solid var(--card-border);
+      transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
     }
 
     .tag-btn:hover {
-      border-color: var(--primary);
+      border-color: var(--border);
+      color: var(--foreground);
+      background: var(--content);
     }
 
     .tag-btn.active {
@@ -703,9 +1043,9 @@
       border-color: var(--primary);
     }
 
-    /* Filters */
+    /* Filtros */
     .filters-box {
-      margin-bottom: 18px;
+      margin-bottom: 22px;
       display: flex;
       flex-direction: column;
       gap: 12px;
@@ -775,9 +1115,10 @@
       gap: 6px;
       overflow-x: auto;
       white-space: nowrap;
-      padding-top: 8px;
-      padding-bottom: 4px;
+      padding-top: 10px;
+      padding-bottom: 2px;
       border-top: 1px solid var(--card-border);
+      scrollbar-width: thin;
     }
 
     .tab-btn {
@@ -786,12 +1127,19 @@
       align-items: center;
       gap: 6px;
       padding: 6px 12px;
-      border-radius: 9px;
+      border-radius: 999px;
       font-size: 12px;
       font-weight: 600;
-      background: var(--content);
-      color: var(--foreground);
+      background: transparent;
+      color: var(--muted-foreground);
       border: 1px solid var(--card-border);
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--foreground);
+      border-color: var(--border);
+      background: var(--content);
     }
 
     .tab-btn.active {
@@ -801,19 +1149,21 @@
     }
 
     .tab-count {
+      font-family: var(--font-mono);
       font-size: 12px;
       font-variant-numeric: tabular-nums;
       opacity: 0.85;
     }
 
-    /* Results bar */
+    /* Resultados */
     .results-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 12px;
+      margin-bottom: 16px;
+      font-family: var(--font-mono);
       font-size: 12px;
       color: var(--muted-foreground);
     }
@@ -822,41 +1172,58 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
+      font-family: var(--font-sans);
     }
 
-    /* News groups & cards */
+    /* Grupos y tarjetas de noticias */
     .news-sections {
       display: flex;
       flex-direction: column;
-      gap: 24px;
+      gap: 32px;
     }
 
     .group-header {
       display: flex;
       align-items: center;
-      gap: 10px;
-      padding-bottom: 8px;
-      margin-bottom: 12px;
-      border-bottom: 1px solid var(--card-border);
+      gap: 12px;
+      margin-bottom: 14px;
     }
 
     .group-dot {
-      width: 10px;
-      height: 10px;
+      width: 9px;
+      height: 9px;
       border-radius: 999px;
       flex-shrink: 0;
     }
 
     .group-title {
       margin: 0;
-      font-size: 16px;
+      font-family: var(--font-serif);
+      font-size: 22px;
       font-weight: 700;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .group-rule {
+      flex: 1;
+      height: 1px;
+      background: var(--card-border);
+      min-width: 12px;
+    }
+
+    .group-count {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted-foreground);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
     }
 
     .news-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 14px;
+      gap: 16px;
     }
 
     @media (min-width: 860px) {
@@ -867,23 +1234,25 @@
 
     .news-card {
       background: var(--card);
-      border: 1px solid var(--border);
+      border: 1px solid var(--card-border);
       border-radius: 14px;
-      padding: 16px;
+      padding: 18px 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
       min-width: 0;
-      transition: border-color 0.15s ease, opacity 0.15s ease;
+      box-shadow: var(--surface-shadow, none);
+      transition: border-color 0.16s ease, transform 0.16s ease, opacity 0.16s ease;
     }
 
     .news-card:hover {
-      border-color: var(--primary);
+      border-color: var(--border);
+      transform: translateY(-1px);
     }
 
     .news-card.is-read {
-      opacity: 0.72;
+      opacity: 0.68;
     }
 
     .card-meta-top {
@@ -891,8 +1260,23 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 6px;
-      margin-bottom: 8px;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: var(--muted-foreground);
+    }
+
+    .card-byline {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .card-source {
+      font-weight: 600;
+      color: var(--foreground);
     }
 
     .card-badges {
@@ -903,6 +1287,7 @@
     }
 
     .card-date {
+      font-family: var(--font-mono);
       font-size: 12px;
       color: var(--muted-foreground);
       font-variant-numeric: tabular-nums;
@@ -910,10 +1295,13 @@
     }
 
     .card-title {
-      margin: 0 0 8px;
-      font-size: 16px;
+      margin: 0 0 9px;
+      font-family: var(--font-serif);
+      font-size: 19px;
       font-weight: 700;
-      line-height: 1.35;
+      line-height: 1.28;
+      letter-spacing: -0.015em;
+      overflow-wrap: anywhere;
     }
 
     .card-title a {
@@ -921,44 +1309,56 @@
     }
 
     .card-title a:hover {
-      color: var(--link);
+      color: var(--accent);
+      text-decoration: none;
     }
 
     .card-summary {
       margin: 0;
-      font-size: 13px;
-      line-height: 1.55;
+      font-size: 13.5px;
+      line-height: 1.6;
       color: var(--muted-foreground);
     }
 
-    .callout {
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-radius: 10px;
-      font-size: 12px;
-      line-height: 1.45;
-      border: 1px solid var(--card-border);
-      background: var(--content);
+    .callout-why {
+      margin-top: 12px;
+      padding: 2px 0 2px 12px;
+      border-left: 2px solid var(--accent);
+      font-size: 12.5px;
+      line-height: 1.5;
       color: var(--foreground);
     }
 
-    .callout-why {
-      border-left: 3px solid var(--primary);
+    .callout-why strong {
+      color: var(--muted-foreground);
+      font-weight: 600;
     }
 
     .callout-update {
-      border-left: 3px solid var(--accent);
-      background: color-mix(in srgb, var(--accent) 10%, var(--card));
+      margin-top: 10px;
+      padding: 2px 0 2px 12px;
+      border-left: 2px solid var(--chart-2);
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--foreground);
     }
 
     .callout-paywall {
-      border-color: var(--warning);
-      background: color-mix(in srgb, var(--warning) 12%, var(--card));
-      color: var(--foreground);
+      margin-top: 10px;
+      padding: 2px 0 2px 12px;
+      border-left: 2px solid var(--warning);
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--muted-foreground);
     }
 
     .callout-paywall strong {
       color: var(--warning);
+    }
+
+    .callout-paywall a {
+      color: var(--link);
+      font-weight: 600;
     }
 
     .coverage-row {
@@ -972,7 +1372,7 @@
     }
 
     .card-footer {
-      padding-top: 10px;
+      padding-top: 12px;
       border-top: 1px solid var(--card-border);
       display: flex;
       flex-direction: column;
@@ -1001,66 +1401,74 @@
 
     .state-btn {
       padding: 4px 10px;
-      border-radius: 8px;
+      border-radius: 7px;
       font-size: 12px;
       font-weight: 600;
       border: 1px solid var(--card-border);
-      background: var(--content);
-      color: var(--foreground);
+      background: transparent;
+      color: var(--muted-foreground);
+      transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
     }
 
     .state-btn:hover {
-      border-color: var(--primary);
+      border-color: var(--border);
+      color: var(--foreground);
+      background: var(--content);
     }
 
     .state-btn.fav-active {
-      border-color: var(--warning);
-      background: color-mix(in srgb, var(--warning) 16%, var(--card));
+      border-color: color-mix(in srgb, var(--warning) 55%, transparent);
+      background: color-mix(in srgb, var(--warning) 14%, var(--card));
       color: var(--warning);
     }
 
     .state-btn.read-active {
-      border-color: var(--success);
-      background: color-mix(in srgb, var(--success) 14%, var(--card));
+      border-color: color-mix(in srgb, var(--success) 48%, transparent);
+      background: color-mix(in srgb, var(--success) 12%, var(--card));
       color: var(--success);
     }
 
     .read-link {
       font-size: 12px;
       font-weight: 700;
-      color: var(--link);
+      color: var(--foreground);
       white-space: nowrap;
     }
 
-    /* Empty / Error state */
+    .read-link:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Estado vacío y avisos */
     .empty-state {
       text-align: center;
-      padding: 36px 18px;
+      padding: 42px 20px;
       background: var(--card);
-      border: 1px solid var(--border);
+      border: 1px solid var(--card-border);
       border-radius: 14px;
     }
 
     .empty-state h3 {
-      margin: 0 0 6px;
-      font-size: 16px;
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: 20px;
     }
 
     .empty-state p {
-      margin: 0 0 14px;
+      margin: 0 0 16px;
       color: var(--muted-foreground);
       font-size: 13px;
     }
 
-    /* Notice banner */
     .notice {
       padding: 10px 14px;
       border-radius: 10px;
       border: 1px solid var(--warning);
-      background: color-mix(in srgb, var(--warning) 12%, var(--card));
+      background: color-mix(in srgb, var(--warning) 10%, var(--card));
       color: var(--foreground);
       font-size: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .notice-error {
@@ -1068,12 +1476,13 @@
       background: color-mix(in srgb, var(--error) 12%, var(--card));
     }
 
-    /* Modal */
+    /* Modales */
     .modal-backdrop {
       position: fixed;
       inset: 0;
       z-index: 60;
-      background: rgba(2, 6, 23, 0.72);
+      background: rgba(0, 14, 24, 0.74);
+      backdrop-filter: blur(4px);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1089,8 +1498,9 @@
       max-height: 90vh;
       display: flex;
       flex-direction: column;
-      padding: 18px;
+      padding: 20px;
       gap: 12px;
+      box-shadow: var(--surface-shadow, none);
     }
 
     .modal-head {
@@ -1104,7 +1514,8 @@
 
     .modal-head h3 {
       margin: 0;
-      font-size: 16px;
+      font-family: var(--font-serif);
+      font-size: 20px;
     }
 
     .modal-textarea {
@@ -1112,7 +1523,7 @@
       min-height: 220px;
       flex: 1;
       resize: vertical;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-family: var(--font-mono);
       font-size: 12px;
       padding: 10px;
       border-radius: 10px;
@@ -1131,33 +1542,11 @@
       border-top: 1px solid var(--card-border);
     }
 
-    .ecosystem-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      padding-top: 10px;
-      border-top: 1px dashed var(--card-border);
-    }
-
-    .ecosystem-label {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--muted-foreground);
-      white-space: nowrap;
-    }
-
-    .ecosystem-links {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
+    /* Footer editorial */
     .footer {
-      margin-top: 28px;
-      padding-top: 18px;
-      border-top: 1px solid var(--card-border);
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 2px solid var(--border);
       font-size: 12px;
       color: var(--muted-foreground);
     }
@@ -1165,13 +1554,13 @@
     .footer-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 20px;
+      gap: 24px;
     }
 
     @media (min-width: 860px) {
       .footer-grid {
-        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-        gap: 28px;
+        grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+        gap: 32px;
         align-items: start;
       }
     }
@@ -1179,11 +1568,27 @@
     .footer-author {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
+    }
+
+    .author-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .author-photo {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
     }
 
     .footer-author strong {
-      font-size: 14px;
+      font-family: var(--font-serif);
+      font-size: 17px;
       color: var(--foreground);
     }
 
@@ -1196,8 +1601,8 @@
 
     .footer-bio {
       margin: 0;
-      font-size: 12px;
-      line-height: 1.55;
+      font-size: 13px;
+      line-height: 1.58;
       color: var(--muted-foreground);
       max-width: 680px;
     }
@@ -1206,14 +1611,14 @@
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 4px;
+      margin-top: 2px;
     }
 
     .footer-meta {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      padding: 14px;
+      gap: 10px;
+      padding: 16px 18px;
       border-radius: 12px;
       background: var(--card);
       border: 1px solid var(--card-border);
@@ -1221,14 +1626,15 @@
 
     .footer-meta h3 {
       margin: 0;
-      font-size: 13px;
+      font-family: var(--font-serif);
+      font-size: 16px;
       color: var(--foreground);
     }
 
     .footer-meta p {
       margin: 0;
       font-size: 12px;
-      line-height: 1.5;
+      line-height: 1.55;
       color: var(--muted-foreground);
     }
 
@@ -1238,33 +1644,74 @@
       gap: 8px;
       align-items: center;
     }
+
+    .mono-note {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted-foreground);
+    }
   </style>
 </head>
-<body>
+<body data-mode="artifact">
   <!-- Datos embebidos en modo artefacto autocontenido; vacío en GitHub Pages para cargar data/index.json -->
   <script id="digest-data" type="application/json">{}</script>
+
+  <!-- Barra superior unificada de suite (AI Radar Suite) -->
+  <nav class="suite-bar" aria-label="AI Radar Suite">
+    <div class="suite-inner">
+      <div class="suite-left">
+        <span class="suite-brand">JDOMBRIZ · AI RADAR</span>
+        <div class="suite-tabs">
+          <a class="suite-tab active" aria-current="page" href="https://jdombriz.github.io/ai-news-radar/">News Radar</a>
+          <a class="suite-tab" href="https://jdombriz.github.io/llm-pricing-radar/" target="_blank" rel="noopener noreferrer">Pricing Radar ↗</a>
+          <a class="suite-tab" href="https://jdombriz.github.io/ai-deprecation-radar/" target="_blank" rel="noopener noreferrer">Deprecation Radar ↗</a>
+          <a class="suite-tab" href="https://jdombriz.github.io/ai-status-radar/" target="_blank" rel="noopener noreferrer">Status Radar ↗</a>
+          <a class="suite-tab" href="https://jdombriz.github.io/ai-atlas/" target="_blank" rel="noopener noreferrer">AI Atlas ↗</a>
+        </div>
+      </div>
+      <div class="suite-right">
+        <a class="suite-repo-link" href="https://github.com/JDombriz/ai-news-radar" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <button id="btn-theme-toggle" type="button" class="theme-btn hidden" aria-label="Cambiar tema">
+          ☀️ Claro
+        </button>
+      </div>
+    </div>
+  </nav>
 
   <div class="app-shell">
     <header class="header">
       <div class="header-top">
-        <div>
-          <div class="meta-badges">
-            <span id="edition-type-badge" class="badge badge-primary">Edición Diaria</span>
-            <span id="date-badge" class="badge">Cargando…</span>
-            <span id="schema-badge" class="badge badge-success">Esquema v2.0</span>
+        <div class="masthead-id">
+          <svg class="masthead-emblem" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#002233"/>
+            <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" stroke="#C0D6EA" stroke-opacity="0.24" stroke-width="1.5"/>
+            <circle cx="32" cy="32" r="22" stroke="#C0D6EA" stroke-opacity="0.2" stroke-width="1.2"/>
+            <circle cx="32" cy="32" r="14.5" stroke="#C0D6EA" stroke-opacity="0.28" stroke-width="1.2"/>
+            <circle cx="32" cy="32" r="7" stroke="#C0D6EA" stroke-opacity="0.38" stroke-width="1.2"/>
+            <path d="M32 32 L47.55 16.45 A22 22 0 0 1 54 32 Z" fill="#E86A58" fill-opacity="0.24"/>
+            <path d="M32 10 A22 22 0 0 1 51.05 21" stroke="#E86A58" stroke-width="2.4" stroke-linecap="round"/>
+            <line x1="32" y1="32" x2="47.5" y2="16.5" stroke="#E86A58" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="43.5" cy="20.5" r="3" fill="#DDFF55"/>
+            <circle cx="32" cy="32" r="2.2" fill="#F6F2E8"/>
+          </svg>
+          <div class="masthead-copy">
+            <div class="kicker-meta">
+              <span id="edition-type-badge" class="kicker-accent">Edición Diaria</span>
+              <span class="kicker-sep" aria-hidden="true">·</span>
+              <span id="date-badge">Cargando…</span>
+              <span class="kicker-sep" aria-hidden="true">·</span>
+              <span id="schema-badge">Esquema v2.0</span>
+            </div>
+            <h1 id="digest-title">AI &amp; WIRED News Radar</h1>
+            <p id="digest-subtitle" class="subtitle">
+              Boletín curado de actualidad en Inteligencia Artificial, modelos frontera, investigación y WIRED.
+            </p>
           </div>
-          <h1 id="digest-title">AI &amp; WIRED News Radar</h1>
-          <p id="digest-subtitle" class="subtitle">
-            Boletín curado de actualidad en Inteligencia Artificial, modelos frontera, investigación y WIRED.
-          </p>
         </div>
 
         <div class="toolbar-actions">
-          <button id="btn-theme-toggle" type="button" class="btn btn-ghost hidden" aria-label="Cambiar tema">
-            ☀️ / 🌙 Tema
-          </button>
           <a id="link-pages-history" class="btn btn-ghost hidden" href="https://jdombriz.github.io/ai-news-radar/" target="_blank" rel="noopener noreferrer">
-            Histórico en GitHub Pages ↗
+            Histórico ↗
           </a>
           <button id="btn-export-favs" type="button" class="btn btn-ghost">
             ★ Favoritas (<span id="favs-count">0</span>)
@@ -1273,42 +1720,31 @@
             Exportar JSON
           </button>
           <button id="btn-open-load" type="button" class="btn btn-primary">
-            Cargar / Reutilizar JSON
+            Cargar JSON
           </button>
         </div>
       </div>
 
-      <nav class="ecosystem-bar" aria-label="Ecosistema AI Radar">
-        <span class="ecosystem-label">Ecosistema AI Radar:</span>
-        <div class="ecosystem-links">
-          <a class="btn btn-ghost btn-sm" href="https://jdombriz.github.io/llm-pricing-radar/" target="_blank" rel="noopener noreferrer">Pricing Radar ↗</a>
-          <a class="btn btn-ghost btn-sm" href="https://jdombriz.github.io/ai-deprecation-radar/" target="_blank" rel="noopener noreferrer">Deprecation Radar ↗</a>
-          <a class="btn btn-ghost btn-sm" href="https://jdombriz.github.io/ai-status-radar/" target="_blank" rel="noopener noreferrer">Status Radar ↗</a>
-          <a class="btn btn-ghost btn-sm" href="https://jdombriz.github.io/ai-atlas/" target="_blank" rel="noopener noreferrer">AI Atlas ↗</a>
-          <a class="btn btn-ghost btn-sm" href="https://github.com/JDombriz/ai-news-radar" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
-        </div>
-      </nav>
-
       <!-- Barra de histórico (solo visible en modo GitHub Pages) -->
       <div id="history-bar" class="history-bar hidden">
         <div class="history-group">
-          <span class="section-note" style="font-weight:700;">Archivo histórico:</span>
+          <span class="mono-note" style="font-weight:700;">Archivo:</span>
           <div class="segmented" role="tablist" aria-label="Tipo de edición">
             <button id="btn-mode-daily" type="button" class="active">Diarias</button>
             <button id="btn-mode-weekly" type="button">Semanales</button>
           </div>
           <select id="edition-select" class="control" aria-label="Seleccionar edición"></select>
         </div>
-        <div id="history-meta" class="section-note"></div>
+        <div id="history-meta" class="mono-note"></div>
       </div>
     </header>
 
     <div id="global-notice" class="notice hidden"></div>
 
-    <!-- Destacados: Top 3 diario o Síntesis Semanal -->
-    <section id="highlight-section" class="surface highlight-section hidden"></section>
+    <!-- Portada editorial asimétrica (Top 3 diario o Síntesis Semanal, sin .surface envolvente) -->
+    <section id="highlight-section" class="highlight-section hidden" aria-label="Titulares destacados"></section>
 
-    <!-- KPIs -->
+    <!-- Cinta compacta de telemetría (KPIs) -->
     <section class="kpi-grid" aria-label="Estadísticas clave">
       <div class="kpi-card">
         <div class="kpi-label">Total noticias</div>
@@ -1318,7 +1754,7 @@
 
       <button id="btn-toggle-sources" type="button" class="kpi-card-btn" aria-expanded="false" aria-controls="source-status-panel">
         <span class="kpi-label">
-          <span>Fuentes con novedades</span>
+          <span>Fuentes activas</span>
           <span id="sources-chevron">▾</span>
         </span>
         <span id="kpi-sources" class="kpi-value">0 / 0</span>
@@ -1326,13 +1762,13 @@
       </button>
 
       <div class="kpi-card">
-        <div class="kpi-label">Muros de pago ampliados</div>
+        <div class="kpi-label">Pago ampliado</div>
         <div id="kpi-paywalled" class="kpi-value">0</div>
-        <div class="kpi-detail">Contrastadas con fuentes abiertas</div>
+        <div class="kpi-detail">Contrastadas en abierto</div>
       </div>
 
       <div class="kpi-card">
-        <div class="kpi-label">Categoría dominante</div>
+        <div class="kpi-label">Categoría líder</div>
         <div id="kpi-top-cat" class="kpi-value-sm">—</div>
         <div id="kpi-top-cat-detail" class="kpi-detail">0 noticias</div>
       </div>
@@ -1360,14 +1796,14 @@
       <div class="surface">
         <div class="section-head">
           <h2>Cobertura por fuente</h2>
-          <span class="section-note">Incluye primaria y multi-fuente</span>
+          <span class="section-note">Primaria y multi-fuente</span>
         </div>
         <div id="source-chart" class="bar-list"></div>
       </div>
     </section>
 
     <!-- Nube de entidades -->
-    <section class="surface" style="margin-bottom:18px;">
+    <section class="surface" style="margin-bottom:20px;">
       <div class="section-head">
         <h2>Temas y entidades clave</h2>
         <span class="section-note">Clic para filtrar</span>
@@ -1426,9 +1862,12 @@
     <footer class="footer">
       <div class="footer-grid">
         <div class="footer-author">
-          <div>
-            <strong>Pepe (José Domingo Dombriz)</strong>
-            <span class="footer-role">Preventa Tecnológica · Desarrollo de Negocio · Transformación con IA</span>
+          <div class="author-head">
+            <img src="assets/pepe.jpg" alt="Pepe (José Domingo Dombriz)" class="author-photo pages-only" width="56" height="56" loading="lazy" onerror="this.style.display='none'" />
+            <div>
+              <strong>Pepe (José Domingo Dombriz)</strong>
+              <span class="footer-role">Preventa Tecnológica · Desarrollo de Negocio · Transformación con IA</span>
+            </div>
           </div>
           <p class="footer-bio">
             Más de 15 años trabajando en la intersección entre tecnología y negocio: desde el desarrollo full-stack y la dirección de proyectos hasta la gerencia de desarrollo de software y automatización, y hoy en preventa tecnológica, desarrollo de negocio y transformación digital con IA, uniendo arquitectura, viabilidad económica y gobernanza operativa.
@@ -1449,7 +1888,7 @@
           <div class="footer-meta-actions">
             <a href="data/index.json" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">index.json (catálogo) ↗</a>
           </div>
-          <p>Licencia MIT · Creado por JDombriz</p>
+          <p class="mono-note">Licencia MIT · Creado por JDombriz</p>
         </div>
       </div>
     </footer>
@@ -1510,6 +1949,8 @@
       const PAGES_BASE_URL = "https://jdombriz.github.io/ai-news-radar/";
       const STORAGE_KEY_USER = "ai-news-radar-state-v1";
       const STORAGE_KEY_THEME = "ai-news-radar-theme-v1";
+      const EDITORIAL_FONTS_ID = "ai-radar-editorial-fonts";
+      const EDITORIAL_FONTS_URL = "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap";
 
       const CATEGORIES = [
         { name: "Modelos y Lanzamientos", colorVar: "var(--chart-1)" },
@@ -1609,6 +2050,15 @@
         renderNews();
       }
 
+      function ensureEditorialFonts() {
+        if (document.getElementById(EDITORIAL_FONTS_ID)) return;
+        const link = document.createElement("link");
+        link.id = EDITORIAL_FONTS_ID;
+        link.rel = "stylesheet";
+        link.href = EDITORIAL_FONTS_URL;
+        document.head.appendChild(link);
+      }
+
       function setupTheme() {
         const root = document.documentElement;
         const hostBg = getComputedStyle(root).getPropertyValue("--background").trim();
@@ -1616,14 +2066,14 @@
 
         if (!hostBg) {
           appState.isStandaloneTheme = true;
+          ensureEditorialFonts();
           let saved = null;
           try {
             saved = localStorage.getItem(STORAGE_KEY_THEME);
           } catch (_err) {
             saved = null;
           }
-          const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-          const theme = saved === "light" || saved === "dark" ? saved : (prefersDark ? "dark" : "light");
+          const theme = saved === "light" || saved === "dark" ? saved : "dark";
           applyStandaloneTheme(theme);
           btn.classList.remove("hidden");
         } else {
@@ -1638,7 +2088,7 @@
         root.classList.remove("standalone-dark", "standalone-light");
         root.classList.add(theme === "light" ? "standalone-light" : "standalone-dark");
         const btn = document.getElementById("btn-theme-toggle");
-        btn.textContent = theme === "light" ? "🌙 Tema oscuro" : "☀️ Tema claro";
+        btn.textContent = theme === "light" ? "🌙 Oscuro" : "☀️ Claro";
         try {
           localStorage.setItem(STORAGE_KEY_THEME, theme);
         } catch (_err) {
@@ -1815,22 +2265,24 @@
             }).join("");
             return `
               <div class="evo-row">
-                <span style="font-variant-numeric:tabular-nums;color:var(--muted-foreground);">${escapeHtml(day.date)}</span>
+                <span style="color:var(--muted-foreground);">${escapeHtml(day.date)}</span>
                 <div class="evo-track">${segs}</div>
-                <span style="text-align:right;font-variant-numeric:tabular-nums;font-weight:700;">${sum}</span>
+                <span style="text-align:right;font-weight:700;">${sum}</span>
               </div>
             `;
           }).join("");
 
           const rangeLabel = meta.weekRange ? `${meta.weekRange.start} → ${meta.weekRange.end}` : "";
           section.innerHTML = `
-            <div class="section-head">
-              <h2>Síntesis Ejecutiva y Tendencias de la Semana</h2>
-              <span class="section-note">${escapeHtml(rangeLabel)} · ${meta.dailyEditionsIncluded.length} ediciones diarias</span>
+            <div class="weekly-surface">
+              <div class="section-head">
+                <h2>Síntesis Ejecutiva y Tendencias de la Semana</h2>
+                <span class="mono-note">${escapeHtml(rangeLabel)} · ${meta.dailyEditionsIncluded.length} ediciones</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--foreground);">${escapeHtml(wh.executiveSummary || "")}</p>
+              ${trendsHtml ? `<div class="trends-grid">${trendsHtml}</div>` : ""}
+              ${evoHtml ? `<div class="evo-chart"><div class="mono-note" style="font-weight:700;">Evolución diaria por categoría</div>${evoHtml}</div>` : ""}
             </div>
-            <p style="margin:0;font-size:13px;line-height:1.6;color:var(--foreground);">${escapeHtml(wh.executiveSummary || "")}</p>
-            ${trendsHtml ? `<div class="trends-grid">${trendsHtml}</div>` : ""}
-            ${evoHtml ? `<div class="evo-chart"><div class="section-note" style="font-weight:700;">Evolución diaria por categoría</div>${evoHtml}</div>` : ""}
           `;
           section.classList.remove("hidden");
           return;
@@ -1845,31 +2297,44 @@
         }
 
         const cardsHtml = topItems.map((item, idx) => {
+          const isLead = idx === 0;
           const href = safeUrl(item.url);
+          const dotColor = CAT_COLOR_MAP[item.category] || "var(--accent)";
           const impactClass = item.impact === "Alto" ? "badge-error" : (item.impact === "Medio" ? "badge-warning" : "badge");
           const titleHtml = href
             ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`
             : escapeHtml(item.title);
+          const rankLabel = isLead ? "01 · PORTADA" : String(idx + 1).padStart(2, "0");
+          const coverageText = item.coveredBy.length > 1
+            ? `Cobertura: ${item.coveredBy.map(escapeHtml).join(" · ")}`
+            : escapeHtml(item.category);
+
           return `
-            <article class="top3-card">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-                <span class="top3-rank">${idx + 1}</span>
-                <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;">
-                  <span class="badge ${impactClass}">Impacto ${escapeHtml(item.impact)}</span>
-                  <span class="badge">${escapeHtml(item.source)}</span>
+            <article class="top3-card ${isLead ? "top3-lead" : ""}">
+              <div style="display:flex;flex-direction:column;gap:${isLead ? "12px" : "9px"};">
+                <div class="top3-meta">
+                  <span class="top3-rank">${rankLabel}</span>
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center;">
+                    <span class="badge ${impactClass}">Impacto ${escapeHtml(item.impact)}</span>
+                    <span class="badge"><span class="group-dot" style="width:7px;height:7px;background:${dotColor};"></span>${escapeHtml(item.source)}</span>
+                  </div>
                 </div>
+                <h3 class="top3-title">${titleHtml}</h3>
+                ${isLead && item.summary ? `<p class="top3-summary">${escapeHtml(item.summary)}</p>` : ""}
+                <p class="top3-why"><span>Por qué importa:</span> ${escapeHtml(item.whyItMatters || item.summary)}</p>
               </div>
-              <h3 class="top3-title">${titleHtml}</h3>
-              <p class="top3-why"><strong style="color:var(--foreground);">Por qué importa:</strong> ${escapeHtml(item.whyItMatters || item.summary)}</p>
-              ${item.coveredBy.length > 1 ? `<div class="section-note">Cobertura: ${item.coveredBy.map(escapeHtml).join(" · ")}</div>` : ""}
+              <div class="top3-foot">
+                <span>${coverageText}</span>
+                ${href ? `<a class="top3-lead-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${isLead ? "Leer artículo principal ↗" : "Leer nota ↗"}</a>` : ""}
+              </div>
             </article>
           `;
         }).join("");
 
         section.innerHTML = `
-          <div class="section-head">
-            <h2>Top ${topItems.length} del día</h2>
-            <span class="section-note">Lectura rápida de mayor señal</span>
+          <div class="highlight-head">
+            <span class="highlight-kicker">Selección del día · Top ${topItems.length}</span>
+            <span class="section-note">Lectura rápida de mayor señal editorial</span>
           </div>
           <div class="top3-grid">${cardsHtml}</div>
         `;
@@ -1995,7 +2460,7 @@
             <button type="button" class="bar-item ${active}" data-action="filter-source" data-source="${escapeHtml(src)}">
               <span class="bar-item-top">
                 <span class="bar-label">${escapeHtml(src)}</span>
-                <span class="bar-count">${cnt} mención${cnt === 1 ? "" : "es"}</span>
+                <span class="bar-count">${cnt}</span>
               </span>
               <span class="bar-track">
                 <span class="bar-fill" style="display:block;width:${pct}%;background:${colorVar};"></span>
@@ -2014,7 +2479,7 @@
         const cloud = document.getElementById("tag-cloud");
         cloud.innerHTML = sorted.map(([tag, cnt]) => {
           const active = appState.selectedTag === tag ? "active" : "";
-          return `<button type="button" class="tag-btn ${active}" data-action="filter-tag" data-tag="${escapeHtml(tag)}">${escapeHtml(tag)} (${cnt})</button>`;
+          return `<button type="button" class="tag-btn ${active}" data-action="filter-tag" data-tag="${escapeHtml(tag)}">${escapeHtml(tag)} · ${cnt}</button>`;
         }).join("");
       }
 
@@ -2138,21 +2603,25 @@
           const known = new Set(CATEGORIES.map((c) => c.name));
           const others = filtered.filter((i) => !known.has(i.category));
           if (others.length) {
-            grouped.push({ cat: "Otras", colorVar: "var(--primary)", items: others });
+            grouped.push({ cat: "Otras", colorVar: "var(--accent)", items: others });
           }
 
-          container.innerHTML = grouped.map((g) => `
-            <section>
-              <div class="group-header">
-                <span class="group-dot" style="background:${g.colorVar};"></span>
-                <h2 class="group-title">${escapeHtml(g.cat)}</h2>
-                <span class="section-note">(${g.items.length})</span>
-              </div>
-              <div class="news-grid">
-                ${g.items.map(renderCardHtml).join("")}
-              </div>
-            </section>
-          `).join("");
+          container.innerHTML = grouped.map((g) => {
+            const countLabel = `${String(g.items.length).padStart(2, "0")} nota${g.items.length === 1 ? "" : "s"}`;
+            return `
+              <section>
+                <div class="group-header">
+                  <span class="group-dot" style="background:${g.colorVar};"></span>
+                  <h2 class="group-title">${escapeHtml(g.cat)}</h2>
+                  <span class="group-rule" aria-hidden="true"></span>
+                  <span class="group-count">${countLabel}</span>
+                </div>
+                <div class="news-grid">
+                  ${g.items.map(renderCardHtml).join("")}
+                </div>
+              </section>
+            `;
+          }).join("");
         } else {
           container.innerHTML = `<div class="news-grid">${filtered.map(renderCardHtml).join("")}</div>`;
         }
@@ -2162,11 +2631,8 @@
         const key = itemKey(item);
         const mark = getMark(item);
         const href = safeUrl(item.url);
-        const dotColor = CAT_COLOR_MAP[item.category] || "var(--primary)";
+        const dotColor = CAT_COLOR_MAP[item.category] || "var(--accent)";
         const impactClass = item.impact === "Alto" ? "badge-error" : (item.impact === "Medio" ? "badge-warning" : "badge");
-        const accessBadge = item.paywalled
-          ? `<span class="badge badge-warning">Pago (ampliado)</span>`
-          : `<span class="badge badge-success">Acceso abierto</span>`;
 
         const secondarySources = (item.coveredBy || []).filter((s) => s !== item.source);
         const coverageHtml = secondarySources.length
@@ -2183,15 +2649,15 @@
           .join(" · ");
 
         const paywallBox = item.paywalled && openLinks
-          ? `<div class="callout callout-paywall"><strong>Fuentes abiertas contrastadas:</strong> ${openLinks}</div>`
+          ? `<div class="callout-paywall"><strong>Contrastado en abierto:</strong> ${openLinks}</div>`
           : "";
 
         const updateBox = item.isUpdate && item.updateNote
-          ? `<div class="callout callout-update"><strong>Actualización:</strong> ${escapeHtml(item.updateNote)}</div>`
+          ? `<div class="callout-update"><strong>Actualización:</strong> ${escapeHtml(item.updateNote)}</div>`
           : "";
 
         const whyBox = item.whyItMatters
-          ? `<div class="callout callout-why"><strong>Por qué importa:</strong> ${escapeHtml(item.whyItMatters)}</div>`
+          ? `<div class="callout-why"><strong>Por qué importa:</strong> ${escapeHtml(item.whyItMatters)}</div>`
           : "";
 
         const titleHtml = href
@@ -2206,18 +2672,17 @@
           <article class="news-card ${mark.read ? "is-read" : ""}">
             <div>
               <div class="card-meta-top">
-                <div class="card-badges">
-                  <span class="badge">
-                    <span class="group-dot" style="width:8px;height:8px;background:${dotColor};"></span>
-                    ${escapeHtml(item.category)}
-                  </span>
-                  <span class="badge ${impactClass}">${escapeHtml(item.impact)}</span>
-                  ${item.isUpdate ? `<span class="badge badge-accent">Actualización</span>` : ""}
-                  <span class="badge">${escapeHtml(item.source)}</span>
+                <div class="card-byline">
+                  <span class="group-dot" style="width:7px;height:7px;background:${dotColor};"></span>
+                  <span>${escapeHtml(item.category)}</span>
+                  <span class="kicker-sep" aria-hidden="true">·</span>
+                  <span class="card-source">${escapeHtml(item.source)}</span>
                 </div>
                 <div class="card-badges">
                   <span class="card-date">${escapeHtml(item.date)}</span>
-                  ${accessBadge}
+                  <span class="badge ${impactClass}">${escapeHtml(item.impact)}</span>
+                  ${item.isUpdate ? `<span class="badge badge-accent">Actualización</span>` : ""}
+                  ${item.paywalled ? `<span class="badge badge-warning">Pago · ampliado</span>` : ""}
                 </div>
               </div>
 
@@ -2344,6 +2809,7 @@
 
         if (embedded && Array.isArray(embedded.items) && embedded.items.length > 0) {
           appState.mode = "artifact";
+          document.body.dataset.mode = "artifact";
           const normalized = normalizeDataset(embedded);
           appState.defaultData = JSON.parse(JSON.stringify(normalized));
           appState.currentData = normalized;
@@ -2353,6 +2819,7 @@
 
         // Modo GitHub Pages: cargar catálogo data/index.json
         appState.mode = "pages";
+        document.body.dataset.mode = "pages";
         try {
           const resp = await fetch("data/index.json", { cache: "no-store" });
           if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -2382,7 +2849,7 @@
           if (targetEntry) {
             await loadEditionByEntry(targetEntry);
           } else {
-            showNotice("Aún no hay ediciones publicadas en data/index.json. Puedes cargar un JSON manualmente con «Cargar / Reutilizar JSON».", false);
+            showNotice("Aún no hay ediciones publicadas en data/index.json. Puedes cargar un JSON manualmente con «Cargar JSON».", false);
           }
         } catch (err) {
           showNotice(`Modo Pages sin catálogo disponible (${err.message}). Puedes cargar un archivo JSON manualmente.`, true);
