@@ -1597,16 +1597,24 @@
     .author-head {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 18px;
     }
 
     .author-photo {
-      width: 56px;
-      height: 56px;
-      border-radius: 12px;
+      width: 144px;
+      height: 144px;
+      border-radius: 18px;
       object-fit: cover;
-      border: 1px solid var(--border);
+      border: 2px solid var(--accent);
       flex-shrink: 0;
+    }
+
+    @media (max-width: 639px) {
+      .author-photo {
+        width: 112px;
+        height: 112px;
+        border-radius: 16px;
+      }
     }
 
     .footer-author strong {
@@ -2163,7 +2171,7 @@
       <div class="footer-grid">
         <div class="footer-author">
           <div class="author-head">
-            <img src="assets/pepe.jpg" alt="Pepe (José Domingo Dombriz)" class="author-photo pages-only" width="56" height="56" loading="lazy" onerror="this.style.display='none'" />
+            <img src="assets/pepe.jpg" alt="Pepe (José Domingo Dombriz)" class="author-photo pages-only" width="144" height="144" loading="lazy" onerror="this.style.display='none'" />
             <div>
               <strong>Pepe (José Domingo Dombriz)</strong>
               <span class="footer-role">Preventa Tecnológica · Desarrollo de Negocio · Transformación con IA</span>
