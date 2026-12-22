@@ -191,6 +191,14 @@
       -webkit-overflow-scrolling: touch;
     }
 
+    @media (max-width: 959px) {
+      .suite-tabs {
+        padding-right: 18px;
+        -webkit-mask-image: linear-gradient(to right, #000 84%, transparent 100%);
+        mask-image: linear-gradient(to right, #000 84%, transparent 100%);
+      }
+    }
+
     .suite-tabs::-webkit-scrollbar {
       display: none;
     }
@@ -337,7 +345,8 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      column-gap: 8px;
+      row-gap: 2px;
       font-family: var(--font-mono);
       font-size: 12px;
       font-weight: 500;
@@ -871,13 +880,18 @@
 
     .kpi-value-sm {
       font-family: var(--font-serif);
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 700;
       line-height: 1.25;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      white-space: normal;
+      overflow-wrap: anywhere;
       color: var(--foreground);
+    }
+
+    @media (min-width: 860px) {
+      .kpi-value-sm {
+        font-size: 18px;
+      }
     }
 
     .kpi-detail {
@@ -1119,6 +1133,14 @@
       padding-bottom: 2px;
       border-top: 1px solid var(--card-border);
       scrollbar-width: thin;
+    }
+
+    @media (min-width: 960px) {
+      .tabs-strip {
+        flex-wrap: wrap;
+        overflow-x: visible;
+        white-space: normal;
+      }
     }
 
     .tab-btn {
@@ -1714,7 +1736,7 @@
             Histórico ↗
           </a>
           <button id="btn-export-favs" type="button" class="btn btn-ghost">
-            ★ Favoritas (<span id="favs-count">0</span>)
+            <span>★ Favoritas (<span id="favs-count">0</span>)</span>
           </button>
           <button id="btn-export-json" type="button" class="btn">
             Exportar JSON
@@ -2348,7 +2370,7 @@
         const updateCount = items.filter((i) => i.isUpdate).length;
 
         document.getElementById("kpi-total").textContent = String(items.length);
-        document.getElementById("kpi-total-detail").textContent = `${multiCount} multi-fuente · ${updateCount} actualización${updateCount === 1 ? "" : "es"}`;
+        document.getElementById("kpi-total-detail").textContent = `${multiCount} multi-fuente · ${updateCount} ${updateCount === 1 ? "actualización" : "actualizaciones"}`;
 
         const statuses = data.meta.sourcesStatus || [];
         const activeCount = statuses.filter((s) => s.status === "active").length;
