@@ -729,7 +729,8 @@
       .masthead-copy { display: contents; }
       .masthead-emblem-btn { grid-column: 1; grid-row: 1 / span 2; align-self: start; }
       .kicker-meta { grid-column: 2; grid-row: 1; margin-bottom: 0; flex-direction: column; align-items: flex-start; gap: 2px; }
-      .kicker-sep-lead { display: none; }
+      .kicker-sep-lead, .kicker-row-meta .kicker-sep { display: none; }
+      .kicker-row-meta { flex-direction: column; align-items: flex-start; gap: 2px; }
       #digest-title { grid-column: 2; grid-row: 2; font-size: 24px; }
       #digest-subtitle { grid-column: 1 / -1; grid-row: 3; margin-top: 2px; }
       .search-wrap { flex: 1 1 100%; }
@@ -2036,7 +2037,7 @@
               <button type="button" class="icon-action-btn" data-action="toggle-compact" data-item-id="${escapeHtml(item.id)}" aria-expanded="${exp}">${exp ? "▾" : "▸"}</button>
             </div>
           </div>
-          ${exp ? `<div class="compact-details"><p>${highlightText(item.summary)}</p>${item.whyItMatters ? `<div class="callout-why"><strong>${escapeHtml(tr("why_matters"))}</strong> ${escapeHtml(item.whyItMatters)}</div>` : ""}${mk.note ? `<div class="callout-note"><strong>${escapeHtml(tr("note_lbl"))}</strong>${escapeHtml(mk.note)}</div>` : ""}${getCrossIntelChips(item)}</div>` : ""}
+          ${exp ? `<div class="compact-details"><p>${highlightText(item.summary)}</p>${item.whyItMatters ? `<div class="callout-why"><strong>${escapeHtml(tr("why_matters"))}</strong> ${escapeHtml(item.whyItMatters)}</div>` : ""}${mk.note ? `<div class="callout-note"><strong>${escapeHtml(tr("note_lbl"))}</strong> ${escapeHtml(mk.note)}</div>` : ""}${getCrossIntelChips(item)}</div>` : ""}
         </article>`;
       }
 
@@ -2071,7 +2072,7 @@
               ${item.isUpdate && item.updateNote ? `<div class="callout-update"><strong>${escapeHtml(tr("update_lbl"))}</strong> ${escapeHtml(item.updateNote)}</div>` : ""}
               ${sec.length ? `<div class="coverage-row"><span>${escapeHtml(tr("also_covered"))}</span>${sec.map((s) => `<span class="badge">${escapeHtml(s)}</span>`).join("")}</div>` : ""}
               ${item.paywalled && openLinks ? `<div class="callout-paywall"><strong>${escapeHtml(tr("open_contrast"))}</strong> ${openLinks}</div>` : ""}
-              ${mk.note ? `<div class="callout-note"><strong>${escapeHtml(tr("note_lbl"))}</strong>${escapeHtml(mk.note)}</div>` : ""}
+              ${mk.note ? `<div class="callout-note"><strong>${escapeHtml(tr("note_lbl"))}</strong> ${escapeHtml(mk.note)}</div>` : ""}
               ${getCrossIntelChips(item)}
             </div>
           </div>
