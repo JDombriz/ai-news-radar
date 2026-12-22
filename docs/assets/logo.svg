@@ -1,12 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="AI News Radar">
-  <rect width="64" height="64" rx="14" fill="#002233"/>
-  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" stroke="#C0D6EA" stroke-opacity="0.24" stroke-width="1.5"/>
-  <circle cx="32" cy="32" r="22" stroke="#C0D6EA" stroke-opacity="0.2" stroke-width="1.2"/>
-  <circle cx="32" cy="32" r="14.5" stroke="#C0D6EA" stroke-opacity="0.28" stroke-width="1.2"/>
-  <circle cx="32" cy="32" r="7" stroke="#C0D6EA" stroke-opacity="0.38" stroke-width="1.2"/>
-  <path d="M32 32 L47.55 16.45 A22 22 0 0 1 54 32 Z" fill="#E86A58" fill-opacity="0.24"/>
-  <path d="M32 10 A22 22 0 0 1 51.05 21" stroke="#E86A58" stroke-width="2.4" stroke-linecap="round"/>
-  <line x1="32" y1="32" x2="47.5" y2="16.5" stroke="#E86A58" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="43.5" cy="20.5" r="3" fill="#DDFF55"/>
-  <circle cx="32" cy="32" r="2.2" fill="#F6F2E8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="AI &amp; WIRED News Radar">
+  <defs>
+    <linearGradient id="nr-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F37B67"/>
+      <stop offset="52%" stop-color="#DF5441"/>
+      <stop offset="100%" stop-color="#C23A28"/>
+    </linearGradient>
+    <radialGradient id="nr-sheen" cx="26%" cy="16%" r="68%">
+      <stop offset="0%" stop-color="#FFFBF2" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FFFBF2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#nr-bg)"/>
+  <rect width="64" height="64" rx="16" fill="url(#nr-sheen)"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14.75" stroke="#FFFBF2" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Bold broadcast / radar arcs radiating cleanly from bottom-left beacon -->
+  <path d="M18.5 30 A15.5 15.5 0 0 1 34 45.5" stroke="#FFFBF2" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M18.5 18 A27.5 27.5 0 0 1 46 45.5" stroke="#FFFBF2" stroke-width="4.2" stroke-linecap="round"/>
+  <!-- Clean signal ray terminating neatly at the live lime beacon -->
+  <line x1="22.5" y1="41.5" x2="43.5" y2="20.5" stroke="#FFFBF2" stroke-opacity="0.82" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Bottom-left anchor beacon -->
+  <circle cx="18.5" cy="45.5" r="6.2" fill="#FFFBF2"/>
+  <circle cx="18.5" cy="45.5" r="2.7" fill="#001C2B"/>
+  <!-- High-visibility electric lime live ping -->
+  <circle cx="47.5" cy="16.5" r="5.6" fill="#DDFF55" stroke="#001C2B" stroke-width="2"/>
 </svg>

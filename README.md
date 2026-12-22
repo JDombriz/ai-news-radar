@@ -16,6 +16,7 @@ Este proyecto forma parte del ecosistema abierto de radares y documentación de 
 
 | Proyecto | Propósito | Web pública (GitHub Pages) | Repositorio |
 |:--|:--|:--|:--|
+| **AI Radar Suite (Hub)** | Hub ejecutivo unificado con KPIs y señales en vivo de toda la suite | [jdombriz.github.io](https://jdombriz.github.io/) | [JDombriz/JDombriz.github.io](https://github.com/JDombriz/JDombriz.github.io) |
 | **AI & WIRED News Radar** | Boletín diario y semanal curado de actualidad en IA y WIRED | [jdombriz.github.io/ai-news-radar](https://jdombriz.github.io/ai-news-radar/) | [JDombriz/ai-news-radar](https://github.com/JDombriz/ai-news-radar) |
 | **LLM Pricing Radar** | Seguimiento diario de precios de APIs LLM, simulador de costes e índice open-data | [jdombriz.github.io/llm-pricing-radar](https://jdombriz.github.io/llm-pricing-radar/) | [JDombriz/llm-pricing-radar](https://github.com/JDombriz/llm-pricing-radar) |
 | **AI Deprecation Radar** | Calendario diario de deprecaciones, retiradas y rutas de migración de modelos IA | [jdombriz.github.io/ai-deprecation-radar](https://jdombriz.github.io/ai-deprecation-radar/) | [JDombriz/ai-deprecation-radar](https://github.com/JDombriz/ai-deprecation-radar) |
@@ -27,17 +28,24 @@ Este proyecto forma parte del ecosistema abierto de radares y documentación de 
 ```text
 ai-news-radar/
 ├── .github/workflows/
-│   └── deploy-pages.yml      # Validación CI + despliegue en GitHub Pages
+│   └── deploy-pages.yml      # Tests + validación + despliegue en GitHub Pages
 ├── docs/
 │   ├── .nojekyll
+│   ├── manifest.webmanifest  # PWA instalable
 │   ├── index.html            # Plantilla HTML unificada (Pages + artefacto)
+│   ├── assets/               # logo.svg, icon-192.png, icon-512.png, og-card.png, pepe.jpg
 │   └── data/
 │       ├── index.json        # Catálogo dinámico de ediciones diarias y semanales
+│       ├── feed.xml          # Feed RSS 2.0 (25 entradas más recientes)
+│       ├── search-index.json # Índice ligero para búsqueda global en el archivo
+│       ├── trends.json       # Pulso histórico entre ediciones y entidades emergentes
 │       ├── daily/            # Ediciones diarias: YYYY-MM-DD.json
 │       └── weekly/           # Síntesis semanales: YYYY-Www.json
 ├── scripts/
 │   ├── validate_digest.py    # Validador estricto de esquema, URLs, frescura y deduplicación
-│   └── build_site.py         # Regeneración de index.json, artefactos HTML y stats semanales
+│   └── build_site.py         # index.json, feed.xml, search-index, trends, build-weekly y artefactos
+├── tests/
+│   └── test_pipeline.py      # Suite unittest de validación, generación e invariantes de plantilla
 ├── LICENSE
 └── README.md
 ```

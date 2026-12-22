@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2026-12-22T12:18:27Z",
+  "editionsCount": 2,
+  "totalItems": 32,
+  "dailyVolume": [
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "dateDisplay": "18 de diciembre de 2026",
+      "total": 18,
+      "categories": {
+        "Modelos y Lanzamientos": 2,
+        "Agentes y Producto": 2,
+        "Investigación y Papers": 4,
+        "Open-Source y Herramientas": 3,
+        "Seguridad y Regulación": 4,
+        "Hardware y Negocio": 3
+      }
+    },
+    {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "dateDisplay": "22 de diciembre de 2026",
+      "total": 14,
+      "categories": {
+        "Modelos y Lanzamientos": 3,
+        "Seguridad y Regulación": 2,
+        "Hardware y Negocio": 2,
+        "Open-Source y Herramientas": 3,
+        "Agentes y Producto": 2,
+        "Investigación y Papers": 2
+      }
+    }
+  ],
+  "categoryTotals": {
+    "Investigación y Papers": 6,
+    "Open-Source y Herramientas": 6,
+    "Seguridad y Regulación": 6,
+    "Modelos y Lanzamientos": 5,
+    "Hardware y Negocio": 5,
+    "Agentes y Producto": 4
+  },
+  "sourceTotals": {
+    "The Verge AI": 10,
+    "Hugging Face Blog y Daily Papers": 8,
+    "VentureBeat AI": 6,
+    "Simon Willison’s Weblog": 4,
+    "Ars Technica AI": 3,
+    "Ahead of AI (Sebastian Raschka)": 2,
+    "WIRED": 2,
+    "DeepLearning.AI (The Batch)": 2,
+    "MIT Technology Review AI": 2
+  },
+  "topTags": [
+    {
+      "tag": "Hugging Face",
+      "count": 6,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Benchmarks",
+      "count": 4,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Open Source",
+      "count": 4,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "OpenAI",
+      "count": 4,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Nvidia",
+      "count": 3,
+      "editionsCount": 1,
+      "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Anthropic",
+      "count": 3,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Agentes",
+      "count": 3,
+      "editionsCount": 1,
+      "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Privacidad",
+      "count": 3,
+      "editionsCount": 1,
+      "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Simon Willison",
+      "count": 3,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Pesos abiertos",
+      "count": 2,
+      "editionsCount": 1,
+      "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "MoE",
+      "count": 2,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "DeepSeek",
+      "count": 2,
+      "editionsCount": 1,
+      "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Sebastian Raschka",
+      "count": 2,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Inferencia",
+      "count": 2,
+      "editionsCount": 1,
+      "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Meta",
+      "count": 2,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "WIRED",
+      "count": 2,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Datasette",
+      "count": 2,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "SQLite",
+      "count": 2,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    }
+  ]
+}
