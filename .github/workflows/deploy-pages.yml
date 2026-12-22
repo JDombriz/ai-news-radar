@@ -1,0 +1,88 @@
+name: Validate & Deploy AI News Radar
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Compile check Python scripts
+        run: python3 -m py_compile scripts/*.py
+
+      - name: Validate daily and weekly JSON editions
+        run: |
+          shopt -s nullglob
+          files=(docs/data/daily/*.json docs/data/weekly/*.json)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "No JSON editions found yet."
+          fi
+          for f in "${files[@]}"; do
+            echo "Validating $f"
+            python3 scripts/validate_digest.py "$f"
+          done
+
+      - name: Validate HTML embedded JavaScript syntax
+        run: |
+          node -e '
+            const fs = require("fs");
+            const html = fs.readFileSync("docs/index.html", "utf8");
+            const scripts = [...html.matchAll(/<script(?![^>]*type="application\/json")[^>]*>([\s\S]*?)<\/script>/gi)];
+            if (scripts.length === 0) throw new Error("No JS script block found");
+            scripts.forEach((m, i) => {
+              new Function(m[1]);
+              console.log(`JS block ${i}: OK`);
+            });
+          '
+
+  deploy:
+    needs: validate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Wait for artifact propagation
+        run: sleep 5
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
