@@ -498,17 +498,16 @@
       border-radius: 7px;
     }
 
-    /* Barra de histórico en modo GitHub Pages */
+    /* Barra de histórico integrada y discreta en el masthead */
     .history-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       align-items: center;
       justify-content: space-between;
-      padding: 9px 12px;
-      border-radius: 10px;
-      background: var(--card);
-      border: 1px solid var(--card-border);
+      padding: 10px 0 0;
+      border-top: 1px solid var(--card-border);
+      background: transparent;
     }
 
     .history-group {
@@ -520,25 +519,27 @@
 
     .segmented {
       display: inline-flex;
+      padding: 2px;
       border: 1px solid var(--card-border);
       border-radius: 8px;
-      overflow: hidden;
       background: var(--content);
     }
 
     .segmented button {
-      border: 0;
+      border: 1px solid transparent;
+      border-radius: 6px;
       background: transparent;
       color: var(--muted-foreground);
-      padding: 5px 11px;
+      padding: 4px 10px;
       font-size: 12px;
       font-weight: 600;
-      transition: background 0.15s ease, color 0.15s ease;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
 
     .segmented button.active {
-      background: var(--primary);
-      color: var(--primary-foreground);
+      background: var(--secondary);
+      border-color: var(--border);
+      color: var(--foreground);
     }
 
     .control {
@@ -1672,6 +1673,267 @@
       font-size: 12px;
       color: var(--muted-foreground);
     }
+
+    /* Desplegable Datos en cabecera */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown summary {
+      list-style: none;
+    }
+
+    .dropdown summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 6px);
+      min-width: 224px;
+      padding: 6px;
+      border-radius: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: var(--surface-shadow, 0 12px 28px rgba(0, 12, 20, 0.36));
+      z-index: 50;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .dropdown-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      border: 0;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--foreground);
+      font-size: 12.5px;
+      font-weight: 600;
+      text-align: left;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .dropdown-item span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted-foreground);
+    }
+
+    .dropdown-item:hover {
+      background: var(--secondary);
+      text-decoration: none;
+    }
+
+    /* Barra desplegable de analítica (Radiografía de la edición) */
+    .analytics-toggle-wrap {
+      margin-bottom: 18px;
+    }
+
+    .analytics-toggle-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--card-border);
+      background: var(--card);
+      color: var(--foreground);
+      font-size: 13px;
+      font-weight: 600;
+      text-align: left;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .analytics-toggle-btn:hover {
+      border-color: var(--border);
+      background: var(--content);
+    }
+
+    .analytics-toggle-left {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .analytics-toggle-kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .analytics-panel {
+      margin-top: 12px;
+    }
+
+    /* Conmutador de vista Editorial / Rejilla */
+    .results-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .view-switch {
+      display: inline-flex;
+      padding: 2px;
+      border-radius: 8px;
+      border: 1px solid var(--card-border);
+      background: var(--content);
+      font-family: var(--font-sans);
+    }
+
+    .view-switch-btn {
+      border: 0;
+      border-radius: 6px;
+      padding: 4px 10px;
+      background: transparent;
+      color: var(--muted-foreground);
+      font-size: 12px;
+      font-weight: 600;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+
+    .view-switch-btn:hover {
+      color: var(--foreground);
+    }
+
+    .view-switch-btn.active {
+      background: var(--card);
+      color: var(--foreground);
+      box-shadow: 0 1px 2px rgba(0, 12, 20, 0.18);
+    }
+
+    /* Vista Editorial (1 columna fluida con rail lateral) */
+    .news-list-editorial {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--border);
+    }
+
+    .news-list-editorial .news-card {
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--card-border);
+      border-radius: 0;
+      box-shadow: none;
+      padding: 20px 8px;
+      gap: 10px;
+      transition: background 0.14s ease, opacity 0.16s ease;
+    }
+
+    .news-list-editorial .news-card:hover {
+      background: color-mix(in srgb, var(--card) 55%, transparent);
+      transform: none;
+    }
+
+    @media (min-width: 860px) {
+      .news-list-editorial .news-card {
+        display: grid;
+        grid-template-columns: 196px minmax(0, 1fr);
+        column-gap: 28px;
+        row-gap: 10px;
+        align-items: start;
+        padding: 22px 10px;
+      }
+      .news-list-editorial .card-footer {
+        grid-column: 2;
+        padding-top: 8px;
+        border-top: 0;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .news-list-editorial .card-main-wrap {
+        display: contents;
+      }
+      .news-list-editorial .card-meta-top {
+        grid-column: 1;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 7px;
+        margin-bottom: 0;
+        padding-top: 3px;
+      }
+      .news-list-editorial .card-body {
+        grid-column: 2;
+        min-width: 0;
+      }
+    }
+
+    .news-list-editorial .news-card.impact-high {
+      border-left: 3px solid var(--accent);
+      padding-left: 16px;
+    }
+
+    .news-list-editorial .news-card.impact-high .card-title {
+      font-size: 21px;
+      line-height: 1.24;
+    }
+
+    .news-list-editorial .news-card.impact-context {
+      padding-top: 14px;
+      padding-bottom: 14px;
+    }
+
+    .news-list-editorial .news-card.impact-context .card-title {
+      font-size: 17px;
+    }
+
+    /* Diferenciación por impacto en rejilla */
+    .news-grid .news-card.impact-high {
+      border-left: 3px solid var(--accent);
+    }
+
+    .news-grid .news-card.impact-high .card-title {
+      font-size: 20px;
+    }
+
+    .news-grid .news-card.impact-context {
+      padding: 15px 17px;
+    }
+
+    .news-grid .news-card.impact-context .card-title {
+      font-size: 17px;
+    }
+
+    /* Etiquetas inline ligeras en tarjetas (sin bordes ni píldoras) */
+    .card-tag-inline {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted-foreground);
+      cursor: pointer;
+    }
+
+    .card-tag-inline:hover {
+      color: var(--foreground);
+      text-decoration: underline;
+    }
+
+    .card-tag-inline.active {
+      color: var(--accent);
+      font-weight: 700;
+    }
   </style>
 </head>
 <body data-mode="artifact">
@@ -1722,7 +1984,7 @@
               <span class="kicker-sep" aria-hidden="true">·</span>
               <span id="date-badge">Cargando…</span>
               <span class="kicker-sep" aria-hidden="true">·</span>
-              <span id="schema-badge">Esquema v2.0</span>
+              <span id="read-time-badge">~5 min lectura</span>
             </div>
             <h1 id="digest-title">AI &amp; WIRED News Radar</h1>
             <p id="digest-subtitle" class="subtitle">
@@ -1732,18 +1994,17 @@
         </div>
 
         <div class="toolbar-actions">
-          <a id="link-pages-history" class="btn btn-ghost hidden" href="https://jdombriz.github.io/ai-news-radar/" target="_blank" rel="noopener noreferrer">
-            Histórico ↗
-          </a>
           <button id="btn-export-favs" type="button" class="btn btn-ghost">
             <span>★ Favoritas (<span id="favs-count">0</span>)</span>
           </button>
-          <button id="btn-export-json" type="button" class="btn">
-            Exportar JSON
-          </button>
-          <button id="btn-open-load" type="button" class="btn btn-primary">
-            Cargar JSON
-          </button>
+          <details id="data-dropdown" class="dropdown">
+            <summary class="btn btn-ghost">Datos ▾</summary>
+            <div class="dropdown-menu" role="menu">
+              <button id="btn-export-json" type="button" class="dropdown-item" role="menuitem">Exportar JSON <span>.json</span></button>
+              <button id="btn-open-load" type="button" class="dropdown-item" role="menuitem">Cargar / Reutilizar JSON <span>v2.0</span></button>
+              <a id="link-pages-history" class="dropdown-item hidden" role="menuitem" href="https://jdombriz.github.io/ai-news-radar/" target="_blank" rel="noopener noreferrer">Histórico en Pages <span>↗</span></a>
+            </div>
+          </details>
         </div>
       </div>
 
@@ -1805,33 +2066,44 @@
       <div id="source-status-grid" class="source-status-grid"></div>
     </section>
 
-    <!-- Gráficos interactivos -->
-    <section class="charts-grid" aria-label="Gráficos de distribución">
-      <div class="surface">
-        <div class="section-head">
-          <h2>Distribución por categoría</h2>
-          <span class="section-note">Clic para filtrar</span>
-        </div>
-        <div id="category-chart" class="bar-list"></div>
-      </div>
+    <!-- Analítica desplegable (gráficos + Top 15 temas) -->
+    <div class="analytics-toggle-wrap">
+      <button id="btn-toggle-analytics" type="button" class="analytics-toggle-btn" aria-expanded="false" aria-controls="analytics-panel">
+        <span class="analytics-toggle-left">
+          <span class="analytics-toggle-kicker">Radiografía de la edición</span>
+          <span class="section-note">Gráficos por categoría, fuente y Top 15 temas</span>
+        </span>
+        <span id="analytics-chevron" class="mono-note">▾</span>
+      </button>
 
-      <div class="surface">
-        <div class="section-head">
-          <h2>Cobertura por fuente</h2>
-          <span class="section-note">Primaria y multi-fuente</span>
-        </div>
-        <div id="source-chart" class="bar-list"></div>
-      </div>
-    </section>
+      <div id="analytics-panel" class="analytics-panel hidden">
+        <section class="charts-grid" aria-label="Gráficos de distribución">
+          <div class="surface">
+            <div class="section-head">
+              <h2>Distribución por categoría</h2>
+              <span class="section-note">Clic para filtrar</span>
+            </div>
+            <div id="category-chart" class="bar-list"></div>
+          </div>
 
-    <!-- Nube de entidades -->
-    <section class="surface" style="margin-bottom:20px;">
-      <div class="section-head">
-        <h2>Temas y entidades clave</h2>
-        <span class="section-note">Clic para filtrar</span>
+          <div class="surface">
+            <div class="section-head">
+              <h2>Cobertura por fuente</h2>
+              <span class="section-note">Primaria y multi-fuente</span>
+            </div>
+            <div id="source-chart" class="bar-list"></div>
+          </div>
+        </section>
+
+        <section class="surface">
+          <div class="section-head">
+            <h2>Top temas y entidades</h2>
+            <span class="section-note">Los 15 más frecuentes · clic para filtrar</span>
+          </div>
+          <div id="tag-cloud" class="tag-cloud"></div>
+        </section>
       </div>
-      <div id="tag-cloud" class="tag-cloud"></div>
-    </section>
+    </div>
 
     <!-- Filtros -->
     <section class="surface filters-box" aria-label="Filtros">
@@ -1875,8 +2147,14 @@
     <!-- Noticias -->
     <main>
       <div class="results-bar">
-        <div id="results-count">Mostrando 0 noticias</div>
-        <div id="active-filter-pills" class="active-pills"></div>
+        <div class="results-left">
+          <div id="results-count">Mostrando 0 noticias</div>
+          <div id="active-filter-pills" class="active-pills"></div>
+        </div>
+        <div class="view-switch" role="group" aria-label="Vista de noticias">
+          <button id="btn-view-editorial" type="button" class="view-switch-btn active">Editorial</button>
+          <button id="btn-view-grid" type="button" class="view-switch-btn">Rejilla</button>
+        </div>
       </div>
       <div id="news-container" class="news-sections"></div>
     </main>
@@ -1906,7 +2184,7 @@
 
         <div class="footer-meta">
           <h3>Datos abiertos y licencia</h3>
-          <p>AI &amp; WIRED News Radar · Esquema v2.0 con datos separados del visor para reutilización y archivo histórico.</p>
+          <p>AI &amp; WIRED News Radar · <span id="schema-badge">Esquema v2.0</span> con datos separados del visor para reutilización y archivo histórico.</p>
           <div class="footer-meta-actions">
             <a href="data/index.json" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">index.json (catálogo) ↗</a>
           </div>
@@ -1971,6 +2249,8 @@
       const PAGES_BASE_URL = "https://jdombriz.github.io/ai-news-radar/";
       const STORAGE_KEY_USER = "ai-news-radar-state-v1";
       const STORAGE_KEY_THEME = "ai-news-radar-theme-v1";
+      const STORAGE_KEY_SUITE_THEME = "ai-radar-suite-theme";
+      const STORAGE_KEY_VIEW = "ai-news-radar-view-v1";
       const EDITORIAL_FONTS_ID = "ai-radar-editorial-fonts";
       const EDITORIAL_FONTS_URL = "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap";
 
@@ -2001,6 +2281,8 @@
         selectedTag: "",
         searchQuery: "",
         sourcesPanelOpen: false,
+        analyticsPanelOpen: false,
+        viewMode: loadViewMode(),
         userMarks: loadUserMarks()
       };
 
@@ -2081,6 +2363,45 @@
         document.head.appendChild(link);
       }
 
+      function loadViewMode() {
+        try {
+          const v = localStorage.getItem(STORAGE_KEY_VIEW);
+          return v === "grid" || v === "editorial" ? v : "editorial";
+        } catch (_err) {
+          return "editorial";
+        }
+      }
+
+      function setViewMode(mode) {
+        appState.viewMode = mode === "grid" ? "grid" : "editorial";
+        try {
+          localStorage.setItem(STORAGE_KEY_VIEW, appState.viewMode);
+        } catch (_err) {
+          // Ignorar
+        }
+        renderViewSwitch();
+        renderNews();
+      }
+
+      function renderViewSwitch() {
+        const btnEd = document.getElementById("btn-view-editorial");
+        const btnGrid = document.getElementById("btn-view-grid");
+        if (btnEd && btnGrid) {
+          btnEd.classList.toggle("active", appState.viewMode === "editorial");
+          btnGrid.classList.toggle("active", appState.viewMode === "grid");
+        }
+      }
+
+      function renderAnalyticsPanel() {
+        const panel = document.getElementById("analytics-panel");
+        const chevron = document.getElementById("analytics-chevron");
+        const btn = document.getElementById("btn-toggle-analytics");
+        if (!panel || !chevron || !btn) return;
+        panel.classList.toggle("hidden", !appState.analyticsPanelOpen);
+        btn.setAttribute("aria-expanded", String(appState.analyticsPanelOpen));
+        chevron.textContent = appState.analyticsPanelOpen ? "▴" : "▾";
+      }
+
       function setupTheme() {
         const root = document.documentElement;
         const hostBg = getComputedStyle(root).getPropertyValue("--background").trim();
@@ -2091,7 +2412,7 @@
           ensureEditorialFonts();
           let saved = null;
           try {
-            saved = localStorage.getItem(STORAGE_KEY_THEME);
+            saved = localStorage.getItem(STORAGE_KEY_SUITE_THEME) || localStorage.getItem(STORAGE_KEY_THEME);
           } catch (_err) {
             saved = null;
           }
@@ -2112,6 +2433,7 @@
         const btn = document.getElementById("btn-theme-toggle");
         btn.textContent = theme === "light" ? "🌙 Oscuro" : "☀️ Claro";
         try {
+          localStorage.setItem(STORAGE_KEY_SUITE_THEME, theme);
           localStorage.setItem(STORAGE_KEY_THEME, theme);
         } catch (_err) {
           // Ignorar
@@ -2225,6 +2547,8 @@
         renderHighlights();
         renderKPIs();
         renderSourcesStatus();
+        renderAnalyticsPanel();
+        renderViewSwitch();
         renderCharts();
         renderTagCloud();
         populateSourceSelect();
@@ -2240,6 +2564,13 @@
 
         document.getElementById("edition-type-badge").textContent = isWeekly ? "Síntesis Semanal" : "Edición Diaria";
         document.getElementById("date-badge").textContent = meta.dateDisplay || meta.date;
+        const totalWords = data.items.reduce((acc, it) => {
+          const text = [it.title, it.summary, it.whyItMatters].filter(Boolean).join(" ").trim();
+          return acc + (text ? text.split(/\s+/).length : 0);
+        }, 0);
+        const estMinutes = Math.max(1, Math.round(totalWords / 190));
+        const readBadge = document.getElementById("read-time-badge");
+        if (readBadge) readBadge.textContent = `~${estMinutes} min lectura`;
         document.getElementById("schema-badge").textContent = `Esquema v${data.schemaVersion}`;
         document.getElementById("digest-title").textContent = meta.title;
         document.getElementById("digest-subtitle").textContent = meta.subtitle;
@@ -2498,8 +2829,13 @@
           (i.tags || []).forEach((t) => { counts[t] = (counts[t] || 0) + 1; });
         });
         const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+        const topTags = sorted.slice(0, 15);
+        if (appState.selectedTag && !topTags.some(([t]) => t === appState.selectedTag)) {
+          const activeEntry = sorted.find(([t]) => t === appState.selectedTag);
+          if (activeEntry) topTags.push(activeEntry);
+        }
         const cloud = document.getElementById("tag-cloud");
-        cloud.innerHTML = sorted.map(([tag, cnt]) => {
+        cloud.innerHTML = topTags.map(([tag, cnt]) => {
           const active = appState.selectedTag === tag ? "active" : "";
           return `<button type="button" class="tag-btn ${active}" data-action="filter-tag" data-tag="${escapeHtml(tag)}">${escapeHtml(tag)} · ${cnt}</button>`;
         }).join("");
@@ -2628,6 +2964,7 @@
             grouped.push({ cat: "Otras", colorVar: "var(--accent)", items: others });
           }
 
+          const listClass = appState.viewMode === "grid" ? "news-grid" : "news-list-editorial";
           container.innerHTML = grouped.map((g) => {
             const countLabel = `${String(g.items.length).padStart(2, "0")} nota${g.items.length === 1 ? "" : "s"}`;
             return `
@@ -2638,14 +2975,15 @@
                   <span class="group-rule" aria-hidden="true"></span>
                   <span class="group-count">${countLabel}</span>
                 </div>
-                <div class="news-grid">
+                <div class="${listClass}">
                   ${g.items.map(renderCardHtml).join("")}
                 </div>
               </section>
             `;
           }).join("");
         } else {
-          container.innerHTML = `<div class="news-grid">${filtered.map(renderCardHtml).join("")}</div>`;
+          const listClass = appState.viewMode === "grid" ? "news-grid" : "news-list-editorial";
+          container.innerHTML = `<div class="${listClass}">${filtered.map(renderCardHtml).join("")}</div>`;
         }
       }
 
@@ -2686,13 +3024,14 @@
           ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`
           : escapeHtml(item.title);
 
-        const tagsHtml = (item.tags || []).map((t) =>
-          `<button type="button" class="tag-btn ${appState.selectedTag === t ? "active" : ""}" data-action="filter-tag" data-tag="${escapeHtml(t)}">#${escapeHtml(t)}</button>`
+        const impactMod = item.impact === "Alto" ? "impact-high" : (item.impact === "Contexto" ? "impact-context" : "");
+        const tagsHtml = (item.tags || []).slice(0, 3).map((t) =>
+          `<button type="button" class="card-tag-inline ${appState.selectedTag === t ? "active" : ""}" data-action="filter-tag" data-tag="${escapeHtml(t)}">#${escapeHtml(t)}</button>`
         ).join("");
 
         return `
-          <article class="news-card ${mark.read ? "is-read" : ""}">
-            <div>
+          <article class="news-card ${impactMod} ${mark.read ? "is-read" : ""}">
+            <div class="card-main-wrap">
               <div class="card-meta-top">
                 <div class="card-byline">
                   <span class="group-dot" style="width:7px;height:7px;background:${dotColor};"></span>
@@ -2708,12 +3047,14 @@
                 </div>
               </div>
 
-              <h3 class="card-title">${titleHtml}</h3>
-              <p class="card-summary">${escapeHtml(item.summary)}</p>
-              ${whyBox}
-              ${updateBox}
-              ${coverageHtml}
-              ${paywallBox}
+              <div class="card-body">
+                <h3 class="card-title">${titleHtml}</h3>
+                <p class="card-summary">${escapeHtml(item.summary)}</p>
+                ${whyBox}
+                ${updateBox}
+                ${coverageHtml}
+                ${paywallBox}
+              </div>
             </div>
 
             <div class="card-footer">
@@ -2918,6 +3259,24 @@
           renderSourcesStatus();
         });
 
+        // Radiografía desplegable (gráficos + Top 15 temas)
+        document.getElementById("btn-toggle-analytics").addEventListener("click", () => {
+          appState.analyticsPanelOpen = !appState.analyticsPanelOpen;
+          renderAnalyticsPanel();
+        });
+
+        // Conmutador Editorial / Rejilla
+        document.getElementById("btn-view-editorial").addEventListener("click", () => setViewMode("editorial"));
+        document.getElementById("btn-view-grid").addEventListener("click", () => setViewMode("grid"));
+
+        // Cerrar desplegable Datos al hacer clic fuera
+        const dataDropdown = document.getElementById("data-dropdown");
+        document.addEventListener("click", (e) => {
+          if (dataDropdown && dataDropdown.open && !dataDropdown.contains(e.target)) {
+            dataDropdown.open = false;
+          }
+        });
+
         // Filtros
         const searchInput = document.getElementById("search-input");
         const clearBtn = document.getElementById("btn-clear-search");
@@ -3002,6 +3361,7 @@
 
         // Exportar JSON
         document.getElementById("btn-export-json").addEventListener("click", () => {
+          if (dataDropdown) dataDropdown.open = false;
           if (!appState.currentData) return;
           const blob = new Blob([JSON.stringify(appState.currentData, null, 2)], { type: "application/json;charset=utf-8" });
           const url = URL.createObjectURL(blob);
@@ -3021,6 +3381,7 @@
         const fileInput = document.getElementById("file-input-json");
 
         document.getElementById("btn-open-load").addEventListener("click", () => {
+          if (dataDropdown) dataDropdown.open = false;
           textarea.value = appState.currentData ? JSON.stringify(appState.currentData, null, 2) : "";
           loadErr.classList.add("hidden");
           fileInput.value = "";
@@ -3112,6 +3473,7 @@
           if (e.key === "Escape") {
             loadModal.classList.add("hidden");
             favModal.classList.add("hidden");
+            if (dataDropdown) dataDropdown.open = false;
           }
         });
       }
