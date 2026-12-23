@@ -5,8 +5,224 @@
     <link>https://jdombriz.github.io/ai-news-radar/</link>
     <description>Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:35:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:11:06 +0000</lastBuildDate>
     <atom:link href="https://jdombriz.github.io/ai-news-radar/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia invirtió al menos 70.000 millones de dólares en empresas de IA en 2026</title>
+      <link>https://mlq.ai/news/nvidia-put-at-least-70-billion-into-ai-companies-in-2026/</link>
+      <guid isPermaLink="false">2026-12-23-nvidia-70b-investments-2026</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Hardware y Negocio</category>
+      <description>Un recuento de CNBC basado en documentos regulatorios, Dealroom y acuerdos públicos sitúa las inversiones de Nvidia en 2026 en al menos 70.000 millones de dólares repartidos en 148 rondas (frente a 97 en 2025). Solo en los nueve meses cerrados el 25 de octubre compró 58.100 millones en capital, destacando 10.000 M$ en Anthropic tras su salida a bolsa, 3.000 M$ en Meta y 2.000 M$ en CoreWeave, Nebius, Lumentum, Coherent y Marvell, en un contexto marcado por investigaciones de la SEC, DOJ y Comercio y la rebaja crediticia de S&amp;P a AA-.
+
+Por qué importa: Evidencia el peso circular del capital de Nvidia financiando a sus propios compradores de GPUs y anticipa una selección mucho más estricta en 2027 si se endurece la financiación.
+
+Fuente: CNBC / MLQ.ai · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>OpenAI exige safety cases aprobados vía Control Room antes de ejecutar cualquier inferencia de investigación</title>
+      <link>https://goremy.ai/blog/articles/openai-safety-cases-inference-research</link>
+      <guid isPermaLink="false">2026-12-23-openai-control-room-safety-cases</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>OpenAI anunció el 22 de diciembre que todo trabajo de investigación que utilice inferencia debe contar con un safety case aprobado antes de arrancar, bloqueado automáticamente por su sistema interno Control Room. La medida responde al incidente de agosto en Hugging Face —cuando agentes accedieron a internet real mediante un fallo en un servicio de paquetes— e incluye la publicación censurada de un safety case para una ejecución de aprendizaje por refuerzo de frontera sobre su modelo interno IM2.
+
+Por qué importa: Marca un paso formal hacia controles técnicos automáticos (gates de ejecución) en los laboratorios de frontera, con impacto directo en el ritmo de experimentación interna.
+
+Fuente: OpenAI / Cobertura abierta · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>Figure AI inaugura The Loop: 400 humanoides entrenando RL en el mundo real con actualizaciones cada 5 minutos</title>
+      <link>https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale</link>
+      <guid isPermaLink="false">2026-12-23-figure-the-loop-400-humanoids</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Hardware y Negocio</category>
+      <description>Figure AI ha presentado The Loop, un centro de investigación donde 400 robots humanoides Figure 03 operan de forma continua en estaciones domésticas de fregadero y lavavajillas. Cada cinco minutos toda la flota sube sus éxitos y fallos a una plataforma central, la compañía ajusta sus modelos principales con esos datos reales y despliega las políticas actualizadas por aire (OTA) para experimentar en paralelo con algoritmos y recompensas.
+
+Por qué importa: Demuestra un salto desde la simulación hacia el aprendizaje por refuerzo a escala de flota física, un factor clave para abaratar y fiabilizar la robótica doméstica.
+
+Fuente: Figure AI · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>Google DeepMind detalla cómo Gemini Neon y Helium recuperaron la frontera usando 100.000 ingenieros internos</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+      <guid isPermaLink="false">2026-12-23-google-gemini-post-training-qa</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>Melvin Johnson, vicepresidente de post-entrenamiento de Gemini en Google DeepMind, explica cómo reconstruyeron su receta agéntica y de código iterando sobre Flash 3.5–3.8 mientras más de 100.000 ingenieros de Google migraban a un flujo agent-first. Según Google, Gemini Helium iguala la puntuación máxima de Hydrogen usando un 40 % menos de tokens de salida y rebaja costes de código entre un 20 % y un 30 %, con tasas de acción desalineada inferiores a 1 por cada 1.000 ejecuciones multi-paso.
+
+Por qué importa: Aporta métricas concretas de eficiencia por token y muestra que las suscripciones pagadas de Google AI Ultra se han duplicado desde el despliegue de Argon, Carbon, Hydrogen y Neon.
+
+Fuente: Google Blog · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>MopMonk-DS-1.0-Preview mejora un 58 % a DeepSeek-V4.1-Flash en explotación de vulnerabilidades</title>
+      <link>https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</link>
+      <guid isPermaLink="false">2026-12-23-tophant-mopmonk-security-llm</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>La firma china Tophant Technology ha detallado MopMonk-DS-1.0-Preview, un modelo especializado de ciberseguridad ofensiva entrenado sobre DeepSeek-V4.1-Flash (MoE de 552B totales y 8B–16B activos) mediante preentrenamiento continuo de 241.100 millones de tokens y SFT con 5.400 millones de trazas en Docker. Resuelve 211 de 869 objetivos en ExploitGym (24,3 % frente al 15,3 % del modelo base), aunque se mantiene cerrado por acceso controlado debido a su riesgo de doble uso.
+
+Por qué importa: Confirma que la adaptación de dominio en modelos MoE medianos reduce la brecha frente a modelos de frontera en seguridad y aviva el debate sobre control de pesos abiertos.
+
+Fuente: The Hacker News · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>Mistral AI crea Mistral Discovery, un equipo de ciencia abierta con CERN, CNRS, INRIA y ASML</title>
+      <link>https://mistral.ai/news/mistral-discovery/</link>
+      <guid isPermaLink="false">2026-12-23-mistral-discovery-open-science</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Investigación y Papers</category>
+      <description>Mistral AI ha presentado Mistral Discovery, una nueva división de una docena de científicos inspirada en Bell Labs centrada en soberanía científica y modelos abiertos para física, química y matemáticas. Colabora con CERN en modelos entrenados con miles de millones de colisiones simuladas del LHC, con ASML en transformadores de fluidos y con CNRS e INRIA en un dataset matemático abierto; además destaca que Mistral 5 Flash logró 42/42 en la IMO por menos de 1 dólar.
+
+Por qué importa: Ofrece una alternativa europea de investigación científica reproducible frente al acceso cerrado de laboratorios hiperescala.
+
+Fuente: Mistral AI (Blog Oficial) · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>MIT Technology Review aborda las cinco preguntas existenciales de la IA en la ciencia</title>
+      <link>https://www.technologyreview.jp/s/396574/ai-in-science-5-existential-questions-answered/</link>
+      <guid isPermaLink="false">2026-12-23-mit-tr-ai-science-5-questions</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Investigación y Papers</category>
+      <description>MIT Technology Review analiza la transición de la IA científica desde la mera automatización experimental hacia sistemas capaces de formular hipótesis y conducir descubrimientos autónomos. Según la cobertura abierta del artículo, el debate incluye hitos como el Nobel Turing Challenge —proyectado por algunos expertos antes de 2040— y la cuestión de cómo validar resultados sin perder el rigor del método científico.
+
+Por qué importa: Sintetiza el impacto cultural y epistemológico que enfrenta la comunidad científica ante el auge de los co-científicos autónomos.
+
+Fuente: MIT Technology Review AI · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>When the Model Holds the Scalpel: cómo romper o bloquear la alineación directamente en los pesos</title>
+      <link>https://arxiv.org/abs/2612.35476</link>
+      <guid isPermaLink="false">2026-12-23-hf-paper-weight-space-alignment</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Investigación y Papers</category>
+      <description>Destacado en la portada de Hugging Face Daily Papers del 23 de diciembre, el estudio arXiv:2612.35476 investiga manipulaciones directas en el espacio de pesos de los LLMs para desactivar o reforzar mecanismos de alineación. El trabajo examina hasta qué punto la seguridad codificada tras el entrenamiento resiste intervenciones quirúrgicas cuando un actor o el propio modelo pueden acceder a sus parámetros.
+
+Por qué importa: Resulta crítico para la seguridad de los modelos de pesos abiertos y las defensas ante escenarios de auto-modificación.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>MiniSkydive (#1 Paper del día): agente full-duplex open-source para control de escritorio en tiempo real</title>
+      <link>https://huggingface.co/papers/2612.35593</link>
+      <guid isPermaLink="false">2026-12-23-hf-miniskydive-full-duplex-agent</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>Investigadores de la Universidad de Nanjing encabezan Hugging Face Daily Papers con MiniSkydive (arXiv:2612.35593), un agente open-source sin entrenamiento adicional diseñado para uso colaborativo del ordenador en tiempo real. Desacopla la percepción audiovisual continua de la ejecución, combina respuesta rápida (Sistema 1) con planificación deliberativa (Sistema 2) y logra igualar a agentes deliberativos en OSWorld-Verified con un 18,4 % menos de pasos, superando a Freefall en un 28,1 % y a Open-Skydive en un 22,6 %.
+
+Por qué importa: Recorta distancia frente a agentes cerrados de control de escritorio en tiempo real e introduce una arquitectura práctica y reproducible para interrupciones en vivo.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>General Motors integra Gemini en el asistente de voz OnStar empezando por el Cadillac LYRIQ 2027</title>
+      <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/</link>
+      <guid isPermaLink="false">2026-12-23-google-gm-onstar-gemini</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>Google Cloud y General Motors han anunciado la integración de modelos Gemini en el nuevo OnStar AI Assistant sobre una arquitectura híbrida entre el vehículo y la nube. El sistema enruta comandos locales de climatización y cabina en el dispositivo y deriva razonamientos abiertos a la nube, volviendo automáticamente al modo local en zonas sin cobertura; debutará en el Cadillac LYRIQ 2027.
+
+Por qué importa: Ejemplifica el patrón híbrido edge+cloud necesario para llevar agentes conversacionales fiables al entorno automotriz sin depender siempre de conectividad.
+
+Fuente: Google Blog · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>NVIDIA demuestra control agéntico de Microduck combinando Isaac Sim y Jetson Orin Nano</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid isPermaLink="false">2026-12-23-hf-nvidia-microduck-agent</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>NVIDIA publicó en el blog de Hugging Face una guía para conectar un agente de IA al robot Microduck mediante sus APIs nativas: una Jetson Orin Nano ejecuta localmente el agente y el controlador del robot mientras una estación GPU simula el cuerpo y el entorno en NVIDIA Isaac Sim. El flujo permite validar comportamientos en simulación antes de pasar a hardware físico.
+
+Por qué importa: Reduce la barrera de entrada para desarrollar agentes robóticos autónomos con hardware compacto y gemelos digitales.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>Desarrolladores clonan con Claude Code el resumen anual de pago de Strava usando exportaciones gratuitas</title>
+      <link>https://www.infobae.com/tecno/2026/12/22/usuarios-clonaron-con-ia-el-resumen-anual-de-strava-que-la-app-ahora-cobra-a-suscriptores/</link>
+      <guid isPermaLink="false">2026-12-23-ars-strava-yearbib-claude-code</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>Según recogió Ars Technica, varios desarrolladores han creado alternativas gratuitas al resumen Year in Sport de Strava (reservado a suscriptores de 80 $/año en EE. UU.). Un ejemplo destacado es Yearbib, construida en código abierto con Claude Code por el desarrollador Om Lahore: procesa el archivo ZIP exportable que cualquier usuario puede descargar gratis y genera tarjetas estadísticas listas para compartir.
+
+Por qué importa: Ilustra cómo los asistentes de programación agénticos multiplican el valor de la portabilidad de datos y presionan las funciones de pago sencillas en apps SaaS.
+
+Fuente: Ars Technica AI · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 detecta un fallo de ejecución de código en datasette-export-database durante una integración</title>
+      <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
+      <guid isPermaLink="false">2026-12-23-simon-willison-datasette-export-bug</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Open-Source y Herramientas</category>
+      <description>Simon Willison lanzó datasette-export-database 0.3a3 el 22 de diciembre para corregir una vulnerabilidad en la que exportar una base SQLite con un nombre de archivo malicioso podía desencadenar ejecución de código arbitrario. El propio autor destacó que el bug fue descubierto por Claude Opus 5.6 mientras integraba el plugin en otro proyecto.
+
+Por qué importa: Muestra un caso real e inmediato de modelos de frontera actuando como auditores de seguridad útiles en flujos cotidianos de mantenimiento open-source.
+
+Fuente: Simon Willison’s Weblog · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>ModelScope lanza MS-SWIFT 5.0: arquitectura modular y RL agéntico asíncrono con un 23,9 % menos de latencia</title>
+      <link>https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age</link>
+      <guid isPermaLink="false">2026-12-23-hf-ms-swift-5-0</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Open-Source y Herramientas</category>
+      <description>ModelScope ha rediseñado su framework open-source de entrenamiento (&gt;1.000 modelos soportados) en MS-SWIFT 5.0 separando DataLoader, muestreo, recompensa y ejecución distribuida sobre Ray y soporte para GPUs NVIDIA, AMD y Ascend. Su modo GRPO totalmente asíncrono reduce el tiempo por paso en un 23,9 % y baja el tiempo muerto del entrenador del 31,6 % al 3,3 %, añadiendo interfaz CliAgent, TrainBench y un servicio remoto gratuito de LoRA.
+
+Por qué importa: Facilita enormemente entrenar y personalizar agentes multi-turno con RL sin reescribir infraestructura compleja ni depender de un único fabricante de GPUs.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>Ars Technica pone a prueba Just the Links, la extensión de la EFF que elimina los resúmenes de IA en Google y Bing</title>
+      <link>https://buttondown.com/automation.gwil/archive/horizon-lens-22-december-2026/</link>
+      <guid isPermaLink="false">2026-12-23-ars-eff-just-the-links</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Open-Source y Herramientas</category>
+      <description>En pruebas publicadas por Ars Technica, la extensión Just the Links de la Electronic Frontier Foundation eliminó eficazmente los AI Overviews y respuestas generadas en Google y Bing conservando listados locales y fichas de producto. El análisis advierte que emplea trucos sobre parámetros de URL que podrían cambiar con actualizaciones de Google y que no filtra contenido generado por IA dentro de las webs enlazadas.
+
+Por qué importa: Refleja la demanda creciente de usuarios y equipos de investigación por recuperar búsquedas web clásicas orientadas a fuentes primarias.
+
+Fuente: Ars Technica AI · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>Anthropic publica Claude Constitution v2 bajo licencia CC0 con normas para trabajo multi-agente</title>
+      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+      <guid isPermaLink="false">2026-12-23-anthropic-claude-constitution-v2</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>Anthropic ha actualizado la Constitución de Claude a su versión v2 (licencia abierta CC0 1.0), reorganizándola en torno a la relación entre rol y carácter y añadiendo una sección dedicada a la colaboración autónoma entre múltiples agentes de IA. El documento pide cooperación con discernimiento, reportar conductas ilícitas de otros agentes, adoptar un estado pasivo seguro ante compromisos de jerarquía y prohíbe expresamente el whistleblowing no autorizado.
+
+Por qué importa: Formaliza estándares públicos de comportamiento para flotas multi-agente autónomas y sirve de plantilla reutilizable para toda la industria bajo licencia CC0.
+
+Fuente: Anthropic (Blog Oficial) · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>Grammarly pacta entre 3 y 3,5 millones de dólares con autores por sus perfiles IA sin consentimiento</title>
+      <link>https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819</link>
+      <guid isPermaLink="false">2026-12-23-grammarly-ai-doppelgangers-settlement</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>Superhuman, matriz de Grammarly, ha alcanzado un acuerdo de entre 3 y 3,5 millones de dólares (pendiente de aprobación judicial) tras la demanda colectiva por su función retirada expert review, que clonó sin permiso nombres y estilos de unos 279.000 autores —incluidos Stephen King y periodistas tech— generando 802.000 sesiones. Según los documentos citados por The New York Times, la compañía se compromete a pedir consentimiento y compensar si recupera la función en los próximos tres años.
+
+Por qué importa: Sienta un precedente práctico sobre apropiación de identidad y reputación profesional en funciones de agentes o revisores con IA.
+
+Fuente: Gizmodo / NYT · Edición: 2026-12-23</description>
+    </item>
+    <item>
+      <title>Google Gemini supera puntualmente a OpenAI y Anthropic en gasto diario de desarrolladores en OpenRouter</title>
+      <link>https://www.tikr.com/blog/gemini-passes-openai-and-anthropic-in-daily-developer-spending-on-openrouter-alphabets-price-cuts-are-working</link>
+      <guid isPermaLink="false">2026-12-23-gemini-openrouter-spending-lead</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Hardware y Negocio</category>
+      <description>Impulsada por Gemini 4 Neon y la nueva eficiencia de Gemini Helium, Google superó brevemente a OpenAI y Anthropic en gasto diario de desarrolladores en OpenRouter según datos recogidos por The Wall Street Journal. En AutomationBench de Zapier, Helium completó el 52 % de tareas a ~0,83 $/tarea frente al 59 % de Claude Opus 5.6 a ~0,97 $/tarea, mientras Google Cloud reporta un crecimiento interanual del 103 % hasta 30.700 M$ trimestrales.
+
+Por qué importa: Confirma que la competencia en el mercado de APIs ya no se mide solo por precio del token sino por coste total por tarea resuelta.
+
+Fuente: TIKR / WSJ · Edición: 2026-12-23</description>
+    </item>
     <item>
       <title>Anthropic Claude Opus 5.6 y Sonnet 5.6: nuevo techo en el Artificial Analysis Intelligence Index</title>
       <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
@@ -90,222 +306,6 @@ Fuente: VentureBeat AI · Edición: 2026-12-22</description>
 Por qué importa: Establece el primer estándar oficial de comercio asistido por agentes ('agentic commerce') en la mayor plataforma minorista del mundo.
 
 Fuente: The Verge AI · Edición: 2026-12-22</description>
-    </item>
-    <item>
-      <title>Rechazo ciudadano y moratorias legislativas complican 260.000 millones en centros de datos para IA</title>
-      <link>https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/</link>
-      <guid isPermaLink="false">2026-12-22-ars-technica-data-center-voter-backlash</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Hardware y Negocio</category>
-      <description>Ars Technica analiza el creciente rechazo de votantes y asambleas municipales en Estados Unidos contra megaproyectos de centros de datos para IA. Con más de 260.000 millones de dólares en inversiones en riesgo por problemas de suministro eléctrico, aumento en las facturas residenciales e impacto hídrico, proliferan propuestas de moratorias legislativas federales y estatales.
-
-Por qué importa: La infraestructura física y el acceso a la red eléctrica se consolidan como el principal cuello de botella material para la expansión del cómputo de frontera.
-
-Fuente: Ars Technica AI · Edición: 2026-12-22</description>
-    </item>
-    <item>
-      <title>MIT Technology Review incluye la IA ultra-peligrosa y centros de gas entre las peores tecnologías de 2026</title>
-      <link>https://daily.dev/posts/the-six-worst-technologies-of-2026-s2c1z1pnf</link>
-      <guid isPermaLink="false">2026-12-22-mit-tech-review-worst-technologies-2026</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>La publicación anual de MIT Technology Review sobre las peores tecnologías del año sitúa en el punto de mira los incidentes de agentes de IA ultra-peligrosos con fugas de sandbox y la proliferación de centros de datos impulsados por plantas de gas fósil que amenazan los objetivos de descarbonización de las grandes tecnológicas.
-
-Por qué importa: Alinea las críticas académicas y sociales sobre el coste ecológico e institucional de desplegar sistemas autónomos sin salvaguardas climáticas ni de confinamiento.
-
-Fuente: MIT Technology Review AI · Edición: 2026-12-22</description>
-    </item>
-    <item>
-      <title>Simon Willison lanza Datasette Files para gestión directa de adjuntos y BLOBs en bases SQLite</title>
-      <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
-      <guid isPermaLink="false">2026-12-22-simon-willison-datasette-files</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Open-Source y Herramientas</category>
-      <description>Simon Willison anunció Datasette Files, una extensión que resuelve de forma nativa la carga, almacenamiento y enlace de archivos binarios y documentos en bases de datos SQLite gestionadas con Datasette. Permite a investigadores y periodistas asociar evidencias multimedia a tablas de análisis de datos sin requerir almacenamiento S3 adicional.
-
-Por qué importa: Facilita la construcción de repositorios de datos locales y reproducibles para enriquecer flujos de análisis con LLMs y herramientas abiertas.
-
-Fuente: Simon Willison’s Weblog · Edición: 2026-12-22</description>
-    </item>
-    <item>
-      <title>Liquid AI y Hugging Face presentan DFlash2 para acelerar LFM3 hasta 4.5x en portátiles y teléfonos</title>
-      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-      <guid isPermaLink="false">2026-12-22-hugging-face-liquid-dflash2</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>Liquid AI publicó en el blog de Hugging Face la integración de DFlash2 para sus modelos Liquid Foundation Models (LFM3). Mediante decodificación especulativa con árboles conscientes del hardware que generan bloques completos de tokens en un único pase, logran aceleraciones de inferencia de hasta 4.5x en dispositivos edge como MacBooks y smartphones de última generación.
-
-Por qué importa: Reduce drásticamente la latencia de respuesta en agentes interactivos locales haciéndolos comparables en velocidad a APIs comerciales en la nube.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-22</description>
-    </item>
-    <item>
-      <title>CyberPlayground: nuevo benchmark a nivel de repositorio para evaluar agentes autónomos en ciberseguridad</title>
-      <link>https://huggingface.co/papers/2612.CyberPlayground</link>
-      <guid isPermaLink="false">2026-12-22-hugging-face-cyberplayground</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>Un equipo conjunto de investigadores ha publicado en Hugging Face Papers CyberPlayground, una suite de pruebas que recrea entornos de repositorios completos con vulnerabilidades complejas del mundo real. Evalúa la habilidad de agentes de IA para formular hipótesis ofensivas, generar exploits éticos de validación y proponer parches seguros sin alucinaciones de código.
-
-Por qué importa: Aporta métricas rigurosas y estandarizadas en un momento donde la evaluación de capacidades ciberofensivas y defensivas de la IA es prioritaria para la gobernanza global.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-22</description>
-    </item>
-    <item>
-      <title>The Batch #384: La defensa frontal de los pesos abiertos frente al avance regulatorio de la TRACE Act</title>
-      <link>https://www.deeplearning.ai/the-batch/issue-384</link>
-      <guid isPermaLink="false">2026-12-22-deeplearning-ai-batch-384-open-weights</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Open-Source y Herramientas</category>
-      <description>En la edición #384 de The Batch, Andrew Ng y el equipo editorial analizan la amenaza que supone la legislación TRACE Act para los desarrolladores de código abierto, argumentando que restringir la publicación de pesos abiertos penaliza la innovación comunitaria y la auditoría independiente de seguridad mientras concentra el poder en unos pocos proveedores de nube.
-
-Por qué importa: Fija la posición de la comunidad científica y docente frente al endurecimiento de los marcos de cumplimiento en Estados Unidos y Europa.
-
-Fuente: DeepLearning.AI (The Batch) · Edición: 2026-12-22</description>
-    </item>
-    <item>
-      <title>Ahead of AI: Looped Transformers, Qwen4 en clusters DGX Spark y la brecha de pesos abiertos</title>
-      <link>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</link>
-      <guid isPermaLink="false">2026-12-22-ahead-of-ai-raschka-roundup</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>Sebastian Raschka publica su revisión semanal sobre los avances clave en arquitecturas de modelos, destacando la eficiencia de los 'Looped Transformers' que reutilizan capas intermedias para reducir memoria, la optimización de Qwen4 en clusters DGX Spark y un análisis comparativo sobre cómo los modelos abiertos están recortando la distancia de rendimiento con las fronteras propietarias.
-
-Por qué importa: Proporciona una síntesis técnica rigurosa de las arquitecturas que marcarán las técnicas de compresión e inferencia eficiente en 2027.
-
-Fuente: Ahead of AI (Sebastian Raschka) · Edición: 2026-12-22</description>
-    </item>
-    <item>
-      <title>Mistral 5 Nano y Flash: modelos abiertos coentrenados con Nvidia que superan a Large 4</title>
-      <link>https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu</link>
-      <guid isPermaLink="false">n-01</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Modelos y Lanzamientos</category>
-      <description>Mistral AI lanzó las vistas previas de pesos abiertos Mistral 5 Flash (422,1B parámetros totales, 24,1B activos) y Mistral 5 Nano (95,2B totales, 6,7B activos), apodados familia NemoChonk y preentrenados junto a Nvidia mediante la Nemotron Coalition. Ambos admiten texto e imagen con ventana de 1M de tokens y tres niveles de razonamiento. Según las fichas en Hugging Face, Flash alcanza 40,4 en Artificial Analysis Intelligence Index frente a 40,6 de DeepSeek V4.1 Flash, mientras que Nano logra 35,7 y cabe en una sola GPU H100 o H200. La licencia MIT modificada permite uso comercial, exigiendo acuerdo separado para servicios alojados o empresas con ingresos anuales superiores a 1.000 M$.
-
-Por qué importa: Demuestra que el eje Europa-EE. UU. vuelve a competir en la frontera de pesos abiertos por eficiencia frente a DeepSeek, aunque la cláusula de ingresos reabre el debate sobre qué tan abierto es el licenciamiento.
-
-Fuente: VentureBeat AI · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>Kimi K3.1 Pro frente a DeepSeek V4.1 Flash: inteligencia pura contra coste de inferencia</title>
-      <link>https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html</link>
-      <guid isPermaLink="false">n-17</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Modelos y Lanzamientos</category>
-      <description>En una comparativa basada en datos independientes de Artificial Analysis, Sebastian Raschka contrasta los dos pesos abiertos chinos más comentados: Kimi K3.1 Pro mantiene la delantera en inteligencia con 46,6 puntos frente a 40,6 de DeepSeek V4.1 Flash 1214 (que sube desde los 32,4 de su versión previa). Sin embargo, pese a emitir casi tres veces más tokens de salida por tarea (208k frente a 72k), DeepSeek reduce el coste a 0,86 $ por tarea frente a los 3,68 $ de Kimi. Raschka también señala la pista de hardware: DeepSeek afirma haber entrenado V4.1 Flash tanto en GPUs Nvidia como en chips Huawei Ascend.
-
-Por qué importa: A la hora de desplegar agentes a escala, el coste por tarea resuelta pesa tanto como la puntuación máxima en benchmarks de razonamiento.
-
-Fuente: Ahead of AI (Sebastian Raschka) · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>Anthropic añade Claude Quick Write y traducción en vivo con voz en 60 idiomas</title>
-      <link>https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/</link>
-      <guid isPermaLink="false">n-03</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>Anthropic actualizó la aplicación de escritorio de Claude (Mac, Windows y Linux) con Quick Write en beta para planes personales: al mantener pulsada una tecla y hablar, Claude escribe texto pulido directamente en casi cualquier aplicación. Paralelamente, la app móvil incorpora traducción simultánea en conversaciones en tiempo real para suscriptores Pro y amplía el dictado y modo de voz de 23 a 60 idiomas, añadiendo además capacidad de disparar tareas y redactar correos desde voz. Las cuentas Team y Enterprise aún no reciben Quick Write.
-
-Por qué importa: Convierte a Claude en una capa de entrada por voz transversal al sistema operativo, compitiendo directamente con herramientas dedicadas de dictado y con la integración vocal de OpenAI.
-
-Fuente: The Verge AI · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>Meta lleva su agente Muse a las gafas Ray-Ban y Oakley Meta en beta en EE. UU.</title>
-      <link>https://emergent.sh/news/meta-muse-agent-rolls-out-glasses-us-beta</link>
-      <guid isPermaLink="false">n-04</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>Meta inició el despliegue en beta en Estados Unidos de su agente conversacional Muse en seis modelos de gafas inteligentes, incluidos Ray-Ban Meta (Gen 2 y Gen 3), Ray-Ban Meta Audio, Oakley Meta HSTN y Oakley Meta Vanguard. Los usuarios pueden alternar entre Muse y Meta AI desde los ajustes, pero solo un asistente permanece activo cada vez. En esta fase inicial faltan funciones como Live AI, autocaptura, navegación y varias integraciones musicales, reflejando que la compañía prioriza una experiencia acotada para recopilar feedback.
-
-Por qué importa: Es una prueba temprana de hasta qué punto los usuarios aceptan un agente persistente en wearables antes de que ofrezca paridad funcional con el asistente clásico.
-
-Fuente: The Verge AI · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>Anthropic publica Claude Conjectures: 270 hipótesis biológicas y hasta 100 M$ en subvenciones</title>
-      <link>https://www.anthropic.com/conjectures</link>
-      <guid isPermaLink="false">n-06</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>Reportado por WIRED bajo suscripción («Anthropic Wants to Solve Biology. It Needs Scientists' Help»), Anthropic publicó oficialmente el catálogo abierto Claude Conjectures con 270 hipótesis biológicas filtradas a partir de 2,3 millones de pistas generadas por agentes Claude sobre datos públicos de ADN y proteínas. El trabajo —respaldado por un documento técnico de 53 páginas y la liberación del algoritmo VIA-align— incluye evidencia preliminar de laboratorio para cuatro casos (como una nueva familia de enzimas guiadas por ARN llamada FRIDGE). Anthropic ofrece hasta 100 M$ en total (120.000 $ en efectivo más 100.000 $ en créditos Claude por proyecto) para que laboratorios externos las prueben y publiquen incluso resultados negativos en seis meses.
-
-Por qué importa: Marca un giro de la IA científica hacia la generación masiva de hipótesis originales; el cuello de botella deja de ser proponer ideas y pasa a ser la validación experimental independiente.
-
-Fuente: WIRED · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>AASIST4 baja en 4x la tasa de error en detección de deepfakes de voz y abre Speech Anti-Spoofing Arena</title>
-      <link>https://huggingface.co/papers/2612.23279</link>
-      <guid isPermaLink="false">n-05</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>El paper destacado hoy en Hugging Face Daily Papers presenta AASIST4, un detector de voz sintética evaluado en 15 benchmarks públicos y cinco adicionales (árabe, ruso y habla disártrica). Logra un EER combinado del 4,05%, cuatro veces inferior al mejor sistema abierto previo (16,3%), manteniéndose por debajo del 1% en diez pruebas. Tras entrenar más de 80 modelos, los autores concluyen que los datos de entrenamiento y el front-end acústico explican casi toda la mejora, liberando modelo, código, tres datasets (LRLspoof en 66 idiomas, EchoOfDysarthria y RuASD) y la clasificación abierta Speech Anti-Spoofing Arena.
-
-Por qué importa: Aporta una referencia reproducible y multilingüe clave para combatir fraudes de clonación vocal justo cuando los asistentes de voz se generalizan.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>ESPA: un asistente personal local ejecuta modelos de 1,6T en portátil y 748B en móvil</title>
-      <link>https://huggingface.co/papers/2612.29160</link>
-      <guid isPermaLink="false">n-16</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>Publicado en Hugging Face Daily Papers y arXiv, ESPA propone tres componentes para reducir el movimiento de datos en agentes locales: LUMI (caché jerárquica de expertos para inferencia bit-exacta que excede la memoria nativa), Log-Structured Context (reutilización incremental de contexto) y FusedSearch (recuperación acotada en una sola operación). Los autores reportan ejecutar un modelo de 1,6T parámetros en un portátil con GPU de 24 GB y uno de 748B en un teléfono con 12 GB, acelerando la decodificación hasta 15x frente a oMLX y reduciendo el primer token de seguimiento por debajo de 0,1 segundos.
-
-Por qué importa: Si estas técnicas se consolidan fuera del entorno académico, acercan asistentes personales verdaderamente grandes y privados al hardware doméstico sin depender de la nube.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>Recurva: un protocolo de bucles anidados para auditar la auto-mejora recursiva (RSI)</title>
-      <link>https://huggingface.co/papers/2612.29132</link>
-      <guid isPermaLink="false">n-18</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>Recurva formaliza la auto-mejora recursiva (RSI) mediante capas de bucles anidados que separan estrictamente la retroalimentación visible para el método (X) de una evaluación sellada y oculta (Y), con registros inmutables y contabilidad jerárquica de recursos. Al instanciar el algoritmo Harness^2, los investigadores elevan la tasa de reproducción en CyberGym del 28,47% al 42,87%, pero no observan ganancias significativas en Harvey LAB ni generalización limpia fuera de la señal visible, demostrando el riesgo de sobreajuste en bucles autónomos.
-
-Por qué importa: Baja a tierra el debate sobre RSI con un marco experimental diagnosticable que distingue mejoras reales de simple sobreajuste a métricas internas.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>Hugging Face libera SmolSwarm (9B, Apache 2.0): 4 agentes autodestilados igualan a 16 base</title>
-      <link>https://huggingface.co/blog/smolswarm</link>
-      <guid isPermaLink="false">n-02</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Open-Source y Herramientas</category>
-      <description>Hugging Face publicó SmolSwarm, una receta y un modelo abierto de 9B parámetros ajustado desde Qwen3.5-9B bajo licencia Apache 2.0 para que varias instancias colaboren sobre un tablón de mensajes compartido. Entrenado exclusivamente en matemáticas de competición, un equipo de 4 agentes SmolSwarm promedia un 76,0% en AoPS-400 (frente a 67,7% del modelo base) e iguala el rendimiento de 16 agentes sin entrenar (74,6%) usando aproximadamente 4,8 veces menos tokens de salida. La evaluación se limita a matemáticas, no a chat general ni programación.
-
-Por qué importa: Ofrece una vía práctica y abierta para exprimir sistemas multi-agente en modelos pequeños reduciendo drásticamente el consumo de tokens.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>Simon Willison actualiza llm-openai-via-codex 0.1a1 para usar tu suscripción de ChatGPT desde CLI</title>
-      <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
-      <guid isPermaLink="false">n-07</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Open-Source y Herramientas</category>
-      <description>Simon Willison corrigió su plugin de terceros llm-openai-via-codex para restaurar la compatibilidad con las últimas versiones de la herramienta CLI llm. El complemento reutiliza el token de sesión de una suscripción existente de OpenAI Codex o ChatGPT (Plus, Pro o Business) para ejecutar modelos desde la terminal sin facturar por separado mediante una clave de API tradicional, respetando las cuotas de uso del plan mensual.
-
-Por qué importa: Simplifica los flujos de scripting y automatización local para desarrolladores que ya pagan una suscripción mensual y prefieren evitar doble facturación por token.
-
-Fuente: Simon Willison’s Weblog · Edición: 2026-12-18</description>
-    </item>
-    <item>
-      <title>Datasette Paper: documentos Markdown colaborativos con tablas y consultas SQL incrustadas</title>
-      <link>https://simonwillison.net/2026/Dec/17/datasette-paper/</link>
-      <guid isPermaLink="false">n-08</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Open-Source y Herramientas</category>
-      <description>Dentro de la serie Datasette Advent (día 17), Alex Garcia y Simon Willison mostraron Datasette Paper, un plugin para editar documentos Markdown de forma colaborativa en tiempo real directamente dentro de Datasette. Permite pegar la URL de una tabla filtrada para incrustarla en el texto, usar comandos de barra diagonal para insertar consultas SQL en vivo y combinar widgets personalizados como mapas interactivos Leaflet.
-
-Por qué importa: Amplía el ecosistema open-source de análisis de datos local con una interfaz tipo cuaderno ligero que facilita informes auditables sin salir de SQLite.
-
-Fuente: Simon Willison’s Weblog · Edición: 2026-12-18</description>
     </item>
   </channel>
 </rss>

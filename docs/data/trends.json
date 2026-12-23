@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T12:35:34Z",
-  "editionsCount": 2,
-  "totalItems": 32,
+  "updatedAt": "2026-12-23T07:11:06Z",
+  "editionsCount": 3,
+  "totalItems": 50,
   "dailyVolume": [
     {
       "id": "2026-12-18",
@@ -30,31 +30,82 @@
         "Agentes y Producto": 2,
         "Investigación y Papers": 2
       }
+    },
+    {
+      "id": "2026-12-23",
+      "date": "2026-12-23",
+      "dateDisplay": "23 de diciembre de 2026",
+      "total": 18,
+      "categories": {
+        "Hardware y Negocio": 3,
+        "Seguridad y Regulación": 3,
+        "Modelos y Lanzamientos": 2,
+        "Investigación y Papers": 3,
+        "Agentes y Producto": 4,
+        "Open-Source y Herramientas": 3
+      }
     }
   ],
   "categoryTotals": {
-    "Investigación y Papers": 6,
-    "Open-Source y Herramientas": 6,
-    "Seguridad y Regulación": 6,
-    "Modelos y Lanzamientos": 5,
-    "Hardware y Negocio": 5,
-    "Agentes y Producto": 4
+    "Investigación y Papers": 9,
+    "Open-Source y Herramientas": 9,
+    "Seguridad y Regulación": 9,
+    "Agentes y Producto": 8,
+    "Hardware y Negocio": 8,
+    "Modelos y Lanzamientos": 7
   },
   "sourceTotals": {
+    "Hugging Face Blog y Daily Papers": 12,
     "The Verge AI": 10,
-    "Hugging Face Blog y Daily Papers": 8,
     "VentureBeat AI": 6,
-    "Simon Willison’s Weblog": 4,
-    "Ars Technica AI": 3,
+    "Simon Willison’s Weblog": 5,
+    "Ars Technica AI": 5,
+    "MIT Technology Review AI": 3,
     "Ahead of AI (Sebastian Raschka)": 2,
     "WIRED": 2,
     "DeepLearning.AI (The Batch)": 2,
-    "MIT Technology Review AI": 2
+    "Google Blog": 2,
+    "CNBC / MLQ.ai": 1,
+    "OpenAI / Cobertura abierta": 1,
+    "Figure AI": 1,
+    "The Hacker News": 1,
+    "Mistral AI (Blog Oficial)": 1,
+    "Anthropic (Blog Oficial)": 1,
+    "Gizmodo / NYT": 1,
+    "TIKR / WSJ": 1
   },
   "topTags": [
     {
+      "tag": "Agentes",
+      "count": 7,
+      "editionsCount": 2,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Anthropic",
+      "count": 6,
+      "editionsCount": 3,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
       "tag": "Hugging Face",
       "count": 6,
+      "editionsCount": 2,
+      "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "OpenAI",
+      "count": 5,
+      "editionsCount": 3,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Nvidia",
+      "count": 4,
       "editionsCount": 2,
       "inLatest": true,
       "isNewInLatest": false
@@ -63,42 +114,42 @@
       "tag": "Benchmarks",
       "count": 4,
       "editionsCount": 2,
-      "inLatest": true,
+      "inLatest": false,
       "isNewInLatest": false
     },
     {
       "tag": "Open Source",
       "count": 4,
       "editionsCount": 2,
-      "inLatest": true,
+      "inLatest": false,
       "isNewInLatest": false
     },
     {
-      "tag": "OpenAI",
+      "tag": "Simon Willison",
       "count": 4,
-      "editionsCount": 2,
+      "editionsCount": 3,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
-      "tag": "Nvidia",
-      "count": 3,
-      "editionsCount": 1,
-      "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Anthropic",
-      "count": 3,
-      "editionsCount": 2,
+      "tag": "Ars Technica",
+      "count": 4,
+      "editionsCount": 3,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
-      "tag": "Agentes",
-      "count": 3,
+      "tag": "Open-Source",
+      "count": 4,
       "editionsCount": 1,
-      "inLatest": false,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "DeepSeek",
+      "count": 3,
+      "editionsCount": 2,
+      "inLatest": true,
       "isNewInLatest": false
     },
     {
@@ -107,88 +158,60 @@
       "editionsCount": 1,
       "inLatest": false,
       "isNewInLatest": false
-    },
-    {
-      "tag": "Simon Willison",
-      "count": 3,
-      "editionsCount": 2,
-      "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Pesos abiertos",
-      "count": 2,
-      "editionsCount": 1,
-      "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "MoE",
-      "count": 2,
-      "editionsCount": 2,
-      "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "DeepSeek",
-      "count": 2,
-      "editionsCount": 1,
-      "inLatest": false,
-      "isNewInLatest": false
     }
   ],
   "emergingTags": [
     {
-      "tag": "Open Weights",
+      "tag": "Open-Source",
+      "count": 4,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Gobernanza",
       "count": 2,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Agentic Breakout",
+      "tag": "Robótica",
+      "count": 2,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "AI Overviews",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Agentic Commerce",
+      "tag": "Alineación",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Ahead of AI",
+      "tag": "arXiv",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "AI Governance",
+      "tag": "Automoción",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "AI Infrastructure",
-      "count": 1,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "AI Policy",
-      "count": 1,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "AI Safety",
+      "tag": "Búsqueda",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,

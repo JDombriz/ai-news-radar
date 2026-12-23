@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-22T12:35:34Z",
+  "updatedAt": "2026-12-23T07:11:06Z",
   "repoUrl": "https://github.com/JDombriz/ai-news-radar",
   "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
-  "latestDaily": "2026-12-22",
+  "latestDaily": "2026-12-23",
   "latestWeekly": "2026-W52",
   "daily": [
+    {
+      "id": "2026-12-23",
+      "date": "2026-12-23",
+      "dateDisplay": "23 de diciembre de 2026",
+      "title": "AI & WIRED News Radar",
+      "path": "data/daily/2026-12-23.json",
+      "itemCount": 18,
+      "topTitle": "Nvidia invirtió al menos 70.000 millones de dólares en empresas de IA en 2026"
+    },
     {
       "id": "2026-12-22",
       "date": "2026-12-22",
