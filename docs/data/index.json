@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-23T07:11:06Z",
+  "updatedAt": "2026-12-28T08:39:12Z",
   "repoUrl": "https://github.com/JDombriz/ai-news-radar",
   "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
-  "latestDaily": "2026-12-23",
+  "latestDaily": "2026-12-28",
   "latestWeekly": "2026-W52",
   "daily": [
+    {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "dateDisplay": "28 de diciembre de 2026",
+      "title": "AI & WIRED News Radar",
+      "path": "data/daily/2026-12-28.json",
+      "itemCount": 17,
+      "topTitle": "Google DeepMind despliega salvaguardas dedicadas contra el criptoanálisis en Gemini Carbon y Neon"
+    },
     {
       "id": "2026-12-23",
       "date": "2026-12-23",

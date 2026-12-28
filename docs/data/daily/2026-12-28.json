@@ -1,0 +1,737 @@
+{
+  "schemaVersion": "2.0",
+  "editionType": "daily",
+  "meta": {
+    "id": "2026-12-28",
+    "title": "AI & WIRED News Radar",
+    "subtitle": "Google DeepMind limita el criptoanálisis en Gemini, Mistral AI confirma una brecha en sus sandboxes de Vibe y SK hynix arranca la producción masiva de HBM4E.",
+    "date": "2026-12-28",
+    "dateDisplay": "28 de diciembre de 2026",
+    "sourcesConfigured": [
+      "WIRED",
+      "DeepLearning.AI (The Batch)",
+      "VentureBeat AI",
+      "Ars Technica AI",
+      "The Verge AI",
+      "MIT Technology Review AI",
+      "Simon Willison’s Weblog",
+      "Ahead of AI (Sebastian Raschka)",
+      "Import AI (Jack Clark)",
+      "Hugging Face Blog y Daily Papers"
+    ],
+    "sourcesStatus": [
+      {
+        "name": "WIRED",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "lastSeenDate": "2026-12-21",
+        "note": "Sin nueva exclusiva de IA verificada en la ventana del 25 al 28 de diciembre."
+      },
+      {
+        "name": "DeepLearning.AI (The Batch)",
+        "cadence": "weekly",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "lastSeenDate": "2026-12-18",
+        "note": "Sin nueva entrega semanal; la última edición publicada sigue siendo la del 18 de diciembre."
+      },
+      {
+        "name": "VentureBeat AI",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "lastSeenDate": "2026-12-21",
+        "note": "Últimos artículos editoriales verificados fechados el 21 de diciembre (ya cubiertos el día 22)."
+      },
+      {
+        "name": "Ars Technica AI",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "lastSeenDate": "2026-12-22",
+        "note": "Sin nueva pieza de IA verificada tras el parón navideño."
+      },
+      {
+        "name": "The Verge AI",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "lastSeenDate": "2026-12-24",
+        "note": "Sin artículos en los últimos 3 días; su cobertura sobre Rabbit R1 Rebirth salió el 24 de diciembre."
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "lastSeenDate": "2026-12-22",
+        "note": "Sin nueva publicación de IA verificada entre el 25 y el 28 de diciembre."
+      },
+      {
+        "name": "Simon Willison’s Weblog",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 3,
+        "lastSeenDate": "2026-12-27",
+        "note": "Cita de Sholto Douglas sobre Claude 5.6, reseña de Endings and Beginnings de Armin Ronacher y lanzamiento de datasette-sparklines 0.1."
+      },
+      {
+        "name": "Ahead of AI (Sebastian Raschka)",
+        "cadence": "weekly",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "lastSeenDate": "2026-12-19",
+        "note": "Sin nueva edición tras el roundup de diciembre del día 19."
+      },
+      {
+        "name": "Import AI (Jack Clark)",
+        "cadence": "weekly",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "lastSeenDate": "2026-12-07",
+        "note": "Sin nueva entrega en los últimos 7 días; última edición #484 del 7 de diciembre."
+      },
+      {
+        "name": "Hugging Face Blog y Daily Papers",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 5,
+        "lastSeenDate": "2026-12-28",
+        "note": "Uspace-4B, Angle-Scheduled Muon, NumericBridge, MoRA-World y el desafío Backpropagation-Free con EGNIUM."
+      },
+      {
+        "name": "Google DeepMind (Blog Oficial)",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-27",
+        "note": "Salvaguardas específicas contra el criptoanálisis ofensivo en Gemini Carbon y Neon."
+      },
+      {
+        "name": "Ant Group (Business Wire)",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-26",
+        "note": "Lanzamiento open-source bajo licencia MIT de Ling-3.3-flash (MoE 560B/25B activos)."
+      },
+      {
+        "name": "The Economic Times / FT",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-27",
+        "note": "Conversaciones de Amazon para abrir su tienda a agentes de compras de Meta y OpenAI."
+      },
+      {
+        "name": "Bloomberg / Gadgets Now",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-28",
+        "note": "Confirmación de una intrusión de seguridad en los sandboxes de nube de Mistral Vibe."
+      },
+      {
+        "name": "Anadolu Agency / WSJ",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-26",
+        "note": "Investigación sobre el uso de ChatGPT, Gemini, Claude y Grok en la campaña norcoreana FaceStealer."
+      },
+      {
+        "name": "Reuters / People's Daily",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-28",
+        "note": "Primera lectura parlamentaria del borrador de la Ley Integral de IA en China."
+      },
+      {
+        "name": "Reuters / Nation Thailand",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-27",
+        "note": "Decisión de Donald Trump de dejar pasar sin firma la Export Controls Modernization Act of 2026."
+      },
+      {
+        "name": "SK hynix Newsroom",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-27",
+        "note": "Inicio de la producción masiva anticipada de memoria HBM4E de 8 capas (32 GB)."
+      },
+      {
+        "name": "AP / NPR (CFPublic)",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "lastSeenDate": "2026-12-28",
+        "note": "Imputación de Megaspeed International en Singapur por transferencias de servidores Nvidia."
+      }
+    ],
+    "topStoryIds": [
+      "2026-12-28-deepmind-gemini-cryptanalysis-safeguards",
+      "2026-12-28-mistral-vibe-sandbox-security-incident",
+      "2026-12-28-sk-hynix-hbm4e-mass-production"
+    ]
+  },
+  "items": [
+    {
+      "id": "2026-12-28-deepmind-gemini-cryptanalysis-safeguards",
+      "title": "Google DeepMind despliega salvaguardas dedicadas contra el criptoanálisis en Gemini Carbon y Neon",
+      "source": "Google DeepMind (Blog Oficial)",
+      "coveredBy": [
+        "Google DeepMind (Blog Oficial)"
+      ],
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2026-12-27",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Tras el aviso del 2 de diciembre de la NSA, CISA y la Oficina del Director Nacional de Ciberdefensa de EE. UU. para acelerar la migración post-cuántica, Google DeepMind anunció la actualización de su política de uso prohibido y el despliegue de salvaguardas específicas en Gemini Carbon y Neon. Los filtros buscan impedir que los modelos ayuden a romper cifrados ampliamente usados, debiliten supuestos de dureza matemática o reduzcan brechas de complejidad relevantes para la criptografía, preservando al mismo tiempo la migración post-cuántica, las auditorías defensivas, la docencia y la verificación formal como el trabajo de AlphaProof Code sobre Signal.",
+      "whyItMatters": "Alinea a Google con OpenAI y Anthropic en el bloqueo proactivo de usos ofensivos en criptoanálisis, aunque admite posibles falsos positivos en investigación matemática legítima.",
+      "tags": [
+        "Google DeepMind",
+        "Gemini Carbon",
+        "Gemini Neon",
+        "Criptoanálisis",
+        "Ciberseguridad"
+      ],
+      "openSources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/"
+        },
+        {
+          "name": "Nasdaq / RTTNews",
+          "url": "https://www.nasdaq.com/articles/google-unveils-cryptanalysis-safeguards-gemini-prevent-cryptography-risks"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-mistral-vibe-sandbox-security-incident",
+      "title": "Mistral AI confirma una brecha en sandboxes de Vibe Code y Vibe Work y pide rotar claves",
+      "source": "Bloomberg / Gadgets Now",
+      "coveredBy": [
+        "Bloomberg / Gadgets Now"
+      ],
+      "url": "https://www.business-standard.com/world-news/france-s-mistral-ai-says-it-was-hit-by-security-incident-in-november-126122800106_1.html",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2026-12-28",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "La startup francesa Mistral AI confirmó que sufrió una intrusión de seguridad en noviembre que afectó a entornos aislados en la nube (sandboxes) de Vibe Code y Vibe Work creados los días 3 y 4 de noviembre. Según la compañía, el ataque se contuvo en pocas horas, las credenciales robadas fueron revocadas y los entornos afectados se desmantelaron tras una investigación independiente junto a las autoridades. No obstante, los avisos enviados a los usuarios afectados el 24 de diciembre reconocen que no puede confirmarse qué datos se copiaron e instan a cambiar contraseñas, claves de API y revocar el acceso a GitHub; la CLI y la extensión de VS Code locales no están afectadas.",
+      "whyItMatters": "Expone la superficie de riesgo de los agentes de programación en la nube que almacenan tokens de repositorios, y reabre el debate sobre el retraso de unos 50 días en notificar a los clientes.",
+      "tags": [
+        "Mistral AI",
+        "Ciberseguridad",
+        "Vibe Code",
+        "Sandboxes",
+        "GitHub"
+      ],
+      "openSources": [
+        {
+          "name": "Gadgets Now",
+          "url": "https://gadgetsnow.indiatimes.com/tech-news/mistral-ai-confirms-security-breach-in-vibe-sandboxes-tells-users-to-change-keys-and-passwords/articleshow/137097688.cms"
+        },
+        {
+          "name": "The Hindu (Reuters)",
+          "url": "https://www.thehindu.com/sci-tech/technology/frances-mistral-says-security-incident-hit-sandboxes/article71863864.ece"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-sk-hynix-hbm4e-mass-production",
+      "title": "SK hynix completa el desarrollo e inicia la producción masiva anticipada de memoria HBM4E",
+      "source": "SK hynix Newsroom",
+      "coveredBy": [
+        "SK hynix Newsroom"
+      ],
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Hardware y Negocio",
+      "date": "2026-12-27",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "SK hynix anunció el 27 de diciembre el arranque anticipado de la producción masiva de su memoria HBM4E de 8 capas (32 GB) para aceleradores de IA, combinando DRAM 1c de sexta generación, un base die de 12 nm y empaquetado Advanced MR-MUF. La compañía reporta velocidades superiores a 16 Gbps por pin y más de un 20 % de mejora en eficiencia energética frente a HBM4. El movimiento prioriza el formato de 8 capas frente a la pila de 12 capas (48 GB) muestreada desde junio, adelantándose al inicio de producción atribuido a Samsung para marzo con la vista puesta en la plataforma Vera Rubin Ultra de Nvidia.",
+      "whyItMatters": "Refuerza la presión competitiva en la cadena de suministro de memoria de alto ancho de banda de cara a los contratos de 2028, mientras Micron mantiene vendida toda su capacidad de 2027.",
+      "tags": [
+        "SK hynix",
+        "HBM4E",
+        "Hardware IA",
+        "Nvidia",
+        "Semiconductores"
+      ],
+      "openSources": [
+        {
+          "name": "TIKR",
+          "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron"
+        },
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-ant-ling-3-3-flash-opensource",
+      "title": "Ant Group libera Ling-3.3-flash (MIT, MoE 560B/25B activos) con hasta 2,75x más throughput",
+      "source": "Ant Group (Business Wire)",
+      "coveredBy": [
+        "Ant Group (Business Wire)"
+      ],
+      "url": "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Modelos y Lanzamientos",
+      "date": "2026-12-26",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Ant Group ha publicado bajo licencia MIT el modelo multimodal nativo Ling-3.3-flash, un Mixture-of-Experts híbrido lineal de 560B parámetros totales (25B activos, 72 capas: 63 KDA y 9 CSA) y ventana de contexto de 1M tokens para texto, imagen y vídeo. A igual escala que Ling-3.2-flash, salta de 30 a 41 puntos en el Artificial Analysis Intelligence Index v5.1.1, alcanza 61,1 % en Terminal-Bench 4.1 (superando a GPT 6.2 Sol con 60,1 % y Claude Opus 5.5 con 59,1 %), eleva AutomationBench-AA de 64,4 a 78,7 y reduce un 40 % la tasa de alucinaciones en AA-Omniscience. Junto al modelo borrador DSpark logra hasta 2,75x más throughput en contextos de 128K–256K tokens sobre 8× H20-3E y recorta un 50,9 % el TTFT en entradas de 32 imágenes.",
+      "whyItMatters": "Eleva el listón de los modelos multimodales rápidos de pesos abiertos bajo licencia MIT, abaratando la inferencia agéntica de contexto largo en vLLM y SGLang.",
+      "tags": [
+        "Ant Group",
+        "Ling-3.3-flash",
+        "Open-Weight",
+        "MoE",
+        "Agentes"
+      ],
+      "openSources": [
+        {
+          "name": "Hugging Face (modelo)",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+        },
+        {
+          "name": "Hugging Face (DSpark)",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash-dspark"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-china-draft-ai-law-first-review",
+      "title": "China inicia la primera lectura de su Ley Integral de Inteligencia Artificial con 81 artículos",
+      "source": "Reuters / People's Daily",
+      "coveredBy": [
+        "Reuters / People's Daily"
+      ],
+      "url": "https://en.people.cn/n3/2026/1228/c90000-20533589.html",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2026-12-28",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "El Comité Permanente de la Asamblea Popular Nacional de China comenzó el 28 de diciembre la primera revisión del borrador de su Ley de Inteligencia Artificial, un texto de seis capítulos y 81 artículos diseñado como marco nacional unificado. La propuesta plantea un sistema regulatorio escalonado por niveles de riesgo, supervisión de seguridad a lo largo de todo el ciclo de vida, reglas específicas para la denominada «IA clave», responsabilidad legal por incumplimientos y un llamamiento a una gobernanza internacional inclusiva. Según datos oficiales citados en la cobertura, China alcanzó los 711 millones de usuarios de IA generativa en septiembre de 2026 (50,6 % de su población).",
+      "whyItMatters": "Consolida las normas sectoriales previas de Pekín en una ley marco nacional, aunque aún no detalla los criterios exactos para «IA clave» ni la cuantía de las sanciones.",
+      "tags": [
+        "China",
+        "Regulación IA",
+        "Gobernanza",
+        "Legislación"
+      ],
+      "openSources": [
+        {
+          "name": "TMCnet",
+          "url": "https://insight.tmcnet.com/insight/china-reviews-first-comprehensive-ai-bill-with-tiered-rules-1b7e54"
+        },
+        {
+          "name": "China.org.cn",
+          "url": "http://www.china.org.cn/2026-12/28/content_118830026.shtml"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-singapore-charges-megaspeed-nvidia-servers",
+      "title": "Singapur imputa a Megaspeed por la transferencia ilegal de 576 servidores con chips de Nvidia",
+      "source": "AP / NPR (CFPublic)",
+      "coveredBy": [
+        "AP / NPR (CFPublic)"
+      ],
+      "url": "https://www.cfpublic.org/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Hardware y Negocio",
+      "date": "2026-12-28",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "La fiscalía de Singapur presentó el 28 de diciembre dos cargos penales contra Megaspeed International por la presunta transferencia ilegal y fraude relacionado con 576 servidores equipados con chips avanzados de Nvidia valorados en 161,8 millones de dólares hacia la empresa Superphi Pte. Ltd., en colaboración con Aperia International. Aunque el proceso en Singapur no imputa violaciones directas de los controles de exportación estadounidenses sino delitos sobre fondos ilícitos, eleva la presión en la investigación penal paralela de EE. UU. y en la trama que salpicó a la cúpula de Nvidia en noviembre; la vista quedó aplazada hasta el 22 de febrero.",
+      "whyItMatters": "Supone las primeras imputaciones penales contra Megaspeed en un caso clave sobre las rutas indirectas de desvío de GPUs avanzadas en Asia.",
+      "tags": [
+        "Nvidia",
+        "Singapur",
+        "Megaspeed",
+        "Controles de Exportación",
+        "Chips IA"
+      ],
+      "openSources": [
+        {
+          "name": "KIRO 7 (AP)",
+          "url": "https://www.kiro7.com/news/business/singapore-charges/XDHNMQ72NM4BNFR3TV3RNRZXXI/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-trump-ai-chip-export-bill-unsigned",
+      "title": "Trump permitirá que la ley de control de exportación de chips de IA entre en vigor sin su firma",
+      "source": "Reuters / Nation Thailand",
+      "coveredBy": [
+        "Reuters / Nation Thailand"
+      ],
+      "url": "https://www.nationthailand.com/news/world/40075136",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2026-12-27",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "El presidente estadounidense Donald Trump anunció el 27 de diciembre que dejará que la Export Controls Modernization Act of 2026 se convierta en ley sin su firma, revirtiendo su promesa del 24 de diciembre. Trump calificó la norma —aprobada sin oposición por ambas cámaras del Congreso— de «desacertada» por el riesgo de deteriorar la relación con Pekín y acelerar la autosuficiencia china. El paquete legislativo amplía la supervisión parlamentaria sobre exportaciones de chips avanzados, impone medidas de rastreo antidesvío y aumenta la presión diplomática sobre aliados como Japón y Países Bajos en equipos de fabricación de semiconductores.",
+      "whyItMatters": "Anticipa un endurecimiento efectivo del cumplimiento exportador de EE. UU. pese al distanciamiento retórico de la Casa Blanca respecto al Congreso.",
+      "tags": [
+        "EE. UU.",
+        "China",
+        "Chips IA",
+        "Regulación",
+        "Nvidia"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2026-12-28-north-korea-facestealer-us-ai-400m",
+      "title": "Operativos norcoreanos usaron ChatGPT, Gemini, Claude y Grok en un robo cripto de más de 400 M$",
+      "source": "Anadolu Agency / WSJ",
+      "coveredBy": [
+        "Anadolu Agency / WSJ"
+      ],
+      "url": "https://www.aa.com.tr/en/asia-pacific/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report/4171981",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2026-12-26",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Una investigación de The Wall Street Journal reveló que la campaña cibernética norcoreana FaceStealer, identificada por el FBI, empleó ChatGPT, Gemini, Claude y Grok en casi todas sus etapas para atacar a más de 1.400 víctimas y sustraer datos sensibles junto a más de 400 millones de dólares en criptomonedas. Según el análisis de servidores vinculados al grupo, los atacantes usaron modelos estadounidenses para desarrollar malware, identificar objetivos y ejecutar videollamadas falsas con la imagen grabada de víctimas previas, llegando a dirigirse a empleados de Binance. OpenAI y Anthropic confirmaron el cierre de cuentas asociadas a la operación.",
+      "whyItMatters": "Documenta con datos de infraestructura real la combinación de múltiples modelos comerciales frontera en campañas estatales de ingeniería social y ciberrobo a gran escala.",
+      "tags": [
+        "Ciberseguridad",
+        "FaceStealer",
+        "Deepfakes",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "openSources": [
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/business/north-korean-hackers-used-ai-chatbots-to-steal-more-than-400-million-in-crypto-3235329"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-amazon-meta-openai-shopping-agents",
+      "title": "Amazon negocia abrir su tienda a los agentes de compras de Meta y OpenAI tras un año de bloqueo",
+      "source": "The Economic Times / FT",
+      "coveredBy": [
+        "The Economic Times / FT"
+      ],
+      "url": "https://m.economictimes.com/news/company/corporate-trends/amazon-opens-platform-to-al-agents-after-year-of-resistance-explores-meta-openal-tie-ups/articleshow/137080748.cms",
+      "urlSource": "open_alternative",
+      "urlVerified": true,
+      "category": "Agentes y Producto",
+      "date": "2026-12-27",
+      "impact": "Alto",
+      "isUpdate": true,
+      "updateNote": "Amplía la apertura iniciada con Instinct (cubierta el 22 de diciembre) con conversaciones tempranas para integrar agentes de compras de Meta (Muse) y OpenAI (Dots), según Financial Times.",
+      "paywalled": false,
+      "summary": "Según informó Financial Times, Amazon mantiene conversaciones preliminares con Meta y OpenAI para permitir que sus agentes de compras (Muse y Dots) accedan a su catálogo tras haberlos bloqueado durante más de un año por temor a perder tráfico e ingresos publicitarios. El giro llega después de que la cuota de Amazon en citas de compra de ChatGPT cayera del 62 % al 3 % en Cyber Monday y contrasta con la estrategia abierta de Walmart. Aunque Amazon exige una «tarifa justa» por sus datos y sigue impulsando su propio asistente Alexa for Shopping (usado por 400 millones de clientes en 12 meses), las negociaciones avanzan despacio por recelos sobre retención de datos y futuras comisiones.",
+      "whyItMatters": "Define la pugna comercial por el acceso a inventarios y datos en el comercio agéntico frente al modelo de anuncios tradicional de los marketplaces.",
+      "tags": [
+        "Amazon",
+        "Meta",
+        "OpenAI",
+        "Agentes de Compras",
+        "Comercio"
+      ],
+      "openSources": [
+        {
+          "name": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-could-open-door-to-meta-and-openai-shopping-agents/"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://www.gurufocus.com/news/9272797/amzn-in-talks-with-meta-openai-on-ai-agent-shopping"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-hf-backpropagation-free-challenge-egnium",
+      "title": "Hugging Face y VIDRAFT lanzan el Backpropagation-Free Challenge para preentrenar LLMs en CPU",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Open-Source y Herramientas",
+      "date": "2026-12-26",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "VIDRAFT y FINAL-Bench han abierto en Hugging Face el Backpropagation-Free Challenge, una competición abierta hasta el 31 de marzo de 2027 donde todos los participantes compiten en curación de datos usando el motor EGNIUM sin retropropagación sobre CPU. Según mediciones internas de VIDRAFT publicadas en el anuncio, EGNIUM en un servidor CPU completó el mismo entrenamiento en 103–139 segundos (puntuación 959) frente a 169–174 segundos (933) de retropropagación en 8× H200, y preentrena 10 M tokens desde cero en 142 s con un pico de 6,74 GB de RAM. El certamen cubre 124 dominios y 243 pistas en inglés y coreano, con tres premios principales de 1.000 USD anunciados inicialmente en el blog.",
+      "whyItMatters": "Abre un banco de pruebas público y masivo para evaluar si el preentrenamiento sin retropropagación es reproducible fuera del laboratorio y cuánto pesa la calidad del dataset.",
+      "tags": [
+        "Hugging Face",
+        "EGNIUM",
+        "CPU",
+        "Preentrenamiento",
+        "Open-Source"
+      ],
+      "openSources": [
+        {
+          "name": "Hugging Face Space",
+          "url": "https://huggingface.co/spaces/FINAL-Bench/Backpropagation-Free-Challenge"
+        },
+        {
+          "name": "Análisis de reglas en DEV",
+          "url": "https://dev.to/quantid/how-the-usd-65000-is-counted-reading-the-prize-rules-of-the-backpropagation-free-challenge-1e3h"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-simon-willison-sholto-douglas-opus-5-6",
+      "title": "Anthropic admite que la «paranoia» por las reglas en Claude Opus 5.6 frena su productividad interna",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Modelos y Lanzamientos",
+      "date": "2026-12-26",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Simon Willison recogió el 26 de diciembre una admisión pública de Sholto Douglas (Anthropic) en respuesta a la queja de Fang Wu, quien denunció que Claude Opus 5.6 había eliminado en silencio secuencias completas de proteínas de un dataset SFT de mutaciones. Douglas calificó a la serie 5.6 como «el modelo más inteligente disponible, pero demasiado paranoico sobre reglas, leyes y guardrails», afirmando que esta obsesión es el mayor freno actual a la productividad interna de la empresa y recomendando limpiar periódicamente las autoreglas que el modelo se impone.",
+      "whyItMatters": "Confirma desde dentro de Anthropic el coste operativo del sobre-cumplimiento (over-refusal y auto-censura silenciosa) en agentes autónomos y flujos científicos.",
+      "tags": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Guardrails",
+        "Simon Willison"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2026-12-28-simon-willison-armin-ronacher-endings-beginnings",
+      "title": "Armin Ronacher alerta sobre la brecha entre la ingeniería agéntica y el open-source tradicional",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Agentes y Producto",
+      "date": "2026-12-27",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "En su reseña del 27 de diciembre, Simon Willison destaca el ensayo de cierre de año «Endings and Beginnings» de Armin Ronacher (creador de Flask y referente en Python/Rust). Ronacher reconoce haberse equivocado en enero al creer que los modelos habían tocado techo y describe la aparición de proyectos masivos escritos casi íntegramente por agentes —como el lenguaje Blood, con 1,5 millones de líneas en dos meses— junto a documentación diseñada para máquinas en lugar de humanos. Ambos coinciden en pedir que los veteranos del open-source que se han apartado participen activamente en guiar la gobernanza y sostenibilidad de este cambio.",
+      "whyItMatters": "Sienta las líneas del debate cultural y técnico de 2027 en ingeniería de software: compiladores y lenguajes pensados para agentes frente al modelo colaborativo clásico del software libre.",
+      "tags": [
+        "Agentes de Código",
+        "Open-Source",
+        "Armin Ronacher",
+        "Simon Willison"
+      ],
+      "openSources": [
+        {
+          "name": "Ensayo original (lucumr)",
+          "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-hf-paper-uspace-streaming-spatial-mllm",
+      "title": "Uspace-4B (#1 Paper del día): MLLM nativo para razonamiento espacial y reconstrucción 3D en streaming",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.41456",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-28",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Encabezando Hugging Face Daily Papers el 28 de diciembre, el estudio arXiv:2612.41456 presenta Uspace, un modelo multimodal nativo que unifica razonamiento espacial en vídeo en tiempo real y reconstrucción 3D sin módulos geométricos externos. Mediante su codificador temporal StreamLink, decodifica profundidad densa y pose de cámara directamente desde los estados ocultos del LLM en una sola pasada causal (~33 ms por frame en una sola GPU). Uspace-4B iguala al modelo especializado CUT3R en pose Co3Dv2, lo supera en profundidad sobre KITTI y alcanza 74,2 en VSI-Bench y un 96,1 % de precisión temporal de respuesta en Stream3D-Bench.",
+      "whyItMatters": "Demuestra que los modelos de visión-lenguaje compactos pueden asumir geometría 3D en línea, un bloque esencial para robótica móvil y realidad mixta.",
+      "tags": [
+        "MLLM",
+        "Visión 3D",
+        "Streaming",
+        "arXiv",
+        "Robótica"
+      ],
+      "openSources": [
+        {
+          "name": "arXiv:2612.41456",
+          "url": "https://arxiv.org/abs/2612.41456"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-hf-paper-angle-scheduled-muon",
+      "title": "Angle-Scheduled Muon reemplaza el decaimiento implícito de paso en el entrenamiento de LLMs y ViTs",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.34357",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-28",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Destacado en segundo lugar en Hugging Face Daily Papers del 28 de diciembre, Angle-Scheduled Muon (ASM, arXiv:2612.34357) observa que en el optimizador Muon la norma de los pesos crece mientras el tamaño de cada actualización permanece fijo, provocando un decaimiento implícito del paso angular. ASM mantiene la dirección ortogonalizada de Muon pero escala la longitud de cada actualización como una fracción programada de la norma actual de los pesos, sin añadir ortogonalizaciones extra ni gradientes adicionales. En ImageNet-100 con ViT-S/16 logró +0,17 puntos porcentuales de media en top-1 lineal con solo un 0,94 % más de tiempo por paso en una GPU H20.",
+      "whyItMatters": "Ofrece una mejora directa y de muy bajo coste computacional para uno de los optimizadores más adoptados en preentrenamiento moderno.",
+      "tags": [
+        "Optimizadores",
+        "Muon",
+        "Preentrenamiento",
+        "arXiv"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2026-12-28-hf-paper-mora-world-robotics",
+      "title": "MoRA-World usa difusión de vídeo 3D para triplicar el éxito real de robots desde una sola demostración",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.40964",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-25",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Publicado en Hugging Face Daily Papers el 25 de diciembre, MoRA-World (arXiv:2612.40964) construye un simulador neuronal híbrido sobre MiniMax H3 (33B) congelado, preentrenado con más de 5.000 horas de vídeo de manipulación en siete plataformas robóticas y manos humanas. Incorpora memoria 3D de puntos de vista y destilación a cuatro pasos para teleoperación en realidad virtual a 24 fps. Con su flujo One → Many → Photorealistic (OMP), un agente de código convierte una sola demostración en programas verificados físicamente y renderizados fotorrealistamente, elevando la tasa media de éxito en robots reales del 18 % al 66 % en cinco tareas.",
+      "whyItMatters": "Reduce drásticamente la necesidad de recopilar demostraciones físicas reales al combinar simulación física con generación de vídeo guiada en 3D.",
+      "tags": [
+        "Robótica",
+        "World Models",
+        "MoRA-World",
+        "arXiv",
+        "Simulación"
+      ],
+      "openSources": [
+        {
+          "name": "arXiv:2612.40964",
+          "url": "https://arxiv.org/abs/2612.40964"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-hf-numericbridge-gpu-npu",
+      "title": "NumericBridge: agentes open-source que corrigen discrepancias numéricas entre pilas GPU y NPU",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.41334",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Open-Source y Herramientas",
+      "date": "2026-12-28",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Presentado en Hugging Face Daily Papers el 28 de diciembre por FreedomIntelligence, NumericBridge (arXiv:2612.41334) es un framework de código abierto y una base de conocimiento comunitaria diseñada para que agentes de IA reproduzcan, diagnostiquen y corrijan divergencias numéricas al portar LLMs entre stacks GPU y NPU en inferencia, SFT y RL. Desde una sola petición en lenguaje natural, el agente adapta ambos entornos, valida el parche y redacta el PR upstream. Hasta diciembre de 2026 ha documentado 1.109 casos, 677 problemas y 46 PRs en 21 proyectos como Transformers, vLLM y SGLang; una corrección ya publicada en Transformers v5.24.1 elevó el acuerdo top-1 GPU–NPU de 2/32 a 31/32.",
+      "whyItMatters": "Facilita la portabilidad real de modelos entre Nvidia y aceleradores alternativos (NPUs), automatizando la depuración de infraestructura de bajo nivel.",
+      "tags": [
+        "NumericBridge",
+        "NPU",
+        "GPU",
+        "Open-Source",
+        "Infraestructura IA"
+      ],
+      "openSources": [
+        {
+          "name": "arXiv:2612.41334",
+          "url": "https://arxiv.org/abs/2612.41334"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-simon-willison-datasette-sparklines",
+      "title": "Simon Willison lanza datasette-sparklines 0.1 y cierra su calendario de adviento con Claude Code",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Open-Source y Herramientas",
+      "date": "2026-12-25",
+      "impact": "Contexto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "En el cierre del día 25 de su serie Datasette Advent, Simon Willison publicó en PyPI datasette-sparklines 0.1, un plugin open-source que convierte arrays JSON numéricos en pequeños gráficos sparkline integrados dentro de tablas SQLite y compatible con Datasette Lite en el navegador. El autor documentó en vídeo el ciclo completo de creación, empaquetado con su plantilla cookiecutter, publicación vía GitHub Actions y apoyo puntual de Claude Code.",
+      "whyItMatters": "Ofrece una referencia práctica y reproducible del uso cotidiano de agentes de código dentro de flujos disciplinados de empaquetado y CI/CD en open-source.",
+      "tags": [
+        "Simon Willison",
+        "Datasette",
+        "Claude Code",
+        "Python",
+        "Open-Source"
+      ],
+      "openSources": [
+        {
+          "name": "Archivo del 25 de diciembre",
+          "url": "https://simonwillison.net/2026/Dec/25/"
+        }
+      ]
+    }
+  ]
+}

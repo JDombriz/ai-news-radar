@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T07:11:06Z",
-  "editionsCount": 3,
-  "totalItems": 50,
+  "updatedAt": "2026-12-28T08:39:12Z",
+  "editionsCount": 4,
+  "totalItems": 67,
   "dailyVolume": [
     {
       "id": "2026-12-18",
@@ -44,21 +44,35 @@
         "Agentes y Producto": 4,
         "Open-Source y Herramientas": 3
       }
+    },
+    {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "dateDisplay": "28 de diciembre de 2026",
+      "total": 17,
+      "categories": {
+        "Seguridad y Regulación": 5,
+        "Hardware y Negocio": 2,
+        "Modelos y Lanzamientos": 2,
+        "Agentes y Producto": 2,
+        "Open-Source y Herramientas": 3,
+        "Investigación y Papers": 3
+      }
     }
   ],
   "categoryTotals": {
-    "Investigación y Papers": 9,
-    "Open-Source y Herramientas": 9,
-    "Seguridad y Regulación": 9,
-    "Agentes y Producto": 8,
-    "Hardware y Negocio": 8,
-    "Modelos y Lanzamientos": 7
+    "Seguridad y Regulación": 14,
+    "Investigación y Papers": 12,
+    "Open-Source y Herramientas": 12,
+    "Agentes y Producto": 10,
+    "Hardware y Negocio": 10,
+    "Modelos y Lanzamientos": 9
   },
   "sourceTotals": {
-    "Hugging Face Blog y Daily Papers": 12,
+    "Hugging Face Blog y Daily Papers": 17,
     "The Verge AI": 10,
+    "Simon Willison’s Weblog": 8,
     "VentureBeat AI": 6,
-    "Simon Willison’s Weblog": 5,
     "Ars Technica AI": 5,
     "MIT Technology Review AI": 3,
     "Ahead of AI (Sebastian Raschka)": 2,
@@ -72,41 +86,64 @@
     "Mistral AI (Blog Oficial)": 1,
     "Anthropic (Blog Oficial)": 1,
     "Gizmodo / NYT": 1,
-    "TIKR / WSJ": 1
+    "TIKR / WSJ": 1,
+    "Google DeepMind (Blog Oficial)": 1,
+    "Bloomberg / Gadgets Now": 1,
+    "SK hynix Newsroom": 1,
+    "Ant Group (Business Wire)": 1,
+    "Reuters / People's Daily": 1,
+    "AP / NPR (CFPublic)": 1,
+    "Reuters / Nation Thailand": 1,
+    "Anadolu Agency / WSJ": 1,
+    "The Economic Times / FT": 1
   },
   "topTags": [
     {
+      "tag": "Anthropic",
+      "count": 8,
+      "editionsCount": 4,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
       "tag": "Agentes",
-      "count": 7,
+      "count": 8,
+      "editionsCount": 3,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Open-Source",
+      "count": 8,
       "editionsCount": 2,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
-      "tag": "Anthropic",
-      "count": 6,
+      "tag": "Nvidia",
+      "count": 7,
       "editionsCount": 3,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
       "tag": "Hugging Face",
-      "count": 6,
-      "editionsCount": 2,
-      "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "OpenAI",
-      "count": 5,
+      "count": 7,
       "editionsCount": 3,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
-      "tag": "Nvidia",
-      "count": 4,
-      "editionsCount": 2,
+      "tag": "Simon Willison",
+      "count": 7,
+      "editionsCount": 4,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "OpenAI",
+      "count": 7,
+      "editionsCount": 4,
       "inLatest": true,
       "isNewInLatest": false
     },
@@ -125,9 +162,9 @@
       "isNewInLatest": false
     },
     {
-      "tag": "Simon Willison",
+      "tag": "Datasette",
       "count": 4,
-      "editionsCount": 3,
+      "editionsCount": 4,
       "inLatest": true,
       "isNewInLatest": false
     },
@@ -135,83 +172,69 @@
       "tag": "Ars Technica",
       "count": 4,
       "editionsCount": 3,
-      "inLatest": true,
+      "inLatest": false,
       "isNewInLatest": false
     },
     {
-      "tag": "Open-Source",
+      "tag": "Robótica",
       "count": 4,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "DeepSeek",
-      "count": 3,
       "editionsCount": 2,
       "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Privacidad",
-      "count": 3,
-      "editionsCount": 1,
-      "inLatest": false,
       "isNewInLatest": false
     }
   ],
   "emergingTags": [
     {
-      "tag": "Open-Source",
-      "count": 4,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "Gobernanza",
+      "tag": "Chips IA",
       "count": 2,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Robótica",
+      "tag": "Preentrenamiento",
       "count": 2,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "AI Overviews",
+      "tag": "Agentes de Compras",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Alineación",
+      "tag": "Agentes de Código",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "arXiv",
+      "tag": "Ant Group",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Automoción",
+      "tag": "Armin Ronacher",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Búsqueda",
+      "tag": "Comercio",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Controles de Exportación",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
