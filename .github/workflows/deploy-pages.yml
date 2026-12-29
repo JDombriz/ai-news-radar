@@ -1,13 +1,30 @@
 name: Validate & Deploy AI News Radar
 
 on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Fecha de edición YYYY-MM-DD (vacío = hoy UTC)"
+        required: false
+        default: ""
+        type: string
+      force:
+        description: "Regenerar edición aunque ya exista"
+        required: false
+        default: false
+        type: boolean
   push:
     branches:
       - main
-  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
 
 permissions:
-  contents: read
+  contents: write
+  models: read
   pages: write
   id-token: write
 
@@ -38,6 +55,29 @@ jobs:
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
 
+      - name: Generate daily edition
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          TARGET_DATE="${{ inputs.date }}"
+          if [ -z "$TARGET_DATE" ]; then
+            TARGET_DATE="$(date -u +%Y-%m-%d)"
+          fi
+          echo "TARGET_DATE=$TARGET_DATE" >> "$GITHUB_ENV"
+          ARGS=(--repo-dir . --date "$TARGET_DATE" --verified-urls-out /tmp/verified_urls.txt)
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          python3 scripts/generate_daily.py "${ARGS[@]}"
+          if [ -f "docs/data/daily/${TARGET_DATE}.json" ] && [ -f /tmp/verified_urls.txt ]; then
+            python3 scripts/validate_digest.py "docs/data/daily/${TARGET_DATE}.json" \
+              --history-dir docs/data/daily \
+              --verified-urls-file /tmp/verified_urls.txt
+          fi
+          python3 scripts/build_site.py rebuild-index --repo-dir .
+
       - name: Validate daily and weekly JSON editions
         run: |
           shopt -s nullglob
@@ -63,8 +103,22 @@ jobs:
             });
           '
 
+      - name: Commit updated daily edition
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --staged --quiet; then
+            echo "No daily edition changes to commit."
+          else
+            git commit -m "chore(daily): edition ${TARGET_DATE}"
+            git push
+          fi
+
   deploy:
     needs: validate
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

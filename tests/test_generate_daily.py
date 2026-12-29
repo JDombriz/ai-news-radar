@@ -1,0 +1,218 @@
+"""Unit tests for scripts/generate_daily.py (offline, fixture-based)."""
+
+from __future__ import annotations
+
+import datetime as dt
+import json
+import sys
+import unittest
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+
+import generate_daily  # noqa: E402
+import validate_digest  # noqa: E402
+
+
+RSS_SAMPLE = b"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Example AI Feed</title>
+    <item>
+      <title>OpenAI launches faster reasoning model for developers</title>
+      <link>https://techcrunch.com/2026/12/29/openai-faster-reasoning-model/</link>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 GMT</pubDate>
+      <description><![CDATA[<p>OpenAI announced a <b>faster</b> reasoning model with lower API latency and improved tool calling.</p>]]></description>
+    </item>
+    <item>
+      <title>Old article outside freshness window</title>
+      <link>https://techcrunch.com/2026/12/01/old-story/</link>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Too old to include.</description>
+    </item>
+  </channel>
+</rss>
+"""
+
+ATOM_SAMPLE = b"""<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Simon Willison's Weblog</title>
+  <entry>
+    <title>Running local coding agents with structured tool schemas</title>
+    <link rel="alternate" href="https://simonwillison.net/2026/Dec/29/local-coding-agents/" />
+    <published>2026-12-29T06:30:00Z</published>
+    <summary>Notes on designing compact JSON tool schemas for local language models.</summary>
+  </entry>
+</feed>
+"""
+
+HF_PAPERS_SAMPLE = json.dumps([
+    {
+        "title": "Sparse Attention Routing for Long-Context Reasoning",
+        "summary": "We propose a sparse routing mechanism that reduces KV cache memory by 45% across long-context evaluations.",
+        "publishedAt": "2026-12-29T02:00:00.000Z",
+        "paper": {"id": "2612.99999", "upvotes": 42},
+    },
+    {
+        "title": "Compact Distillation for Edge Speech Models",
+        "summary": "A lightweight distillation pipeline targeting offline voice transcription on mobile hardware.",
+        "publishedAt": "2026-12-28T18:00:00.000Z",
+        "paper": {"id": "2612.88888", "upvotes": 18},
+    },
+]).encode("utf-8")
+
+
+class TestGenerateDailyParsers(unittest.TestCase):
+    def test_parse_rss_feed(self) -> None:
+        items = generate_daily.parse_feed_xml(RSS_SAMPLE, "TechCrunch AI")
+        self.assertEqual(len(items), 2)
+        self.assertEqual(items[0]["date"], "2026-12-29")
+        self.assertEqual(items[0]["url"], "https://techcrunch.com/2026/12/29/openai-faster-reasoning-model/")
+        self.assertNotIn("<p>", items[0]["snippet"])
+        self.assertFalse(items[0]["paywalled"])
+
+    def test_parse_atom_feed(self) -> None:
+        items = generate_daily.parse_feed_xml(ATOM_SAMPLE, "Simon Willison’s Weblog")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["date"], "2026-12-29")
+        self.assertEqual(items[0]["url"], "https://simonwillison.net/2026/Dec/29/local-coding-agents/")
+
+    def test_parse_hf_daily_papers(self) -> None:
+        items = generate_daily.parse_hf_daily_papers(HF_PAPERS_SAMPLE, "Hugging Face Blog y Daily Papers")
+        self.assertEqual(len(items), 2)
+        self.assertEqual(items[0]["url"], "https://huggingface.co/papers/2612.99999")
+        self.assertEqual(items[0]["upvotes"], 42)
+
+
+class TestGenerateDailyFilteringAndAssembly(unittest.TestCase):
+    def setUp(self) -> None:
+        self.meta_date = dt.date(2026, 12, 29)
+
+    def test_filters_dates_history_and_paywall_rules(self) -> None:
+        raw_by_source = {
+            "WIRED": [
+                {
+                    "title": "OpenAI launches faster reasoning model for developers",
+                    "url": "https://www.wired.com/story/openai-faster-reasoning-model/",
+                    "date": "2026-12-29",
+                    "snippet": "Exclusive report on OpenAI's new reasoning release.",
+                    "source": "WIRED",
+                    "urlSource": "direct",
+                    "paywalled": True,
+                },
+                {
+                    "title": "Unmatched paywalled exclusive about quantum battery startups",
+                    "url": "https://www.wired.com/story/quantum-battery-startups/",
+                    "date": "2026-12-29",
+                    "snippet": "No open source covers this story.",
+                    "source": "WIRED",
+                    "urlSource": "direct",
+                    "paywalled": True,
+                },
+            ],
+            "TechCrunch AI": generate_daily.parse_feed_xml(RSS_SAMPLE, "TechCrunch AI"),
+            "Simon Willison’s Weblog": [
+                *generate_daily.parse_feed_xml(ATOM_SAMPLE, "Simon Willison’s Weblog"),
+                {
+                    "title": "Already published yesterday story",
+                    "url": "https://simonwillison.net/2026/Dec/28/already-seen/",
+                    "date": "2026-12-28",
+                    "snippet": "Should be skipped because URL is in history.",
+                    "source": "Simon Willison’s Weblog",
+                    "urlSource": "direct",
+                    "paywalled": False,
+                },
+            ],
+            "Hugging Face Blog y Daily Papers": generate_daily.parse_hf_daily_papers(
+                HF_PAPERS_SAMPLE, "Hugging Face Blog y Daily Papers"
+            ),
+        }
+        history_urls = {validate_digest.normalize_url("https://simonwillison.net/2026/Dec/28/already-seen/")}
+        history_titles: list[tuple[set[str], str]] = []
+
+        selected, notes = generate_daily.filter_and_select_candidates(
+            raw_by_source,
+            {},
+            self.meta_date,
+            history_urls,
+            history_titles,
+            max_items=10,
+        )
+
+        urls = {c["url"] for c in selected}
+        # Unmatched paywalled story must be dropped
+        self.assertNotIn("https://www.wired.com/story/quantum-battery-startups/", urls)
+        # Historical URL must be skipped
+        self.assertNotIn("https://simonwillison.net/2026/Dec/28/already-seen/", urls)
+        # Old article outside freshness window must be skipped
+        self.assertNotIn("https://techcrunch.com/2026/12/01/old-story/", urls)
+        # Matched WIRED paywalled story must carry an openSources entry from TechCrunch AI
+        wired_matches = [c for c in selected if c["source"] == "WIRED"]
+        if wired_matches:
+            self.assertTrue(len(wired_matches[0]["openSources"]) >= 1)
+            self.assertEqual(
+                wired_matches[0]["openSources"][0]["url"],
+                "https://techcrunch.com/2026/12/29/openai-faster-reasoning-model/",
+            )
+        self.assertEqual(notes["WIRED"]["omittedPaywall"], 1)
+
+    def test_assemble_digest_with_mock_llm_passes_validation(self) -> None:
+        raw_by_source = {
+            "Simon Willison’s Weblog": generate_daily.parse_feed_xml(ATOM_SAMPLE, "Simon Willison’s Weblog"),
+            "Hugging Face Blog y Daily Papers": generate_daily.parse_hf_daily_papers(
+                HF_PAPERS_SAMPLE, "Hugging Face Blog y Daily Papers"
+            ),
+            "TechCrunch AI": [generate_daily.parse_feed_xml(RSS_SAMPLE, "TechCrunch AI")[0]],
+        }
+        selected, notes = generate_daily.filter_and_select_candidates(
+            raw_by_source, {}, self.meta_date, set(), [], max_items=10
+        )
+        curated = {
+            "c1": {
+                "candidate_id": "c1",
+                "title": "Agentes locales de programación con esquemas estructurados",
+                "category": "Agentes y Producto",
+                "impact": "Medio",
+                "summary": "Simon Willison detalla cómo diseñar esquemas JSON compactos para mejorar la fiabilidad de agentes locales de código.",
+                "whyItMatters": "Reduce errores de invocación de herramientas en modelos ejecutados en local.",
+                "tags": ["Agentes", "JSON Schema", "Modelos locales"],
+                # Intento deliberado de sobrescribir URL: debe ignorarse por el blindaje post-LLM
+                "url": "https://evil.example/fake",
+            }
+        }
+        digest = generate_daily.assemble_digest(
+            selected,
+            notes,
+            curated,
+            "Avances en agentes locales, atención dispersa y modelos de razonamiento.",
+            ["c1", "c2"],
+            self.meta_date,
+            [],
+        )
+        # Verificar que la URL no fue alterada por el LLM
+        self.assertNotIn("evil.example", json.dumps(digest))
+        verified = {validate_digest.normalize_url(u) for u in generate_daily.collect_verified_urls(digest)}
+        errs = validate_digest.validate_digest(digest, verified_urls=verified)
+        self.assertEqual(errs, [], errs)
+
+    def test_assemble_digest_deterministic_fallback_passes_validation(self) -> None:
+        raw_by_source = {
+            "Simon Willison’s Weblog": generate_daily.parse_feed_xml(ATOM_SAMPLE, "Simon Willison’s Weblog"),
+            "Hugging Face Blog y Daily Papers": generate_daily.parse_hf_daily_papers(
+                HF_PAPERS_SAMPLE, "Hugging Face Blog y Daily Papers"
+            ),
+        }
+        selected, notes = generate_daily.filter_and_select_candidates(
+            raw_by_source, {}, self.meta_date, set(), [], max_items=10
+        )
+        digest = generate_daily.assemble_digest(
+            selected, notes, {}, "", [], self.meta_date, []
+        )
+        verified = {validate_digest.normalize_url(u) for u in generate_daily.collect_verified_urls(digest)}
+        errs = validate_digest.validate_digest(digest, verified_urls=verified)
+        self.assertEqual(errs, [], errs)
+
+
+if __name__ == "__main__":
+    unittest.main()
