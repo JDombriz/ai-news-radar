@@ -33,7 +33,7 @@
         "cadence": "weekly",
         "status": "error",
         "itemCount": 0,
-        "note": "No se pudo leer el feed: https://www.deeplearning.ai/the-batch/feed/: HTTP Error 404: Not Found"
+        "note": "No se pudo leer el feed: https://www.deeplearning.ai/the-batch/feed/: HTTP Error 403: Forbidden"
       },
       {
         "name": "VentureBeat AI",
@@ -85,10 +85,9 @@
       {
         "name": "Import AI (Jack Clark)",
         "cadence": "weekly",
-        "status": "no_new_edition",
+        "status": "error",
         "itemCount": 0,
-        "note": "Sin nuevas publicaciones verificadas dentro de la ventana de frescura.",
-        "lastSeenDate": "2026-12-07"
+        "note": "No se pudo leer el feed: https://importai.substack.com/feed: HTTP Error 403: Forbidden"
       },
       {
         "name": "Hugging Face Blog y Daily Papers",
