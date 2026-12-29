@@ -591,7 +591,19 @@ def _post_json(url: str, headers: dict[str, str], body: dict[str, Any], timeout:
         method="POST",
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+        raw = resp.read().decode("utf-8", errors="replace")
+        if not raw.strip():
+            raise RuntimeError(
+                f"Respuesta vacía HTTP {resp.status} "
+                f"(Content-Type: {resp.headers.get('Content-Type', '?')}, url: {resp.geturl()})"
+            )
+        try:
+            return json.loads(raw)
+        except json.JSONDecodeError as exc:
+            raise RuntimeError(
+                f"JSON inválido HTTP {resp.status} "
+                f"(Content-Type: {resp.headers.get('Content-Type', '?')}): {raw[:200]!r}"
+            ) from exc
 
 
 def _extract_json_object(text: str) -> dict[str, Any]:
@@ -644,7 +656,7 @@ def call_llm_json(prompt: str, system_prompt: str) -> tuple[dict[str, Any], str]
         }
         headers = {
             "Authorization": f"Bearer {github_token}",
-            "Accept": "application/vnd.github+json",
+            "Accept": "application/json",
         }
         try:
             data = _post_json(GITHUB_MODELS_URL, headers, payload)
