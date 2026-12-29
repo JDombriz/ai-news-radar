@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-28T08:39:12Z",
+  "updatedAt": "2026-12-29T15:39:21Z",
   "repoUrl": "https://github.com/JDombriz/ai-news-radar",
   "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
-  "latestDaily": "2026-12-28",
+  "latestDaily": "2026-12-29",
   "latestWeekly": "2026-W52",
   "daily": [
+    {
+      "id": "2026-12-29",
+      "date": "2026-12-29",
+      "dateDisplay": "29 de diciembre de 2026",
+      "title": "AI & WIRED News Radar",
+      "path": "data/daily/2026-12-29.json",
+      "itemCount": 14,
+      "topTitle": "PlayStation has been training AI on your personal data for months"
+    },
     {
       "id": "2026-12-28",
       "date": "2026-12-28",
