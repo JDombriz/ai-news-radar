@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T15:41:41Z",
-  "editionsCount": 5,
-  "totalItems": 81,
+  "updatedAt": "2026-12-30T14:36:26Z",
+  "editionsCount": 6,
+  "totalItems": 95,
   "dailyVolume": [
     {
       "id": "2026-12-18",
@@ -72,23 +72,36 @@
         "Investigación y Papers": 1,
         "Hardware y Negocio": 1
       }
+    },
+    {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "total": 14,
+      "categories": {
+        "Seguridad y Regulación": 3,
+        "Hardware y Negocio": 1,
+        "Agentes y Producto": 4,
+        "Open-Source y Herramientas": 3,
+        "Modelos y Lanzamientos": 3
+      }
     }
   ],
   "categoryTotals": {
-    "Seguridad y Regulación": 20,
-    "Open-Source y Herramientas": 14,
+    "Seguridad y Regulación": 23,
+    "Open-Source y Herramientas": 17,
+    "Modelos y Lanzamientos": 15,
+    "Agentes y Producto": 15,
     "Investigación y Papers": 13,
-    "Modelos y Lanzamientos": 12,
-    "Agentes y Producto": 11,
-    "Hardware y Negocio": 11
+    "Hardware y Negocio": 12
   },
   "sourceTotals": {
-    "Hugging Face Blog y Daily Papers": 19,
-    "The Verge AI": 15,
-    "Simon Willison’s Weblog": 10,
+    "Hugging Face Blog y Daily Papers": 23,
+    "The Verge AI": 19,
+    "Simon Willison’s Weblog": 14,
     "VentureBeat AI": 6,
     "Ars Technica AI": 6,
-    "TechCrunch AI": 4,
+    "TechCrunch AI": 6,
     "MIT Technology Review AI": 3,
     "Ahead of AI (Sebastian Raschka)": 2,
     "WIRED": 2,
@@ -115,22 +128,36 @@
   "topTags": [
     {
       "tag": "IA",
-      "count": 14,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "Open-Source",
-      "count": 10,
-      "editionsCount": 3,
+      "count": 28,
+      "editionsCount": 2,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
       "tag": "Agentes",
-      "count": 9,
+      "count": 13,
+      "editionsCount": 5,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Open-Source",
+      "count": 13,
       "editionsCount": 4,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Seguridad",
+      "count": 11,
+      "editionsCount": 4,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "The Verge AI",
+      "count": 9,
+      "editionsCount": 2,
       "inLatest": true,
       "isNewInLatest": false
     },
@@ -139,13 +166,6 @@
       "count": 8,
       "editionsCount": 4,
       "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Seguridad",
-      "count": 8,
-      "editionsCount": 3,
-      "inLatest": true,
       "isNewInLatest": false
     },
     {
@@ -177,76 +197,19 @@
       "isNewInLatest": false
     },
     {
-      "tag": "The Verge AI",
-      "count": 5,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "Benchmarks",
-      "count": 4,
-      "editionsCount": 2,
-      "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Open Source",
-      "count": 4,
-      "editionsCount": 2,
-      "inLatest": false,
-      "isNewInLatest": false
-    }
-  ],
-  "emergingTags": [
-    {
-      "tag": "IA",
-      "count": 14,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "The Verge AI",
-      "count": 5,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "TechCrunch AI",
-      "count": 4,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
       "tag": "Modelos",
-      "count": 3,
-      "editionsCount": 1,
+      "count": 6,
+      "editionsCount": 2,
       "inLatest": true,
-      "isNewInLatest": true
+      "isNewInLatest": false
     },
     {
       "tag": "Hugging Face Blog y Daily Papers",
-      "count": 2,
-      "editionsCount": 1,
+      "count": 6,
+      "editionsCount": 2,
       "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "Simon Willison’s Weblog",
-      "count": 2,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "Ars Technica AI",
-      "count": 1,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
+      "isNewInLatest": false
     }
-  ]
+  ],
+  "emergingTags": []
 }

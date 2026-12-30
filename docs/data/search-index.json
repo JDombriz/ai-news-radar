@@ -1,8 +1,330 @@
 {
-  "updatedAt": "2026-12-29T15:41:41Z",
-  "editionsCount": 5,
-  "totalItems": 81,
+  "updatedAt": "2026-12-30T14:36:25Z",
+  "editionsCount": 6,
+  "totalItems": 95,
   "items": [
+    {
+      "id": "2026-12-30-googles-gemini-ai-code-breach-is-being-investiga",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-30",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "category": "Seguridad y Regulación",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency…",
+      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por The Verge AI.",
+      "tags": [
+        "The Verge AI",
+        "Seguridad",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-nvidia-funded-an-explosion-of-ai-companies-now-i",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-30",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "category": "Hardware y Negocio",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such…",
+      "whyItMatters": "Novedad relevante en hardware y negocio reportada por The Verge AI.",
+      "tags": [
+        "The Verge AI",
+        "Hardware",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-the-year-ai-hacked-it-all",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-30",
+      "title": "The year AI hacked it all",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "category": "Seguridad y Regulación",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came…",
+      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por The Verge AI.",
+      "tags": [
+        "The Verge AI",
+        "Seguridad",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-google-pulls-yet-another-pixel-ai-feature-that-i",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-30",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "category": "Agentes y Producto",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on…",
+      "whyItMatters": "Novedad relevante en agentes y producto reportada por The Verge AI.",
+      "tags": [
+        "The Verge AI",
+        "Agentes",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-quoting-helen-toner",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-30",
+      "title": "Quoting Helen Toner",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "category": "Open-Source y Herramientas",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company…",
+      "whyItMatters": "Novedad relevante en open-source y herramientas reportada por Simon Willison’s Weblog.",
+      "tags": [
+        "Simon Willison’s Weblog",
+        "Open-Source",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-jarvis",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-30",
+      "title": "Jarvis (Simon Willison’s Weblog)",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai…",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por Simon Willison’s Weblog.",
+      "tags": [
+        "Simon Willison’s Weblog",
+        "Modelos",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-quoting-amos-wenger",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-30",
+      "title": "Quoting Amos Wenger",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like…",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por Simon Willison’s Weblog.",
+      "tags": [
+        "Simon Willison’s Weblog",
+        "Modelos",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-datasette-video-advent-calendar-retrospective",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-29",
+      "title": "Datasette video advent calendar retrospective",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "category": "Open-Source y Herramientas",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the…",
+      "whyItMatters": "Novedad relevante en open-source y herramientas reportada por Simon Willison’s Weblog.",
+      "tags": [
+        "Simon Willison’s Weblog",
+        "Open-Source",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-hyperclova-x-omni-orchestrating-helpful-and-reli",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-28",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "category": "Agentes y Producto",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://huggingface.co/papers/2612.43893",
+      "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our…",
+      "whyItMatters": "Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.",
+      "tags": [
+        "Hugging Face Blog y Daily Papers",
+        "Agentes",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-when-agents-can-rewrite-model-weights",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-27",
+      "title": "When Agents Can Rewrite Model Weights",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "category": "Open-Source y Herramientas",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://huggingface.co/papers/2612.44245",
+      "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had…",
+      "whyItMatters": "Novedad relevante en open-source y herramientas reportada por Hugging Face Blog y Daily Papers.",
+      "tags": [
+        "Hugging Face Blog y Daily Papers",
+        "Open-Source",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-gwm-elysium-v1-towards-agent-driven-world-models",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-27",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "category": "Agentes y Producto",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://huggingface.co/papers/2612.45408",
+      "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous…",
+      "whyItMatters": "Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.",
+      "tags": [
+        "Hugging Face Blog y Daily Papers",
+        "Agentes",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-yimu-direct-your-avatar-in-real-time-with-versat",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-27",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "category": "Agentes y Producto",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://huggingface.co/papers/2612.45409",
+      "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants…",
+      "whyItMatters": "Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.",
+      "tags": [
+        "Hugging Face Blog y Daily Papers",
+        "Agentes",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-meta-has-been-selling-a-sunny-story-about-ai-but",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-30",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "source": "TechCrunch AI",
+      "coveredBy": [
+        "TechCrunch AI"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going. Información publicada por TechCrunch AI el 2026-12-30.",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.",
+      "tags": [
+        "TechCrunch AI",
+        "Modelos",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-30-we-dug-we-pestered-we-published-our-favorite-sco",
+      "editionId": "2026-12-30",
+      "editionDate": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "date": "2026-12-29",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch AI",
+      "coveredBy": [
+        "TechCrunch AI"
+      ],
+      "category": "Seguridad y Regulación",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. Información publicada por TechCrunch AI el 2026-12-29.",
+      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por TechCrunch AI.",
+      "tags": [
+        "TechCrunch AI",
+        "Seguridad",
+        "IA"
+      ]
+    },
     {
       "id": "2026-12-29-playstation-has-been-training-ai-on-your-persona",
       "editionId": "2026-12-29",

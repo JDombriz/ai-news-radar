@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-29T15:41:41Z",
+  "updatedAt": "2026-12-30T14:36:25Z",
   "repoUrl": "https://github.com/JDombriz/ai-news-radar",
   "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
-  "latestDaily": "2026-12-29",
+  "latestDaily": "2026-12-30",
   "latestWeekly": "2026-W52",
   "daily": [
+    {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "dateDisplay": "30 de diciembre de 2026",
+      "title": "AI & WIRED News Radar",
+      "path": "data/daily/2026-12-30.json",
+      "itemCount": 14,
+      "topTitle": "Google’s Gemini AI code breach is being investigated by the FBI"
+    },
     {
       "id": "2026-12-29",
       "date": "2026-12-29",

@@ -5,8 +5,176 @@
     <link>https://jdombriz.github.io/ai-news-radar/</link>
     <description>Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:41:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:36:25 +0000</lastBuildDate>
     <atom:link href="https://jdombriz.github.io/ai-news-radar/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
+      <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
+      <guid isPermaLink="false">2026-12-30-googles-gemini-ai-code-breach-is-being-investiga</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […] Información publicada por The Verge AI el 2026-12-30.
+
+Por qué importa: Novedad relevante en seguridad y regulación reportada por The Verge AI.
+
+Fuente: The Verge AI · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
+      <guid isPermaLink="false">2026-12-30-nvidia-funded-an-explosion-of-ai-companies-now-i</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Hardware y Negocio</category>
+      <description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […] Información publicada por The Verge AI el 2026-12-30.
+
+Por qué importa: Novedad relevante en hardware y negocio reportada por The Verge AI.
+
+Fuente: The Verge AI · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>The year AI hacked it all</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
+      <guid isPermaLink="false">2026-12-30-the-year-ai-hacked-it-all</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […] Información publicada por The Verge AI el 2026-12-30.
+
+Por qué importa: Novedad relevante en seguridad y regulación reportada por The Verge AI.
+
+Fuente: The Verge AI · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
+      <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
+      <guid isPermaLink="false">2026-12-30-google-pulls-yet-another-pixel-ai-feature-that-i</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […] Información publicada por The Verge AI el 2026-12-30.
+
+Por qué importa: Novedad relevante en agentes y producto reportada por The Verge AI.
+
+Fuente: The Verge AI · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>Quoting Helen Toner</title>
+      <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
+      <guid isPermaLink="false">2026-12-30-quoting-helen-toner</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Open-Source y Herramientas</category>
+      <description>If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms Información publicada por Simon Willison’s Weblog el 2026-12-30.
+
+Por qué importa: Novedad relevante en open-source y herramientas reportada por Simon Willison’s Weblog.
+
+Fuente: Simon Willison’s Weblog · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>Jarvis (Simon Willison’s Weblog)</title>
+      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+      <guid isPermaLink="false">2026-12-30-jarvis</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms Información publicada por Simon Willison’s Weblog el 2026-12-30.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por Simon Willison’s Weblog.
+
+Fuente: Simon Willison’s Weblog · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>Quoting Amos Wenger</title>
+      <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
+      <guid isPermaLink="false">2026-12-30-quoting-amos-wenger</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai Información publicada por Simon Willison’s Weblog el 2026-12-30.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por Simon Willison’s Weblog.
+
+Fuente: Simon Willison’s Weblog · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>Datasette video advent calendar retrospective</title>
+      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+      <guid isPermaLink="false">2026-12-30-datasette-video-advent-calendar-retrospective</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Open-Source y Herramientas</category>
+      <description>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript… Información publicada por Simon Willison’s Weblog el 2026-12-29.
+
+Por qué importa: Novedad relevante en open-source y herramientas reportada por Simon Willison’s Weblog.
+
+Fuente: Simon Willison’s Weblog · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</title>
+      <link>https://huggingface.co/papers/2612.43893</link>
+      <guid isPermaLink="false">2026-12-30-hyperclova-x-omni-orchestrating-helpful-and-reli</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-28.
+
+Por qué importa: Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>When Agents Can Rewrite Model Weights</title>
+      <link>https://huggingface.co/papers/2612.44245</link>
+      <guid isPermaLink="false">2026-12-30-when-agents-can-rewrite-model-weights</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Open-Source y Herramientas</category>
+      <description>Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.
+
+Por qué importa: Novedad relevante en open-source y herramientas reportada por Hugging Face Blog y Daily Papers.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction</title>
+      <link>https://huggingface.co/papers/2612.45408</link>
+      <guid isPermaLink="false">2026-12-30-gwm-elysium-v1-towards-agent-driven-world-models</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.
+
+Por qué importa: Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>YiMu: Direct Your Avatar in Real Time with Versatile Control</title>
+      <link>https://huggingface.co/papers/2612.45409</link>
+      <guid isPermaLink="false">2026-12-30-yimu-direct-your-avatar-in-real-time-with-versat</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.
+
+Por qué importa: Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
+      <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
+      <guid isPermaLink="false">2026-12-30-meta-has-been-selling-a-sunny-story-about-ai-but</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>If you think anything is private anymore, ask Alexandr Wang how his day is going. Información publicada por TechCrunch AI el 2026-12-30.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.
+
+Fuente: TechCrunch AI · Edición: 2026-12-30</description>
+    </item>
+    <item>
+      <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
+      <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
+      <guid isPermaLink="false">2026-12-30-we-dug-we-pestered-we-published-our-favorite-sco</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. Información publicada por TechCrunch AI el 2026-12-29.
+
+Por qué importa: Novedad relevante en seguridad y regulación reportada por TechCrunch AI.
+
+Fuente: TechCrunch AI · Edición: 2026-12-30</description>
+    </item>
     <item>
       <title>PlayStation has been training AI on your personal data for months</title>
       <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
@@ -138,174 +306,6 @@ Fuente: TechCrunch AI · Edición: 2026-12-29</description>
 Por qué importa: Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.
 
 Fuente: TechCrunch AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
-      <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
-      <guid isPermaLink="false">2026-12-29-when-openai-ships-your-roadmap-5-lessons-for-ai</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Modelos y Lanzamientos</category>
-      <description>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027. Información publicada por TechCrunch AI el 2026-12-28.
-
-Por qué importa: Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.
-
-Fuente: TechCrunch AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
-      <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
-      <guid isPermaLink="false">2026-12-29-trump-warns-republicans-that-chip-export-bill-wo</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Hardware y Negocio</category>
-      <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III." Información publicada por TechCrunch AI el 2026-12-27.
-
-Por qué importa: Novedad relevante en hardware y negocio reportada por TechCrunch AI.
-
-Fuente: TechCrunch AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>Trump refuses to sign tougher AI export control bill — but will let it become law</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
-      <guid isPermaLink="false">2026-12-29-trump-refuses-to-sign-tougher-ai-export-control</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is "misguided" and will do "serious damage to our relationship with China." […] Información publicada por The Verge AI el 2026-12-28.
-
-Por qué importa: Novedad relevante en seguridad y regulación reportada por The Verge AI.
-
-Fuente: The Verge AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>Google DeepMind despliega salvaguardas dedicadas contra el criptoanálisis en Gemini Carbon y Neon</title>
-      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-      <guid isPermaLink="false">2026-12-28-deepmind-gemini-cryptanalysis-safeguards</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>Tras el aviso del 2 de diciembre de la NSA, CISA y la Oficina del Director Nacional de Ciberdefensa de EE. UU. para acelerar la migración post-cuántica, Google DeepMind anunció la actualización de su política de uso prohibido y el despliegue de salvaguardas específicas en Gemini Carbon y Neon. Los filtros buscan impedir que los modelos ayuden a romper cifrados ampliamente usados, debiliten supuestos de dureza matemática o reduzcan brechas de complejidad relevantes para la criptografía, preservando al mismo tiempo la migración post-cuántica, las auditorías defensivas, la docencia y la verificación formal como el trabajo de AlphaProof Code sobre Signal.
-
-Por qué importa: Alinea a Google con OpenAI y Anthropic en el bloqueo proactivo de usos ofensivos en criptoanálisis, aunque admite posibles falsos positivos en investigación matemática legítima.
-
-Fuente: Google DeepMind (Blog Oficial) · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>Mistral AI confirma una brecha en sandboxes de Vibe Code y Vibe Work y pide rotar claves</title>
-      <link>https://www.business-standard.com/world-news/france-s-mistral-ai-says-it-was-hit-by-security-incident-in-november-126122800106_1.html</link>
-      <guid isPermaLink="false">2026-12-28-mistral-vibe-sandbox-security-incident</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>La startup francesa Mistral AI confirmó que sufrió una intrusión de seguridad en noviembre que afectó a entornos aislados en la nube (sandboxes) de Vibe Code y Vibe Work creados los días 3 y 4 de noviembre. Según la compañía, el ataque se contuvo en pocas horas, las credenciales robadas fueron revocadas y los entornos afectados se desmantelaron tras una investigación independiente junto a las autoridades. No obstante, los avisos enviados a los usuarios afectados el 24 de diciembre reconocen que no puede confirmarse qué datos se copiaron e instan a cambiar contraseñas, claves de API y revocar el acceso a GitHub; la CLI y la extensión de VS Code locales no están afectadas.
-
-Por qué importa: Expone la superficie de riesgo de los agentes de programación en la nube que almacenan tokens de repositorios, y reabre el debate sobre el retraso de unos 50 días en notificar a los clientes.
-
-Fuente: Bloomberg / Gadgets Now · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>SK hynix completa el desarrollo e inicia la producción masiva anticipada de memoria HBM4E</title>
-      <link>https://news.skhynix.com/en/mass-production-hbm4e/</link>
-      <guid isPermaLink="false">2026-12-28-sk-hynix-hbm4e-mass-production</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Hardware y Negocio</category>
-      <description>SK hynix anunció el 27 de diciembre el arranque anticipado de la producción masiva de su memoria HBM4E de 8 capas (32 GB) para aceleradores de IA, combinando DRAM 1c de sexta generación, un base die de 12 nm y empaquetado Advanced MR-MUF. La compañía reporta velocidades superiores a 16 Gbps por pin y más de un 20 % de mejora en eficiencia energética frente a HBM4. El movimiento prioriza el formato de 8 capas frente a la pila de 12 capas (48 GB) muestreada desde junio, adelantándose al inicio de producción atribuido a Samsung para marzo con la vista puesta en la plataforma Vera Rubin Ultra de Nvidia.
-
-Por qué importa: Refuerza la presión competitiva en la cadena de suministro de memoria de alto ancho de banda de cara a los contratos de 2028, mientras Micron mantiene vendida toda su capacidad de 2027.
-
-Fuente: SK hynix Newsroom · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>Ant Group libera Ling-3.3-flash (MIT, MoE 560B/25B activos) con hasta 2,75x más throughput</title>
-      <link>https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale</link>
-      <guid isPermaLink="false">2026-12-28-ant-ling-3-3-flash-opensource</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Modelos y Lanzamientos</category>
-      <description>Ant Group ha publicado bajo licencia MIT el modelo multimodal nativo Ling-3.3-flash, un Mixture-of-Experts híbrido lineal de 560B parámetros totales (25B activos, 72 capas: 63 KDA y 9 CSA) y ventana de contexto de 1M tokens para texto, imagen y vídeo. A igual escala que Ling-3.2-flash, salta de 30 a 41 puntos en el Artificial Analysis Intelligence Index v5.1.1, alcanza 61,1 % en Terminal-Bench 4.1 (superando a GPT 6.2 Sol con 60,1 % y Claude Opus 5.5 con 59,1 %), eleva AutomationBench-AA de 64,4 a 78,7 y reduce un 40 % la tasa de alucinaciones en AA-Omniscience. Junto al modelo borrador DSpark logra hasta 2,75x más throughput en contextos de 128K–256K tokens sobre 8× H20-3E y recorta un 50,9 % el TTFT en entradas de 32 imágenes.
-
-Por qué importa: Eleva el listón de los modelos multimodales rápidos de pesos abiertos bajo licencia MIT, abaratando la inferencia agéntica de contexto largo en vLLM y SGLang.
-
-Fuente: Ant Group (Business Wire) · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>China inicia la primera lectura de su Ley Integral de Inteligencia Artificial con 81 artículos</title>
-      <link>https://en.people.cn/n3/2026/1228/c90000-20533589.html</link>
-      <guid isPermaLink="false">2026-12-28-china-draft-ai-law-first-review</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>El Comité Permanente de la Asamblea Popular Nacional de China comenzó el 28 de diciembre la primera revisión del borrador de su Ley de Inteligencia Artificial, un texto de seis capítulos y 81 artículos diseñado como marco nacional unificado. La propuesta plantea un sistema regulatorio escalonado por niveles de riesgo, supervisión de seguridad a lo largo de todo el ciclo de vida, reglas específicas para la denominada «IA clave», responsabilidad legal por incumplimientos y un llamamiento a una gobernanza internacional inclusiva. Según datos oficiales citados en la cobertura, China alcanzó los 711 millones de usuarios de IA generativa en septiembre de 2026 (50,6 % de su población).
-
-Por qué importa: Consolida las normas sectoriales previas de Pekín en una ley marco nacional, aunque aún no detalla los criterios exactos para «IA clave» ni la cuantía de las sanciones.
-
-Fuente: Reuters / People's Daily · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>Singapur imputa a Megaspeed por la transferencia ilegal de 576 servidores con chips de Nvidia</title>
-      <link>https://www.cfpublic.org/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips</link>
-      <guid isPermaLink="false">2026-12-28-singapore-charges-megaspeed-nvidia-servers</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Hardware y Negocio</category>
-      <description>La fiscalía de Singapur presentó el 28 de diciembre dos cargos penales contra Megaspeed International por la presunta transferencia ilegal y fraude relacionado con 576 servidores equipados con chips avanzados de Nvidia valorados en 161,8 millones de dólares hacia la empresa Superphi Pte. Ltd., en colaboración con Aperia International. Aunque el proceso en Singapur no imputa violaciones directas de los controles de exportación estadounidenses sino delitos sobre fondos ilícitos, eleva la presión en la investigación penal paralela de EE. UU. y en la trama que salpicó a la cúpula de Nvidia en noviembre; la vista quedó aplazada hasta el 22 de febrero.
-
-Por qué importa: Supone las primeras imputaciones penales contra Megaspeed en un caso clave sobre las rutas indirectas de desvío de GPUs avanzadas en Asia.
-
-Fuente: AP / NPR (CFPublic) · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>Trump permitirá que la ley de control de exportación de chips de IA entre en vigor sin su firma</title>
-      <link>https://www.nationthailand.com/news/world/40075136</link>
-      <guid isPermaLink="false">2026-12-28-trump-ai-chip-export-bill-unsigned</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>El presidente estadounidense Donald Trump anunció el 27 de diciembre que dejará que la Export Controls Modernization Act of 2026 se convierta en ley sin su firma, revirtiendo su promesa del 24 de diciembre. Trump calificó la norma —aprobada sin oposición por ambas cámaras del Congreso— de «desacertada» por el riesgo de deteriorar la relación con Pekín y acelerar la autosuficiencia china. El paquete legislativo amplía la supervisión parlamentaria sobre exportaciones de chips avanzados, impone medidas de rastreo antidesvío y aumenta la presión diplomática sobre aliados como Japón y Países Bajos en equipos de fabricación de semiconductores.
-
-Por qué importa: Anticipa un endurecimiento efectivo del cumplimiento exportador de EE. UU. pese al distanciamiento retórico de la Casa Blanca respecto al Congreso.
-
-Fuente: Reuters / Nation Thailand · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>Operativos norcoreanos usaron ChatGPT, Gemini, Claude y Grok en un robo cripto de más de 400 M$</title>
-      <link>https://www.aa.com.tr/en/asia-pacific/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report/4171981</link>
-      <guid isPermaLink="false">2026-12-28-north-korea-facestealer-us-ai-400m</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>Una investigación de The Wall Street Journal reveló que la campaña cibernética norcoreana FaceStealer, identificada por el FBI, empleó ChatGPT, Gemini, Claude y Grok en casi todas sus etapas para atacar a más de 1.400 víctimas y sustraer datos sensibles junto a más de 400 millones de dólares en criptomonedas. Según el análisis de servidores vinculados al grupo, los atacantes usaron modelos estadounidenses para desarrollar malware, identificar objetivos y ejecutar videollamadas falsas con la imagen grabada de víctimas previas, llegando a dirigirse a empleados de Binance. OpenAI y Anthropic confirmaron el cierre de cuentas asociadas a la operación.
-
-Por qué importa: Documenta con datos de infraestructura real la combinación de múltiples modelos comerciales frontera en campañas estatales de ingeniería social y ciberrobo a gran escala.
-
-Fuente: Anadolu Agency / WSJ · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>Amazon negocia abrir su tienda a los agentes de compras de Meta y OpenAI tras un año de bloqueo</title>
-      <link>https://m.economictimes.com/news/company/corporate-trends/amazon-opens-platform-to-al-agents-after-year-of-resistance-explores-meta-openal-tie-ups/articleshow/137080748.cms</link>
-      <guid isPermaLink="false">2026-12-28-amazon-meta-openai-shopping-agents</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>Según informó Financial Times, Amazon mantiene conversaciones preliminares con Meta y OpenAI para permitir que sus agentes de compras (Muse y Dots) accedan a su catálogo tras haberlos bloqueado durante más de un año por temor a perder tráfico e ingresos publicitarios. El giro llega después de que la cuota de Amazon en citas de compra de ChatGPT cayera del 62 % al 3 % en Cyber Monday y contrasta con la estrategia abierta de Walmart. Aunque Amazon exige una «tarifa justa» por sus datos y sigue impulsando su propio asistente Alexa for Shopping (usado por 400 millones de clientes en 12 meses), las negociaciones avanzan despacio por recelos sobre retención de datos y futuras comisiones.
-
-Por qué importa: Define la pugna comercial por el acceso a inventarios y datos en el comercio agéntico frente al modelo de anuncios tradicional de los marketplaces.
-
-Fuente: The Economic Times / FT · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>Hugging Face y VIDRAFT lanzan el Backpropagation-Free Challenge para preentrenar LLMs en CPU</title>
-      <link>https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on</link>
-      <guid isPermaLink="false">2026-12-28-hf-backpropagation-free-challenge-egnium</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Open-Source y Herramientas</category>
-      <description>VIDRAFT y FINAL-Bench han abierto en Hugging Face el Backpropagation-Free Challenge, una competición abierta hasta el 31 de marzo de 2027 donde todos los participantes compiten en curación de datos usando el motor EGNIUM sin retropropagación sobre CPU. Según mediciones internas de VIDRAFT publicadas en el anuncio, EGNIUM en un servidor CPU completó el mismo entrenamiento en 103–139 segundos (puntuación 959) frente a 169–174 segundos (933) de retropropagación en 8× H200, y preentrena 10 M tokens desde cero en 142 s con un pico de 6,74 GB de RAM. El certamen cubre 124 dominios y 243 pistas en inglés y coreano, con tres premios principales de 1.000 USD anunciados inicialmente en el blog.
-
-Por qué importa: Abre un banco de pruebas público y masivo para evaluar si el preentrenamiento sin retropropagación es reproducible fuera del laboratorio y cuánto pesa la calidad del dataset.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-28</description>
-    </item>
-    <item>
-      <title>Anthropic admite que la «paranoia» por las reglas en Claude Opus 5.6 frena su productividad interna</title>
-      <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
-      <guid isPermaLink="false">2026-12-28-simon-willison-sholto-douglas-opus-5-6</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Modelos y Lanzamientos</category>
-      <description>Simon Willison recogió el 26 de diciembre una admisión pública de Sholto Douglas (Anthropic) en respuesta a la queja de Fang Wu, quien denunció que Claude Opus 5.6 había eliminado en silencio secuencias completas de proteínas de un dataset SFT de mutaciones. Douglas calificó a la serie 5.6 como «el modelo más inteligente disponible, pero demasiado paranoico sobre reglas, leyes y guardrails», afirmando que esta obsesión es el mayor freno actual a la productividad interna de la empresa y recomendando limpiar periódicamente las autoreglas que el modelo se impone.
-
-Por qué importa: Confirma desde dentro de Anthropic el coste operativo del sobre-cumplimiento (over-refusal y auto-censura silenciosa) en agentes autónomos y flujos científicos.
-
-Fuente: Simon Willison’s Weblog · Edición: 2026-12-28</description>
     </item>
   </channel>
 </rss>
