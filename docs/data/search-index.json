@@ -1,8 +1,284 @@
 {
-  "updatedAt": "2026-12-30T14:36:25Z",
-  "editionsCount": 6,
-  "totalItems": 95,
+  "updatedAt": "2026-12-31T14:46:53Z",
+  "editionsCount": 7,
+  "totalItems": 107,
   "items": [
+    {
+      "id": "2026-12-31-2026s-biggest-power-play",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-31",
+      "title": "2026’s biggest power play",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "category": "Hardware y Negocio",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands…",
+      "whyItMatters": "Novedad relevante en hardware y negocio reportada por The Verge AI.",
+      "tags": [
+        "The Verge AI",
+        "Hardware",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-the-state-of-llms-2026-what-changed-what-worked",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-31",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "coveredBy": [
+        "Ahead of AI (Sebastian Raschka)"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027 Información publicada por Ahead of AI (Sebastian Raschka) el 2026-12-31.",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por Ahead of AI (Sebastian Raschka).",
+      "tags": [
+        "Ahead of AI",
+        "Modelos",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-omni-agents-last-exam",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-29",
+      "title": "Omni Agents' Last Exam",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "category": "Agentes y Producto",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://huggingface.co/papers/2612.48994",
+      "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing…",
+      "whyItMatters": "Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.",
+      "tags": [
+        "Hugging Face Blog y Daily Papers",
+        "Agentes",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-learning-the-dynamics-of-clinical-trajectories-d",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-29",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://huggingface.co/papers/2612.47620",
+      "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is…",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por Hugging Face Blog y Daily Papers.",
+      "tags": [
+        "Hugging Face Blog y Daily Papers",
+        "Modelos",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-skycua-towards-real-time-computer-use-agents",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-29",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "category": "Seguridad y Regulación",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://huggingface.co/papers/2612.48821",
+      "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit…",
+      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por Hugging Face Blog y Daily Papers.",
+      "tags": [
+        "Hugging Face Blog y Daily Papers",
+        "Seguridad",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-metas-ai-chief-called-humans-stupid-and-predicte",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-29",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "category": "Investigación y Papers",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
+      "whyItMatters": "Novedad relevante en investigación y papers reportada por The Verge AI.",
+      "tags": [
+        "The Verge AI",
+        "Investigación",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-worv-0-native-robot-control-with-memory-and-reas",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-28",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://huggingface.co/papers/2612.47164",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot…",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por Hugging Face Blog y Daily Papers.",
+      "tags": [
+        "Hugging Face Blog y Daily Papers",
+        "Modelos",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-how-to-get-the-ai-pop-ups-in-your-google-docs-to",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-30",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "source": "TechCrunch AI",
+      "coveredBy": [
+        "TechCrunch AI"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away. Información publicada por TechCrunch AI el 2026-12-30.",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.",
+      "tags": [
+        "TechCrunch AI",
+        "Modelos",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-xpeng-ceo-says-humanoid-robots-could-become-more",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-29",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch AI",
+      "coveredBy": [
+        "TechCrunch AI"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. Información publicada por TechCrunch AI el 2026-12-29.",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.",
+      "tags": [
+        "TechCrunch AI",
+        "Modelos",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-nvidias-biggest-startup-bets-since-2023-from-ai",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-29",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch AI",
+      "coveredBy": [
+        "TechCrunch AI"
+      ],
+      "category": "Hardware y Negocio",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments. Información publicada por TechCrunch AI el 2026-12-29.",
+      "whyItMatters": "Novedad relevante en hardware y negocio reportada por TechCrunch AI.",
+      "tags": [
+        "TechCrunch AI",
+        "Hardware",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-ai-will-get-cheaper-to-use-and-pricier-to-build",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-29",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "TechCrunch AI",
+      "coveredBy": [
+        "TechCrunch AI"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets. Información publicada por TechCrunch AI…",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.",
+      "tags": [
+        "TechCrunch AI",
+        "Modelos",
+        "IA"
+      ]
+    },
+    {
+      "id": "2026-12-31-precisegen-enabling-precise-image-generation-and",
+      "editionId": "2026-12-31",
+      "editionDate": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "date": "2026-12-28",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "category": "Modelos y Lanzamientos",
+      "impact": "Medio",
+      "paywalled": false,
+      "url": "https://huggingface.co/papers/2612.47191",
+      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the…",
+      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por Hugging Face Blog y Daily Papers.",
+      "tags": [
+        "Hugging Face Blog y Daily Papers",
+        "Modelos",
+        "IA"
+      ]
+    },
     {
       "id": "2026-12-30-googles-gemini-ai-code-breach-is-being-investiga",
       "editionId": "2026-12-30",

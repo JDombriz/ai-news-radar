@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T14:36:26Z",
-  "editionsCount": 6,
-  "totalItems": 95,
+  "updatedAt": "2026-12-31T14:46:53Z",
+  "editionsCount": 7,
+  "totalItems": 107,
   "dailyVolume": [
     {
       "id": "2026-12-18",
@@ -85,25 +85,38 @@
         "Open-Source y Herramientas": 3,
         "Modelos y Lanzamientos": 3
       }
+    },
+    {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "dateDisplay": "31 de diciembre de 2026",
+      "total": 12,
+      "categories": {
+        "Hardware y Negocio": 2,
+        "Modelos y Lanzamientos": 7,
+        "Agentes y Producto": 1,
+        "Seguridad y Regulación": 1,
+        "Investigación y Papers": 1
+      }
     }
   ],
   "categoryTotals": {
-    "Seguridad y Regulación": 23,
+    "Seguridad y Regulación": 24,
+    "Modelos y Lanzamientos": 22,
     "Open-Source y Herramientas": 17,
-    "Modelos y Lanzamientos": 15,
-    "Agentes y Producto": 15,
-    "Investigación y Papers": 13,
-    "Hardware y Negocio": 12
+    "Agentes y Producto": 16,
+    "Investigación y Papers": 14,
+    "Hardware y Negocio": 14
   },
   "sourceTotals": {
-    "Hugging Face Blog y Daily Papers": 23,
-    "The Verge AI": 19,
+    "Hugging Face Blog y Daily Papers": 28,
+    "The Verge AI": 21,
     "Simon Willison’s Weblog": 14,
+    "TechCrunch AI": 10,
     "VentureBeat AI": 6,
     "Ars Technica AI": 6,
-    "TechCrunch AI": 6,
+    "Ahead of AI (Sebastian Raschka)": 3,
     "MIT Technology Review AI": 3,
-    "Ahead of AI (Sebastian Raschka)": 2,
     "WIRED": 2,
     "DeepLearning.AI (The Batch)": 2,
     "Google Blog": 2,
@@ -128,15 +141,15 @@
   "topTags": [
     {
       "tag": "IA",
-      "count": 28,
-      "editionsCount": 2,
+      "count": 40,
+      "editionsCount": 3,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
       "tag": "Agentes",
-      "count": 13,
-      "editionsCount": 5,
+      "count": 14,
+      "editionsCount": 6,
       "inLatest": true,
       "isNewInLatest": false
     },
@@ -144,20 +157,41 @@
       "tag": "Open-Source",
       "count": 13,
       "editionsCount": 4,
+      "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Modelos",
+      "count": 13,
+      "editionsCount": 3,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
       "tag": "Seguridad",
-      "count": 11,
-      "editionsCount": 4,
+      "count": 12,
+      "editionsCount": 5,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
       "tag": "The Verge AI",
-      "count": 9,
-      "editionsCount": 2,
+      "count": 11,
+      "editionsCount": 3,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Hugging Face Blog y Daily Papers",
+      "count": 11,
+      "editionsCount": 3,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "TechCrunch AI",
+      "count": 10,
+      "editionsCount": 3,
       "inLatest": true,
       "isNewInLatest": false
     },
@@ -187,27 +221,6 @@
       "count": 7,
       "editionsCount": 4,
       "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "OpenAI",
-      "count": 7,
-      "editionsCount": 4,
-      "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Modelos",
-      "count": 6,
-      "editionsCount": 2,
-      "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Hugging Face Blog y Daily Papers",
-      "count": 6,
-      "editionsCount": 2,
-      "inLatest": true,
       "isNewInLatest": false
     }
   ],

@@ -5,8 +5,152 @@
     <link>https://jdombriz.github.io/ai-news-radar/</link>
     <description>Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:36:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:46:53 +0000</lastBuildDate>
     <atom:link href="https://jdombriz.github.io/ai-news-radar/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026’s biggest power play</title>
+      <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
+      <guid isPermaLink="false">2026-12-31-2026s-biggest-power-play</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Hardware y Negocio</category>
+      <description>At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […] Información publicada por The Verge AI el 2026-12-31.
+
+Por qué importa: Novedad relevante en hardware y negocio reportada por The Verge AI.
+
+Fuente: The Verge AI · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>The State of LLMs 2026: What Changed, What Worked, and What’s Next</title>
+      <link>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</link>
+      <guid isPermaLink="false">2026-12-31-the-state-of-llms-2026-what-changed-what-worked</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027 Información publicada por Ahead of AI (Sebastian Raschka) el 2026-12-31.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por Ahead of AI (Sebastian Raschka).
+
+Fuente: Ahead of AI (Sebastian Raschka) · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>Omni Agents' Last Exam</title>
+      <link>https://huggingface.co/papers/2612.48994</link>
+      <guid isPermaLink="false">2026-12-31-omni-agents-last-exam</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-29.
+
+Por qué importa: Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>Learning the dynamics of clinical trajectories during hospitalization</title>
+      <link>https://huggingface.co/papers/2612.47620</link>
+      <guid isPermaLink="false">2026-12-31-learning-the-dynamics-of-clinical-trajectories-d</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-29.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por Hugging Face Blog y Daily Papers.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>SkyCUA: Towards Real-Time Computer-Use Agents</title>
+      <link>https://huggingface.co/papers/2612.48821</link>
+      <guid isPermaLink="false">2026-12-31-skycua-towards-real-time-computer-use-agents</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-29.
+
+Por qué importa: Novedad relevante en seguridad y regulación reportada por Hugging Face Blog y Daily Papers.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
+      <guid isPermaLink="false">2026-12-31-metas-ai-chief-called-humans-stupid-and-predicte</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Investigación y Papers</category>
+      <description>Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, "We're such retards. Humans are so […] Información publicada por The Verge AI el 2026-12-29.
+
+Por qué importa: Novedad relevante en investigación y papers reportada por The Verge AI.
+
+Fuente: The Verge AI · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</title>
+      <link>https://huggingface.co/papers/2612.47164</link>
+      <guid isPermaLink="false">2026-12-31-worv-0-native-robot-control-with-memory-and-reas</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-28.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por Hugging Face Blog y Daily Papers.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>How to get the AI pop-ups in your Google Docs to go away</title>
+      <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
+      <guid isPermaLink="false">2026-12-31-how-to-get-the-ai-pop-ups-in-your-google-docs-to</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away. Información publicada por TechCrunch AI el 2026-12-30.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.
+
+Fuente: TechCrunch AI · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>XPeng CEO says humanoid robots could become more profitable than its cars</title>
+      <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
+      <guid isPermaLink="false">2026-12-31-xpeng-ceo-says-humanoid-robots-could-become-more</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. Información publicada por TechCrunch AI el 2026-12-29.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.
+
+Fuente: TechCrunch AI · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
+      <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
+      <guid isPermaLink="false">2026-12-31-nvidias-biggest-startup-bets-since-2023-from-ai</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Hardware y Negocio</category>
+      <description>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments. Información publicada por TechCrunch AI el 2026-12-29.
+
+Por qué importa: Novedad relevante en hardware y negocio reportada por TechCrunch AI.
+
+Fuente: TechCrunch AI · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>AI will get cheaper to use, and pricier to build, in 2027</title>
+      <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</link>
+      <guid isPermaLink="false">2026-12-31-ai-will-get-cheaper-to-use-and-pricier-to-build</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets. Información publicada por TechCrunch AI el 2026-12-29.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.
+
+Fuente: TechCrunch AI · Edición: 2026-12-31</description>
+    </item>
+    <item>
+      <title>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
+      <link>https://huggingface.co/papers/2612.47191</link>
+      <guid isPermaLink="false">2026-12-31-precisegen-enabling-precise-image-generation-and</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Modelos y Lanzamientos</category>
+      <description>Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-28.
+
+Por qué importa: Novedad relevante en modelos y lanzamientos reportada por Hugging Face Blog y Daily Papers.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
+    </item>
     <item>
       <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
       <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
@@ -162,150 +306,6 @@ Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-30</description>
 Por qué importa: Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.
 
 Fuente: TechCrunch AI · Edición: 2026-12-30</description>
-    </item>
-    <item>
-      <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
-      <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
-      <guid isPermaLink="false">2026-12-30-we-dug-we-pestered-we-published-our-favorite-sco</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. Información publicada por TechCrunch AI el 2026-12-29.
-
-Por qué importa: Novedad relevante en seguridad y regulación reportada por TechCrunch AI.
-
-Fuente: TechCrunch AI · Edición: 2026-12-30</description>
-    </item>
-    <item>
-      <title>PlayStation has been training AI on your personal data for months</title>
-      <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
-      <guid isPermaLink="false">2026-12-29-playstation-has-been-training-ai-on-your-persona</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […] Información publicada por The Verge AI el 2026-12-29.
-
-Por qué importa: Novedad relevante en seguridad y regulación reportada por The Verge AI.
-
-Fuente: The Verge AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>Claude’s office suite is a logical step toward workplace slopification</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
-      <guid isPermaLink="false">2026-12-29-claudes-office-suite-is-a-logical-step-toward-wo</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Modelos y Lanzamientos</category>
-      <description>Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […] Información publicada por The Verge AI el 2026-12-29.
-
-Por qué importa: Novedad relevante en modelos y lanzamientos reportada por The Verge AI.
-
-Fuente: The Verge AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>A guide to Congress’ big plans for Big Tech</title>
-      <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
-      <guid isPermaLink="false">2026-12-29-a-guide-to-congress-big-plans-for-big-tech</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […] Información publicada por The Verge AI el 2026-12-29.
-
-Por qué importa: Novedad relevante en seguridad y regulación reportada por The Verge AI.
-
-Fuente: The Verge AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>Anthropic removes Claude feature that silently scanned your devices</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-      <guid isPermaLink="false">2026-12-29-anthropic-removes-claude-feature-that-silently-s</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as "spyware." The undisclosed "Umber Finch" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […] Información publicada por The Verge AI el 2026-12-29.
-
-Por qué importa: Novedad relevante en agentes y producto reportada por The Verge AI.
-
-Fuente: The Verge AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>2026 was the year that AI changed security forever</title>
-      <link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</link>
-      <guid isPermaLink="false">2026-12-29-2026-was-the-year-that-ai-changed-security-forev</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>The good, the bad, and the hype of AI's role in today's security regimens. Información publicada por Ars Technica AI el 2026-12-28.
-
-Por qué importa: Novedad relevante en seguridad y regulación reportada por Ars Technica AI.
-
-Fuente: Ars Technica AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex</title>
-      <link>https://huggingface.co/papers/2612.44721</link>
-      <guid isPermaLink="false">2026-12-29-llada3-0-live-listening-speaking-and-delegating</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Open-Source y Herramientas</category>
-      <description>We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.
-
-Por qué importa: Novedad relevante en open-source y herramientas reportada por Hugging Face Blog y Daily Papers.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation</title>
-      <link>https://huggingface.co/papers/2612.45387</link>
-      <guid isPermaLink="false">2026-12-29-look-ahead-together-act-locally-learning-a-share</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.
-
-Por qué importa: Novedad relevante en investigación y papers reportada por Hugging Face Blog y Daily Papers.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>Publishing Git repos with a static site generator</title>
-      <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
-      <guid isPermaLink="false">2026-12-29-publishing-git-repos-with-a-static-site-generato</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Open-Source y Herramientas</category>
-      <description>Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's " dumb protocol ", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source Información publicada por Simon Willison’s Weblog el 2026-12-27.
-
-Por qué importa: Novedad relevante en open-source y herramientas reportada por Simon Willison’s Weblog.
-
-Fuente: Simon Willison’s Weblog · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
-      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
-      <guid isPermaLink="false">2026-12-29-you-can-t-force-people-to-fix-things-an-intervie</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to "restructure that method into a new class, then update the tests and… Información publicada por Simon Willison’s Weblog el 2026-12-27.
-
-Por qué importa: Novedad relevante en seguridad y regulación reportada por Simon Willison’s Weblog.
-
-Fuente: Simon Willison’s Weblog · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
-      <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
-      <guid isPermaLink="false">2026-12-29-ais-gift-to-workers-in-2027-could-be-more-securi</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats. Información publicada por TechCrunch AI el 2026-12-28.
-
-Por qué importa: Novedad relevante en seguridad y regulación reportada por TechCrunch AI.
-
-Fuente: TechCrunch AI · Edición: 2026-12-29</description>
-    </item>
-    <item>
-      <title>Can a word-guessing game keep AI under control?</title>
-      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
-      <guid isPermaLink="false">2026-12-29-can-a-word-guessing-game-keep-ai-under-control</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Modelos y Lanzamientos</category>
-      <description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. Información publicada por TechCrunch AI el 2026-12-28.
-
-Por qué importa: Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.
-
-Fuente: TechCrunch AI · Edición: 2026-12-29</description>
     </item>
   </channel>
 </rss>
