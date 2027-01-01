@@ -14,6 +14,12 @@ from pathlib import Path
 from urllib.parse import urlparse
 from xml.sax.saxutils import escape as xml_escape
 
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from validate_digest import WEEKLY_SOURCES  # noqa: E402
+
 REPO_URL = "https://github.com/JDombriz/ai-news-radar"
 PAGES_URL = "https://jdombriz.github.io/ai-news-radar/"
 
@@ -25,12 +31,6 @@ DIGEST_SCRIPT_RE = re.compile(
 MONTHS_ES = {
     1: "enero", 2: "febrero", 3: "marzo", 4: "abril", 5: "mayo", 6: "junio",
     7: "julio", 8: "agosto", 9: "septiembre", 10: "octubre", 11: "noviembre", 12: "diciembre",
-}
-
-WEEKLY_SOURCES = {
-    "DeepLearning.AI (The Batch)",
-    "Ahead of AI (Sebastian Raschka)",
-    "Import AI (Jack Clark)",
 }
 
 
@@ -213,8 +213,8 @@ def build_search_index(daily_dir: Path, out_path: Path) -> int:
                 "impact": str(item.get("impact") or "Medio"),
                 "paywalled": bool(item.get("paywalled")),
                 "url": str(item.get("url") or ""),
-                "summary": _truncate(item.get("summary") or "", 260),
-                "whyItMatters": _truncate(item.get("whyItMatters") or "", 180),
+                "summary": _truncate(item.get("summary") or "", 220),
+                "whyItMatters": _truncate(item.get("whyItMatters") or "", 140),
                 "tags": [str(t) for t in (item.get("tags") or []) if t],
             })
 
@@ -225,7 +225,7 @@ def build_search_index(daily_dir: Path, out_path: Path) -> int:
         "items": items_out,
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out_path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"OK: {out_path} generado ({len(items_out)} noticias en {editions_count} ediciones).")
     return len(items_out)
 
@@ -517,6 +517,21 @@ def cmd_build_weekly(
                 if cnt > 0
                 else "Sin piezas seleccionadas en el corte semanal."
             ),
+        })
+
+    configured_set = set(sources_configured)
+    for sname in sorted(selected_counts.keys()):
+        if sname in configured_set:
+            continue
+        cnt = selected_counts[sname]
+        if cnt <= 0:
+            continue
+        sources_status.append({
+            "name": sname,
+            "cadence": cadence_map.get(sname, "weekly" if sname in WEEKLY_SOURCES else "daily"),
+            "status": "active",
+            "itemCount": cnt,
+            "note": f"{cnt} {'historia destacada' if cnt == 1 else 'historias destacadas'} de refuerzo en la selección semanal.",
         })
 
     top_story_ids = [str(it["id"]) for it in selected[: min(4, len(selected))]]

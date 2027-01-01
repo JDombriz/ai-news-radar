@@ -128,6 +128,28 @@ class TestBuildSite(unittest.TestCase):
             errs = validate_digest.validate_digest(payload)
             self.assertEqual(errs, [], errs)
 
+    def test_build_weekly_includes_active_supplemental_sources_in_status(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            daily_dir = Path(td) / "daily"
+            daily_dir.mkdir(parents=True)
+            sample = json.loads((REPO_ROOT / "docs" / "data" / "daily" / "2027-01-01.json").read_text(encoding="utf-8"))
+            (daily_dir / "2027-01-01.json").write_text(json.dumps(sample, ensure_ascii=False), encoding="utf-8")
+            out_file = Path(td) / "2027-W01.json"
+
+            rc = build_site.cmd_build_weekly(
+                daily_dir, "2026-12-26", "2027-01-01", "2027-W01", out_file, max_items=14
+            )
+            self.assertEqual(rc, 0)
+            payload = json.loads(out_file.read_text(encoding="utf-8"))
+            by_name = {s["name"]: s for s in payload["meta"]["sourcesStatus"]}
+            self.assertIn("TechCrunch AI", by_name)
+            self.assertEqual(by_name["TechCrunch AI"]["status"], "active")
+            tc_count = sum(1 for it in payload["items"] if it["source"] == "TechCrunch AI")
+            self.assertEqual(by_name["TechCrunch AI"]["itemCount"], tc_count)
+            self.assertGreater(tc_count, 0)
+            errs = validate_digest.validate_digest(payload)
+            self.assertEqual(errs, [], errs)
+
     def test_build_artifact_escapes_script_close_and_sets_title(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             data = json.loads((REPO_ROOT / "docs" / "data" / "daily" / "2026-12-22.json").read_text(encoding="utf-8"))
@@ -151,6 +173,16 @@ class TestTemplateInvariants(unittest.TestCase):
         self.assertEqual(docs_html, tpl_html, "docs/index.html and assets/template.html are out of sync")
         self.assertNotIn(":root", docs_html, "Template must not define :root CSS variables")
         self.assertNotIn("=== ITERATION 2 POLISH ===", docs_html, "Consolidated template should drop legacy override banner")
+        # Fonts must only be loaded in Pages mode, never inside setupTheme()
+        setup_theme_block = docs_html.split("function setupTheme()", 1)[1].split("function applyStandaloneTheme", 1)[0]
+        self.assertNotIn("ensureEditorialFonts", setup_theme_block)
+        self.assertIn('if (appState.isStandaloneTheme) ensureEditorialFonts();', docs_html)
+        # highlightText must split raw text before escaping HTML entities
+        hl_block = docs_html.split("function highlightText(raw)", 1)[1].split("function renderCategoryLegendHtml", 1)[0]
+        self.assertIn("str.split(re)", hl_block)
+        # Modern 2026-2027 model families must appear in cross-radar chips
+        for fam in ('"gpt-6"', '"grok"', '"kimi"', '"gpt-5.6"'):
+            self.assertIn(fam, docs_html, f"Missing modern cross-radar family {fam}")
         for req_id in (
             'id="reader-drawer"',
             'id="modal-watchlist"',

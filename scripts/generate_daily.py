@@ -455,6 +455,21 @@ def load_recent_history(daily_dir: Path, meta_date: dt.date, editions_count: int
     return prev_urls, prev_titles
 
 
+_GENERIC_MATCH_TOKENS = {
+    "ai", "ia", "artificial", "intelligence", "model", "models", "llm", "llms",
+    "new", "says", "said", "company", "companies", "tech", "technology", "data",
+    "users", "using", "based", "system", "systems", "tool", "tools", "report",
+    "reports", "first", "more", "most", "make", "makes", "year", "years", "time",
+    "work", "world", "people", "like", "just", "over", "into", "after", "about",
+    "will", "with", "from", "that", "this", "have", "been", "they", "their",
+    "what", "when", "where", "which",
+}
+
+
+def _salient_tokens(text: str) -> set[str]:
+    return {t for t in title_tokens(text) if len(t) >= 3 and t not in _GENERIC_MATCH_TOKENS}
+
+
 def filter_and_select_candidates(
     raw_by_source: dict[str, list[dict[str, Any]]],
     source_errors: dict[str, str],
@@ -504,7 +519,13 @@ def filter_and_select_candidates(
                 continue
 
             seen_urls.add(norm_u)
-            fresh_pool.append({**entry, "_tokens": toks, "openSources": []})
+            fresh_pool.append({
+                **entry,
+                "_tokens": toks,
+                "_title_salient": _salient_tokens(entry["title"]),
+                "_rich_tokens": _salient_tokens(f"{entry['title']} {entry.get('snippet', '')}"),
+                "openSources": [],
+            })
 
     # Regla estricta de paywall: emparejar con fuente abierta de dominio distinto verificada
     open_candidates = [
@@ -522,9 +543,12 @@ def filter_and_select_candidates(
                 oc_domain = bare_domain(oc["url"])
                 if oc_domain == cand_domain or oc_domain in PAYWALLED_DOMAINS:
                     continue
-                sim = jaccard(cand["_tokens"], oc["_tokens"])
-                if sim >= 0.35:
-                    matches.append((sim, oc))
+                t_sim = jaccard(cand["_tokens"], oc["_tokens"])
+                t_shared = len(cand["_title_salient"] & oc["_title_salient"])
+                r_sim = jaccard(cand["_rich_tokens"], oc["_rich_tokens"])
+                r_shared = len(cand["_rich_tokens"] & oc["_rich_tokens"])
+                if (t_sim >= 0.25 and t_shared >= 2) or (r_sim >= 0.22 and r_shared >= 4):
+                    matches.append((max(t_sim, r_sim), oc))
             if not matches:
                 omitted_paywall_count[cand["source"]] += 1
                 continue
@@ -543,15 +567,6 @@ def filter_and_select_candidates(
 
     # Priorizar: primero fuentes configuradas, luego suplementarias; fecha reciente; upvotes si aplica
     configured_names = {s["name"] for s in CONFIGURED_SOURCES}
-    valid_pool.sort(
-        key=lambda c: (
-            0 if c["source"] in configured_names else 1,
-            c["date"],
-            int(c.get("upvotes") or 0),
-        ),
-        reverse=True,
-    )
-    # Invertir el sort de grupo para que 0 (configurada) salga primero
     valid_pool.sort(
         key=lambda c: (
             0 if c["source"] in configured_names else 1,
@@ -582,6 +597,8 @@ def filter_and_select_candidates(
     for idx, cand in enumerate(selected, start=1):
         cand["candidate_id"] = f"c{idx}"
         cand.pop("_tokens", None)
+        cand.pop("_title_salient", None)
+        cand.pop("_rich_tokens", None)
 
     for s_cfg in CONFIGURED_SOURCES + SUPPLEMENTAL_SOURCES:
         sname = s_cfg["name"]
@@ -653,7 +670,7 @@ def call_llm_json(prompt: str, system_prompt: str) -> tuple[dict[str, Any], str]
 
     errors: list[str] = []
     for model_name in models:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={gemini_key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
         payload = {
             "systemInstruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -663,7 +680,7 @@ def call_llm_json(prompt: str, system_prompt: str) -> tuple[dict[str, Any], str]
         }
         for attempt in range(2):
             try:
-                data = _post_json(url, {}, payload)
+                data = _post_json(url, {"x-goog-api-key": gemini_key}, payload)
                 text = data["candidates"][0]["content"]["parts"][0]["text"]
                 return _extract_json_object(text), f"gemini:{model_name}"
             except Exception as exc:  # noqa: BLE001
@@ -1064,12 +1081,36 @@ def main() -> int:
 
     curated_by_cid, llm_subtitle, llm_top_cids, provider = curate_with_llm(selected, meta_date)
     print(f"LLM provider: {provider}")
-    if args.require_llm and provider == "deterministic-fallback":
-        print(
-            "ERROR: --require-llm activo pero la curación LLM falló; se aborta para no publicar noticias sin traducir.",
-            file=sys.stderr,
-        )
-        return 1
+    if args.require_llm:
+        def _is_curated_ok(cid: str) -> bool:
+            cur = curated_by_cid.get(cid)
+            if not isinstance(cur, dict):
+                return False
+            return (
+                len(str(cur.get("title") or "").strip()) >= 10
+                and len(str(cur.get("summary") or "").strip()) >= 60
+            )
+
+        curated_selected = [c for c in selected if _is_curated_ok(c["candidate_id"])]
+        if (
+            provider == "deterministic-fallback"
+            or not curated_selected
+            or len(curated_selected) * 2 < len(selected)
+        ):
+            print(
+                f"ERROR: --require-llm activo pero la curación LLM falló o dejó demasiados artículos sin traducir "
+                f"({len(curated_selected)}/{len(selected)} curados); se aborta para no publicar noticias sin traducir.",
+                file=sys.stderr,
+            )
+            return 1
+        if len(curated_selected) < len(selected):
+            dropped = len(selected) - len(curated_selected)
+            print(
+                f"WARN: --require-llm descartó {dropped} artículo(s) sin curación completa "
+                f"({len(curated_selected)}/{len(selected)} conservados).",
+                file=sys.stderr,
+            )
+            selected = curated_selected
 
     digest = assemble_digest(
         selected,

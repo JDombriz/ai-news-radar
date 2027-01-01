@@ -1398,10 +1398,16 @@
         try { const u = new URL(v.trim()); return (u.protocol === "http:" || u.protocol === "https:") ? u.href : ""; } catch (_e) { return ""; }
       }
       function highlightText(raw) {
-        const esc = escapeHtml(raw);
+        const str = raw === null || raw === undefined ? "" : String(raw);
         const q = (appState.searchQuery || "").trim();
-        if (q.length < 2) return esc;
-        try { return esc.replace(new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})`, "gi"), '<mark class="search-hl">$1</mark>'); } catch (_e) { return esc; }
+        if (q.length < 2) return escapeHtml(str);
+        try {
+          const escapedQ = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+          const re = new RegExp(`(${escapedQ})`, "gi");
+          return str.split(re).map((part, idx) =>
+            idx % 2 === 1 ? `<mark class="search-hl">${escapeHtml(part)}</mark>` : escapeHtml(part)
+          ).join("");
+        } catch (_e) { return escapeHtml(str); }
       }
       function renderCategoryLegendHtml() {
         return `<div class="cat-legend" aria-label="Leyenda de categorías">${CATEGORIES.map((c) =>
@@ -1545,7 +1551,7 @@
         const hostBg = getComputedStyle(document.documentElement).getPropertyValue("--background").trim();
         const btn = document.getElementById("btn-theme-toggle");
         if (!hostBg) {
-          appState.isStandaloneTheme = true; ensureEditorialFonts();
+          appState.isStandaloneTheme = true;
           let saved = null;
           try { saved = localStorage.getItem(STORAGE_KEY_SUITE_THEME) || localStorage.getItem(STORAGE_KEY_THEME); } catch (_e) {}
           applyStandaloneTheme(saved === "light" || saved === "dark" ? saved : "dark");
@@ -1935,10 +1941,17 @@
         }
         if (chips.length < 2 && ci.priceFamilies) {
           const famRules = [
-            { k: "claude", label: "Claude", re: /\bclaude\b/ }, { k: "gpt-5", label: "GPT-5", re: /\bgpt-?5\b/ },
-            { k: "gpt-4o", label: "GPT-4o", re: /\bgpt-?4o\b/ }, { k: "gemini", label: "Gemini", re: /\bgemini\b/ },
-            { k: "mistral", label: "Mistral", re: /\bmistral\b/ }, { k: "deepseek", label: "DeepSeek", re: /\bdeepseek\b/ },
-            { k: "qwen", label: "Qwen", re: /\bqwen[\d.]*\b/ }, { k: "llama", label: "Llama", re: /\bllama[\d.]*\b/ }
+            { k: "gpt-6", label: "GPT-6", re: /\bgpt-?6(?:\.\d+)?\b/ },
+            { k: "gpt-5", label: "GPT-5", re: /\bgpt-?5(?:\.\d+)?\b/ },
+            { k: "gpt-4o", label: "GPT-4o", re: /\bgpt-?4o\b/ },
+            { k: "claude", label: "Claude", re: /\bclaude\b/ },
+            { k: "gemini", label: "Gemini", re: /\bgemini\b/ },
+            { k: "grok", label: "Grok", re: /\bgrok[\s-]?\d*\b/ },
+            { k: "mistral", label: "Mistral", re: /\bmistral\b/ },
+            { k: "deepseek", label: "DeepSeek", re: /\bdeepseek\b/ },
+            { k: "qwen", label: "Qwen", re: /\bqwen[\d.]*\b/ },
+            { k: "llama", label: "Llama", re: /\bllama[\d.]*\b/ },
+            { k: "kimi", label: "Kimi", re: /\bkimi[\s-]?k?[\d.]*\b/ }
           ];
           for (const fr of famRules) {
             if (fr.re.test(hay) && ci.priceFamilies[fr.k] !== undefined) {
@@ -2319,6 +2332,7 @@
           renderAll(); return;
         }
         appState.mode = "pages"; document.body.dataset.mode = "pages";
+        if (appState.isStandaloneTheme) ensureEditorialFonts();
         try {
           const r = await fetch("data/index.json", { cache: "no-store" }); if (!r.ok) throw new Error(`HTTP ${r.status}`);
           const idx = await r.json(); appState.indexData = idx;
@@ -2373,7 +2387,7 @@
         const intel = { providers: {}, priceFamilies: {}, deprecations: [] };
         if (stD && Array.isArray(stD.providers)) stD.providers.forEach((p) => { if (p.slug) intel.providers[String(p.slug).toLowerCase()] = { name: p.name, status: p.status, status_description: p.status_description, uptime_30d_pct: p.uptime_30d_pct }; });
         if (prD && Array.isArray(prD.models)) {
-          const fams = ["claude", "gpt-5", "gpt-4o", "gemini", "mistral", "deepseek", "qwen", "llama"];
+          const fams = ["claude", "gpt-6", "gpt-5", "gpt-4o", "gemini", "grok", "mistral", "deepseek", "qwen", "llama", "kimi"];
           prD.models.forEach((m) => {
             const p = Number(m.blended_per_1m || 0); if (!(p > 0) || (m.task_category && m.task_category !== "text")) return;
             const hay = `${m.id || ""} ${m.name || ""}`.toLowerCase();
@@ -2381,7 +2395,14 @@
           });
         }
         if (dpD && Array.isArray(dpD.models)) {
-          const tgts = [{ key: "gpt-4o", label: "GPT-4o" }, { key: "gpt-4.5", label: "GPT-4.5" }, { key: "claude-3.5", label: "Claude 3.5" }, { key: "claude-3-5", label: "Claude 3.5" }, { key: "claude-3.7", label: "Claude 3.7" }, { key: "gemini-2.0", label: "Gemini 2.0" }, { key: "gemini-2.5", label: "Gemini 2.5" }, { key: "llama-3", label: "Llama 3" }];
+          const tgts = [
+            { key: "gpt-5.6", label: "GPT-5.6" }, { key: "gpt-5.5", label: "GPT-5.5" }, { key: "gpt-5", label: "GPT-5" },
+            { key: "gpt-4o", label: "GPT-4o" }, { key: "gpt-4.5", label: "GPT-4.5" },
+            { key: "claude-4", label: "Claude 4" }, { key: "claude-3.7", label: "Claude 3.7" },
+            { key: "claude-3.5", label: "Claude 3.5" }, { key: "claude-3-5", label: "Claude 3.5" },
+            { key: "gemini-3", label: "Gemini 3" }, { key: "gemini-2.5", label: "Gemini 2.5" }, { key: "gemini-2.0", label: "Gemini 2.0" },
+            { key: "llama-3", label: "Llama 3" }
+          ];
           const up = dpD.models.filter((m) => ["critical", "soon"].includes(m.urgency) && Number(m.days_remaining) >= 0).sort((a, b) => Number(a.days_remaining) - Number(b.days_remaining));
           const seen = new Set();
           for (const t of tgts) {

@@ -218,10 +218,10 @@ class TestGenerateDailyLLM(unittest.TestCase):
     def test_call_llm_json_uses_gemini_free_tier_without_temperature(self) -> None:
         from unittest.mock import patch
 
-        captured: list[tuple[str, dict]] = []
+        captured: list[tuple[str, dict, dict]] = []
 
         def fake_post(url: str, headers: dict, body: dict, timeout: int = 45) -> dict:
-            captured.append((url, body))
+            captured.append((url, headers, body))
             return {
                 "candidates": [
                     {"content": {"parts": [{"text": '{"items": [{"candidate_id": "c1"}]}'}]}}
@@ -238,7 +238,9 @@ class TestGenerateDailyLLM(unittest.TestCase):
         self.assertEqual(parsed, {"items": [{"candidate_id": "c1"}]})
         self.assertEqual(len(captured), 1)
         self.assertIn("gemini-3.5-flash-lite:generateContent", captured[0][0])
-        gen_cfg = captured[0][1]["generationConfig"]
+        self.assertNotIn("?key=", captured[0][0])
+        self.assertEqual(captured[0][1].get("x-goog-api-key"), "test-key")
+        gen_cfg = captured[0][2]["generationConfig"]
         self.assertEqual(gen_cfg, {"responseMimeType": "application/json"})
         self.assertNotIn("temperature", gen_cfg)
 
@@ -379,6 +381,189 @@ class TestSourceConfiguration(unittest.TestCase):
         self.assertEqual(called_urls, ["https://primary.example/feed"])
         self.assertEqual(entries, [])
         self.assertIsNone(err)
+
+
+class TestAuditHardening(unittest.TestCase):
+    def test_require_llm_aborts_when_majority_uncurated(self) -> None:
+        import tempfile
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            repo_dir = Path(tmpdir)
+            raw_items = [
+                {
+                    "title": f"Distinct story number {i} about cloud chips",
+                    "url": f"https://simonwillison.net/2026/Dec/29/story-{i}/",
+                    "date": "2026-12-29",
+                    "snippet": f"Details about cloud chip story {i}.",
+                    "source": "Simon Willison’s Weblog",
+                    "urlSource": "direct",
+                    "paywalled": False,
+                }
+                for i in range(1, 5)
+            ]
+            # Use completely distinct titles so internal Jaccard dedup keeps all 4
+            raw_items[0]["title"] = "Anthropic expands safety evaluations for frontier agents"
+            raw_items[1]["title"] = "NVIDIA unveils Rubin memory roadmap for hyperscalers"
+            raw_items[2]["title"] = "Mozilla ships WebAssembly sandbox runtime updates"
+            raw_items[3]["title"] = "European Parliament reviews open-weights compliance rules"
+
+            partial_curated = {
+                "c1": {
+                    "candidate_id": "c1",
+                    "title": "Anthropic amplía evaluaciones de seguridad para agentes",
+                    "category": "Seguridad y Regulación",
+                    "impact": "Alto",
+                    "summary": "Anthropic ha ampliado sus evaluaciones técnicas de seguridad centradas en agentes frontera y control operativo.",
+                    "whyItMatters": "Refuerza los estándares de auditoría antes de desplegar agentes autónomos.",
+                    "tags": ["Anthropic", "Seguridad", "Agentes"],
+                }
+            }
+
+            def fake_fetch(cfg: dict) -> tuple[list[dict], str | None]:
+                return (raw_items, None) if cfg["name"] == "Simon Willison’s Weblog" else ([], None)
+
+            with (
+                patch.object(generate_daily, "fetch_source", side_effect=fake_fetch),
+                patch.object(
+                    generate_daily,
+                    "curate_with_llm",
+                    return_value=(partial_curated, "Resumen", ["c1"], "gemini:gemini-3.5-flash-lite"),
+                ),
+                patch.object(
+                    sys,
+                    "argv",
+                    ["generate_daily.py", "--repo-dir", str(repo_dir), "--date", "2026-12-29", "--require-llm"],
+                ),
+            ):
+                rc = generate_daily.main()
+
+            self.assertEqual(rc, 1)
+            self.assertFalse((repo_dir / "docs" / "data" / "daily" / "2026-12-29.json").exists())
+
+    def test_require_llm_drops_minor_uncurated_items_and_writes_spanish_only(self) -> None:
+        import tempfile
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            repo_dir = Path(tmpdir)
+            raw_items = [
+                {
+                    "title": "Anthropic expands safety evaluations for frontier agents",
+                    "url": "https://simonwillison.net/2026/Dec/29/anthropic-safety/",
+                    "date": "2026-12-29",
+                    "snippet": "Anthropic details updated agent safety testing.",
+                    "source": "Simon Willison’s Weblog",
+                    "urlSource": "direct",
+                    "paywalled": False,
+                },
+                {
+                    "title": "NVIDIA unveils Rubin memory roadmap for hyperscalers",
+                    "url": "https://simonwillison.net/2026/Dec/29/nvidia-rubin/",
+                    "date": "2026-12-29",
+                    "snippet": "NVIDIA outlines Rubin HBM architecture.",
+                    "source": "Simon Willison’s Weblog",
+                    "urlSource": "direct",
+                    "paywalled": False,
+                },
+                {
+                    "title": "Mozilla ships WebAssembly sandbox runtime updates",
+                    "url": "https://simonwillison.net/2026/Dec/29/mozilla-wasm/",
+                    "date": "2026-12-29",
+                    "snippet": "Mozilla improves WASM sandboxing performance.",
+                    "source": "Simon Willison’s Weblog",
+                    "urlSource": "direct",
+                    "paywalled": False,
+                },
+            ]
+            partial_curated = {
+                "c1": {
+                    "candidate_id": "c1",
+                    "title": "Anthropic amplía evaluaciones de seguridad para agentes",
+                    "category": "Seguridad y Regulación",
+                    "impact": "Alto",
+                    "summary": "Anthropic ha ampliado sus evaluaciones técnicas de seguridad centradas en agentes frontera y control operativo.",
+                    "whyItMatters": "Refuerza los estándares de auditoría antes de desplegar agentes autónomos.",
+                    "tags": ["Anthropic", "Seguridad", "Agentes"],
+                },
+                "c2": {
+                    "candidate_id": "c2",
+                    "title": "NVIDIA detalla la hoja de ruta de memoria Rubin",
+                    "category": "Hardware y Negocio",
+                    "impact": "Medio",
+                    "summary": "NVIDIA presentó su nueva hoja de ruta de memoria HBM para centros de datos de próxima generación y cargas de inferencia.",
+                    "whyItMatters": "Anticipa la evolución de costes y capacidad en infraestructura de IA.",
+                    "tags": ["NVIDIA", "Rubin", "HBM"],
+                },
+            }
+
+            def fake_fetch(cfg: dict) -> tuple[list[dict], str | None]:
+                return (raw_items, None) if cfg["name"] == "Simon Willison’s Weblog" else ([], None)
+
+            with (
+                patch.object(generate_daily, "fetch_source", side_effect=fake_fetch),
+                patch.object(
+                    generate_daily,
+                    "curate_with_llm",
+                    return_value=(partial_curated, "Resumen del día.", ["c1", "c2"], "gemini:gemini-3.5-flash-lite"),
+                ),
+                patch.object(
+                    sys,
+                    "argv",
+                    ["generate_daily.py", "--repo-dir", str(repo_dir), "--date", "2026-12-29", "--require-llm"],
+                ),
+            ):
+                rc = generate_daily.main()
+
+            self.assertEqual(rc, 0)
+            out_path = repo_dir / "docs" / "data" / "daily" / "2026-12-29.json"
+            self.assertTrue(out_path.exists())
+            data = json.loads(out_path.read_text(encoding="utf-8"))
+            self.assertEqual(len(data["items"]), 2)
+            self.assertNotIn("mozilla-wasm", json.dumps(data))
+
+    def test_paywall_matches_via_snippet_without_false_positives(self) -> None:
+        raw_by_source = {
+            "WIRED": [
+                {
+                    "title": "Inside Silicon Valley's Secret Fight Over Frontier Chips",
+                    "url": "https://www.wired.com/story/secret-fight-frontier-chips/",
+                    "date": "2026-12-29",
+                    "snippet": "Broadcom, Anthropic and TSMC negotiate 160 billion custom ASIC rent deals for training clusters.",
+                    "source": "WIRED",
+                    "urlSource": "direct",
+                    "paywalled": True,
+                },
+                {
+                    "title": "A Totally Unrelated AI Essay About Robotics Ethics",
+                    "url": "https://www.wired.com/story/unrelated-robotics-ethics/",
+                    "date": "2026-12-29",
+                    "snippet": "Philosophers debate household robot etiquette and domestic privacy in Tokyo apartments.",
+                    "source": "WIRED",
+                    "urlSource": "direct",
+                    "paywalled": True,
+                },
+            ],
+            "TechCrunch AI": [
+                {
+                    "title": "Anthropic signs massive Broadcom custom ASIC agreement",
+                    "url": "https://techcrunch.com/2026/12/29/anthropic-broadcom-asic/",
+                    "date": "2026-12-29",
+                    "snippet": "TSMC will fabricate custom ASIC chips under a 160 billion deal covering Anthropic training clusters.",
+                    "source": "TechCrunch AI",
+                    "urlSource": "direct",
+                    "paywalled": False,
+                }
+            ],
+        }
+        selected, notes = generate_daily.filter_and_select_candidates(
+            raw_by_source, {}, dt.date(2026, 12, 29), set(), [], max_items=10
+        )
+        wired = [c for c in selected if c["source"] == "WIRED"]
+        self.assertEqual(len(wired), 1)
+        self.assertEqual(wired[0]["url"], "https://www.wired.com/story/secret-fight-frontier-chips/")
+        self.assertEqual(wired[0]["openSources"][0]["url"], "https://techcrunch.com/2026/12/29/anthropic-broadcom-asic/")
+        self.assertEqual(notes["WIRED"]["omittedPaywall"], 1)
 
 
 if __name__ == "__main__":
