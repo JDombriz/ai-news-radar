@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:10:56Z",
+  "updatedAt": "2027-01-01T11:27:28Z",
   "repoUrl": "https://github.com/JDombriz/ai-news-radar",
   "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
   "latestDaily": "2027-01-01",
@@ -11,8 +11,8 @@
       "dateDisplay": "1 de enero de 2027",
       "title": "AI & WIRED News Radar",
       "path": "data/daily/2027-01-01.json",
-      "itemCount": 7,
-      "topTitle": "SpaceX Super Intelligence anuncia el lanzamiento del modelo Grok 5"
+      "itemCount": 10,
+      "topTitle": "Anuncio del nuevo modelo Grok 5 y sus benchmarks internos"
     },
     {
       "id": "2026-12-31",

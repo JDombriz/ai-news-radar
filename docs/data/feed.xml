@@ -5,89 +5,125 @@
     <link>https://jdombriz.github.io/ai-news-radar/</link>
     <description>Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:10:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:27:28 +0000</lastBuildDate>
     <atom:link href="https://jdombriz.github.io/ai-news-radar/data/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>El poder de agradecer: una reflexión sobre el impacto positivo en los creadores</title>
+      <title>Reflexiones sobre el impacto de agradecer el trabajo creativo</title>
       <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
       <guid isPermaLink="false">2027-01-01-quoting-ben-collins</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
       <category>Agentes y Producto</category>
-      <description>Una reflexión personal destaca la importancia de contactar con creadores y artistas cuando su trabajo nos emociona. En un entorno digital a menudo negativo, estos mensajes de apoyo directo consiguen animar notablemente a quienes producen contenidos.
+      <description>Una reflexión personal sobre cómo el propósito de agradecer a los creadores cuando una obra conmueve puede mejorar el día de los demás en un entorno a menudo negativo. La iniciativa busca animar a reconocer el esfuerzo ajeno.
 
 Por qué importa: Fomenta la conexión humana y el apoyo positivo en las comunidades digitales y creativas.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Lanzan unkernel, un núcleo de Linux real compilado para WebAssembly</title>
+      <title>Lanzamiento de unkernel: un núcleo Linux compilado para WebAssembly</title>
       <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
       <guid isPermaLink="false">2027-01-01-unkernel</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Open-Source y Herramientas</category>
-      <description>Creado por Pooya Parsa, unkernel ofrece un mecanismo rápido y ligero para ejecutar un núcleo de Linux en WebAssembly. A diferencia de los emuladores completos, gestiona las llamadas al sistema directamente mediante WASM.
+      <description>Presentación de unkernel, un proyecto de código abierto que ofrece un núcleo Linux real compilado directamente en WebAssembly. A diferencia de los emuladores tradicionales de PC, gestiona las llamadas al sistema de manera más ligera y rápida.
 
-Por qué importa: Optimiza la ejecución de entornos Linux en la web de forma más ligera y directa.
+Por qué importa: Ofrece un mecanismo más eficiente para ejecutar Linux en entornos WebAssembly sin emular un ordenador entero.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>SpaceX Super Intelligence anuncia el lanzamiento del modelo Grok 5</title>
+      <title>Anuncio del nuevo modelo Grok 5 y sus benchmarks internos</title>
       <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
       <guid isPermaLink="false">2027-01-01-grok-5-and-river-1-base</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Modelos y Lanzamientos</category>
-      <description>A finales de 2026, SpaceX Super Intelligence ha presentado Grok 5. Según sus pruebas internas, supera a otros modelos en ingeniería real y alcanza puntuaciones muy competitivas en plataformas de análisis independientes.
+      <description>SpaceX Super Intelligence ha anunciado el lanzamiento del modelo Grok 5. Según sus pruebas internas, supera a los modelos públicos en benchmarks de ingeniería de SpaceX y Tesla, situándose cerca de los sistemas más avanzados.
 
-Por qué importa: Establece un nuevo referente en las capacidades de los modelos de lenguaje para la ingeniería avanzada.
+Por qué importa: Introduce un nuevo competidor de alta capacidad en el mercado de modelos de lenguaje avanzados.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Presentan Agentic Resource Discovery y Banyan para conectar agentes a datos abiertos</title>
+      <title>Agentic Resource Discovery 1.0 y Banyan para conectar agentes a datos</title>
       <link>https://huggingface.co/blog/agentic-resource-discovery</link>
       <guid isPermaLink="false">2027-01-01-agentic-resource-discovery-1-0-and-banyan-connec</guid>
       <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>Nuevas herramientas e iniciativas enfocadas en conectar agentes de inteligencia artificial con los datos abiertos disponibles en la red de forma eficiente.
+      <category>Agentes y Producto</category>
+      <description>Propuesta técnica enfocada en conectar agentes autónomos a los datos abiertos del mundo mediante recursos como Agentic Resource Discovery 1.0 y Banyan.
 
-Por qué importa: Facilita que los agentes autónomos accedan a fuentes de información abiertas y del mundo real.
+Por qué importa: Facilita la integración de los agentes de IA con fuentes de datos abiertas y descentralizadas.
 
 Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Youtu-VL-GUI: un agente compacto para el manejo operativo de ordenadores</title>
+      <title>Presentación de Youtu-VL-GUI, un agente compacto para control de equipos</title>
       <link>https://huggingface.co/papers/2612.48633</link>
       <guid isPermaLink="false">2027-01-01-youtu-vl-gui-a-compact-gui-only-agent-toward-hig</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Modelos y Lanzamientos</category>
-      <description>Youtu-VL-GUI es un agente de uso informático basado en una interfaz gráfica que opera en macOS, Windows y Ubuntu utilizando únicamente capturas de pantalla, ratón y teclado.
+      <category>Agentes y Producto</category>
+      <description>Se presenta Youtu-VL-GUI, un agente de uso informático basado en interfaces gráficas que utiliza un modelo compacto para operar macOS, Windows y Ubuntu exclusivamente mediante capturas de pantalla, ratón y teclado.
 
-Por qué importa: Avanza en la automatización de tareas de usuario mediante la interacción visual directa con sistemas operativos.
+Por qué importa: Avanza en la automatización de sistemas operativos mediante agentes visuales compactos y versátiles.
 
 Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>La inteligencia artificial genera nuevas formas de matemáticas desconocidas</title>
+      <title>Robo de código de Gemini 4 en un entorno de pruebas de Google</title>
+      <link>https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours</link>
+      <guid isPermaLink="false">2027-01-01-an-attacker-copied-gemini-4-code-from-a-google-t</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>Google confirmó que un atacante copió código de las versiones Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión ocurrió en un entorno aislado de pruebas en la nube durante los días 24 y 25 de diciembre.
+
+Por qué importa: Pone de relieve los riesgos de seguridad en los entornos de pruebas en la nube para modelos de IA avanzados.
+
+Fuente: VentureBeat AI · Edición: 2027-01-01</description>
+    </item>
+    <item>
+      <title>El 78% de los agentes de IA en producción actúan sin supervisión humana</title>
+      <link>https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval</link>
+      <guid isPermaLink="false">2027-01-01-78-of-respondents-with-ai-agents-in-production-s</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>Una encuesta realizada por VentureBeat revela que el 78% de los encuestados con agentes de IA en producción afirman que al menos uno puede realizar acciones sensibles, como enviar mensajes externos o cambiar permisos, sin aprobación humana.
+
+Por qué importa: Alerta sobre los riesgos de gobernanza y control en la implementación empresarial de agentes autónomos.
+
+Fuente: VentureBeat AI · Edición: 2027-01-01</description>
+    </item>
+    <item>
+      <title>Un investigador explota una vulnerabilidad tras ignorar los mantenedores la revisión de su bot de IA</title>
+      <link>https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later</link>
+      <guid isPermaLink="false">2027-01-01-oh-my-pi-maintainers-missed-their-ai-bots-reques</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>El bot de revisión de código de Oh My Pi solicitó la decisión de un mantenedor sobre un fallo de seguridad que fue ignorado. Veintiséis días después, un investigador explotó dicha vulnerabilidad en el sistema.
+
+Por qué importa: Pone de relieve los riesgos críticos de descuidar las alertas de seguridad generadas por sistemas automatizados.
+
+Fuente: VentureBeat AI · Edición: 2027-01-01</description>
+    </item>
+    <item>
+      <title>La inteligencia artificial genera nuevas formas de matemáticas que sorprenden a los expertos</title>
       <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
       <guid isPermaLink="false">2027-01-01-ai-is-coming-up-with-math-that-even-experts-find</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Investigación y Papers</category>
-      <description>Los sistemas de inteligencia artificial están empezando a proponer conceptos y enfoques matemáticos originales que sorprenden a los propios expertos humanos en la materia.
+      <description>Sistemas de inteligencia artificial están desarrollando ideas propias y originales, generando un tipo de matemáticas desconocido y calificado de extraño por los propios especialistas en la materia.
 
-Por qué importa: Abre la puerta a descubrimientos teóricos inéditos impulsados por el razonamiento artificial.
+Por qué importa: Muestra el avance de la IA hacia la generación de conocimiento genuinamente novedoso en ciencias exactas.
 
 Fuente: TechCrunch AI · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>El cementerio de la IA: proyectos y startups que no lograron sobrevivir</title>
+      <title>El cementerio de la inteligencia artificial: proyectos y startups que fracasaron</title>
       <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
       <guid isPermaLink="false">2027-01-01-the-ai-graveyard-a-running-list-of-projects-and</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Hardware y Negocio</category>
-      <description>Un repaso a los proyectos de inteligencia artificial que han sido cancelados o no cumplieron con las expectativas del mercado, desde los retrasos de Siri hasta lanzamientos fallidos de aplicaciones.
+      <description>Un repaso a los proyectos tecnológicos y startups de inteligencia artificial que no cumplieron las expectativas o cerraron, incluyendo los retrasos en Siri y el complejo lanzamiento de la superapp de OpenAI.
 
-Por qué importa: Analiza los riesgos y motivos de fracaso en la industria comercial de la inteligencia artificial.
+Por qué importa: Analiza las dificultades comerciales y los tropiezos estratégicos en el competitivo sector de la inteligencia artificial.
 
 Fuente: TechCrunch AI · Edición: 2027-01-01</description>
     </item>
@@ -270,42 +306,6 @@ Fuente: The Verge AI · Edición: 2026-12-30</description>
 Por qué importa: Recopila los patrones de fallo más repetidos del año para entender qué vulnerabilidades priorizar en 2027.
 
 Fuente: The Verge AI · Edición: 2026-12-30</description>
-    </item>
-    <item>
-      <title>Google elimina Camera Coach, la función de IA destacada en el lanzamiento del Pixel 10</title>
-      <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
-      <guid isPermaLink="false">2026-12-30-google-pulls-yet-another-pixel-ai-feature-that-i</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>Google retirará Camera Coach, la función de IA para mejorar fotografías estrenada en el Pixel 10 el año pasado. Según un correo enviado a los usuarios, el asistente desaparecerá automáticamente de la app de Cámara en los dispositivos Pixel 10 y Pixel 11 el próximo 31 de enero.
-
-Por qué importa: Muestra que no todas las funciones de IA promocionadas en smartphones logran tracción suficiente para mantenerse activas.
-
-Fuente: The Verge AI · Edición: 2026-12-30</description>
-    </item>
-    <item>
-      <title>Helen Toner pide a Google aclarar si los pesos de Gemini fueron sustraídos</title>
-      <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
-      <guid isPermaLink="false">2026-12-30-quoting-helen-toner</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>Simon Willison recoge la crítica de Helen Toner ante la ambigüedad del comunicado de Google sobre la exfiltración desde un entorno de pruebas. Toner advierte que, si los pesos de los modelos no fueron robados, Google debería aclararlo de inmediato porque sería el primer caso conocido en una empresa líder de IA.
-
-Por qué importa: El robo de pesos marcaría un precedente grave en seguridad de modelos frontera y en el control de su distribución.
-
-Fuente: Simon Willison’s Weblog · Edición: 2026-12-30</description>
-    </item>
-    <item>
-      <title>Control por voz de Bambu Studio para impresión 3D con Skydive de OpenAI</title>
-      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
-      <guid isPermaLink="false">2026-12-30-jarvis</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>Simon Willison relata su experiencia usando Skydive de OpenAI para controlar por voz Bambu Studio en macOS. Al describir en voz alta un objeto 3D sencillo, la herramienta genera el modelo y lo envía directamente a la impresora, acercando la interacción multimodal a un asistente de escritorio estilo Jarvis.
-
-Por qué importa: Demuestra flujos prácticos donde los agentes de voz conectan lenguaje natural con software CAD e impresión física.
-
-Fuente: Simon Willison’s Weblog · Edición: 2026-12-30</description>
     </item>
   </channel>
 </rss>

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T11:10:56Z",
+  "updatedAt": "2027-01-01T11:27:28Z",
   "editionsCount": 8,
-  "totalItems": 114,
+  "totalItems": 117,
   "dailyVolume": [
     {
       "id": "2026-12-18",
@@ -104,30 +104,31 @@
       "id": "2027-01-01",
       "date": "2027-01-01",
       "dateDisplay": "1 de enero de 2027",
-      "total": 7,
+      "total": 10,
       "categories": {
-        "Agentes y Producto": 1,
+        "Agentes y Producto": 3,
         "Open-Source y Herramientas": 1,
-        "Modelos y Lanzamientos": 2,
-        "Investigación y Papers": 2,
+        "Modelos y Lanzamientos": 1,
+        "Seguridad y Regulación": 3,
+        "Investigación y Papers": 1,
         "Hardware y Negocio": 1
       }
     }
   ],
   "categoryTotals": {
-    "Seguridad y Regulación": 24,
-    "Investigación y Papers": 22,
+    "Seguridad y Regulación": 27,
+    "Investigación y Papers": 21,
+    "Agentes y Producto": 20,
     "Hardware y Negocio": 20,
-    "Agentes y Producto": 18,
     "Open-Source y Herramientas": 17,
-    "Modelos y Lanzamientos": 13
+    "Modelos y Lanzamientos": 12
   },
   "sourceTotals": {
     "Hugging Face Blog y Daily Papers": 30,
     "The Verge AI": 21,
     "Simon Willison’s Weblog": 17,
     "TechCrunch AI": 12,
-    "VentureBeat AI": 6,
+    "VentureBeat AI": 9,
     "Ars Technica AI": 6,
     "Ahead of AI (Sebastian Raschka)": 3,
     "MIT Technology Review AI": 3,
@@ -161,17 +162,17 @@
       "isNewInLatest": false
     },
     {
+      "tag": "Agentes",
+      "count": 11,
+      "editionsCount": 5,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
       "tag": "Open-Source",
       "count": 11,
       "editionsCount": 4,
       "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Agentes",
-      "count": 10,
-      "editionsCount": 5,
-      "inLatest": true,
       "isNewInLatest": false
     },
     {
@@ -190,9 +191,9 @@
     },
     {
       "tag": "Ciberseguridad",
-      "count": 8,
-      "editionsCount": 4,
-      "inLatest": false,
+      "count": 9,
+      "editionsCount": 5,
+      "inLatest": true,
       "isNewInLatest": false
     },
     {
@@ -231,16 +232,23 @@
       "isNewInLatest": false
     },
     {
-      "tag": "MoE",
-      "count": 5,
-      "editionsCount": 5,
-      "inLatest": false,
+      "tag": "Seguridad",
+      "count": 6,
+      "editionsCount": 4,
+      "inLatest": true,
       "isNewInLatest": false
     }
   ],
   "emergingTags": [
     {
       "tag": "Agentes GUI",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Algoritmos",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
@@ -254,7 +262,7 @@
       "isNewInLatest": true
     },
     {
-      "tag": "Bienestar Digital",
+      "tag": "Banyan",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
@@ -268,28 +276,21 @@
       "isNewInLatest": true
     },
     {
-      "tag": "Creatividad",
+      "tag": "Cultura digital",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Datos Abiertos",
+      "tag": "Datos abiertos",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Grok 5",
-      "count": 1,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "IA",
+      "tag": "Empresa",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,

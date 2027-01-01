@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T11:10:56Z",
+  "updatedAt": "2027-01-01T11:27:28Z",
   "editionsCount": 8,
-  "totalItems": 114,
+  "totalItems": 117,
   "items": [
     {
       "id": "2027-01-01-quoting-ben-collins",
@@ -9,7 +9,7 @@
       "editionDate": "2027-01-01",
       "dateDisplay": "1 de enero de 2027",
       "date": "2027-01-01",
-      "title": "El poder de agradecer: una reflexión sobre el impacto positivo en los creadores",
+      "title": "Reflexiones sobre el impacto de agradecer el trabajo creativo",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -18,12 +18,12 @@
       "impact": "Contexto",
       "paywalled": false,
       "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-      "summary": "Una reflexión personal destaca la importancia de contactar con creadores y artistas cuando su trabajo nos emociona. En un entorno digital a menudo negativo, estos mensajes de apoyo directo consiguen animar notablemente a quienes producen contenidos.",
+      "summary": "Una reflexión personal sobre cómo el propósito de agradecer a los creadores cuando una obra conmueve puede mejorar el día de los demás en un entorno a menudo negativo. La iniciativa busca animar a reconocer el esfuerzo ajeno.",
       "whyItMatters": "Fomenta la conexión humana y el apoyo positivo en las comunidades digitales y creativas.",
       "tags": [
-        "Comunidad",
-        "Creatividad",
-        "Bienestar Digital"
+        "Cultura digital",
+        "Reflexión",
+        "Comunidad"
       ]
     },
     {
@@ -32,7 +32,7 @@
       "editionDate": "2027-01-01",
       "dateDisplay": "1 de enero de 2027",
       "date": "2026-12-31",
-      "title": "Lanzan unkernel, un núcleo de Linux real compilado para WebAssembly",
+      "title": "Lanzamiento de unkernel: un núcleo Linux compilado para WebAssembly",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -41,13 +41,13 @@
       "impact": "Medio",
       "paywalled": false,
       "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "summary": "Creado por Pooya Parsa, unkernel ofrece un mecanismo rápido y ligero para ejecutar un núcleo de Linux en WebAssembly. A diferencia de los emuladores completos, gestiona las llamadas al sistema directamente mediante WASM.",
-      "whyItMatters": "Optimiza la ejecución de entornos Linux en la web de forma más ligera y directa.",
+      "summary": "Presentación de unkernel, un proyecto de código abierto que ofrece un núcleo Linux real compilado directamente en WebAssembly. A diferencia de los emuladores tradicionales de PC, gestiona las llamadas al sistema de manera más ligera y rápida.",
+      "whyItMatters": "Ofrece un mecanismo más eficiente para ejecutar Linux en entornos WebAssembly sin emular un ordenador entero.",
       "tags": [
-        "Linux",
         "WebAssembly",
+        "Linux",
         "Open Source",
-        "WASM"
+        "Desarrollo"
       ]
     },
     {
@@ -56,7 +56,7 @@
       "editionDate": "2027-01-01",
       "dateDisplay": "1 de enero de 2027",
       "date": "2026-12-31",
-      "title": "SpaceX Super Intelligence anuncia el lanzamiento del modelo Grok 5",
+      "title": "Anuncio del nuevo modelo Grok 5 y sus benchmarks internos",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -65,13 +65,12 @@
       "impact": "Alto",
       "paywalled": false,
       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "summary": "A finales de 2026, SpaceX Super Intelligence ha presentado Grok 5. Según sus pruebas internas, supera a otros modelos en ingeniería real y alcanza puntuaciones muy competitivas en plataformas de análisis independientes.",
-      "whyItMatters": "Establece un nuevo referente en las capacidades de los modelos de lenguaje para la ingeniería avanzada.",
+      "summary": "SpaceX Super Intelligence ha anunciado el lanzamiento del modelo Grok 5. Según sus pruebas internas, supera a los modelos públicos en benchmarks de ingeniería de SpaceX y Tesla, situándose cerca de los sistemas más avanzados.",
+      "whyItMatters": "Introduce un nuevo competidor de alta capacidad en el mercado de modelos de lenguaje avanzados.",
       "tags": [
-        "Grok 5",
-        "IA",
+        "Grok",
         "Modelos",
-        "SpaceX"
+        "Inteligencia Artificial"
       ]
     },
     {
@@ -80,21 +79,21 @@
       "editionDate": "2027-01-01",
       "dateDisplay": "1 de enero de 2027",
       "date": "2026-12-30",
-      "title": "Presentan Agentic Resource Discovery y Banyan para conectar agentes a datos abiertos",
+      "title": "Agentic Resource Discovery 1.0 y Banyan para conectar agentes a datos",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
       ],
-      "category": "Investigación y Papers",
+      "category": "Agentes y Producto",
       "impact": "Medio",
       "paywalled": false,
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "Nuevas herramientas e iniciativas enfocadas en conectar agentes de inteligencia artificial con los datos abiertos disponibles en la red de forma eficiente.",
-      "whyItMatters": "Facilita que los agentes autónomos accedan a fuentes de información abiertas y del mundo real.",
+      "summary": "Propuesta técnica enfocada en conectar agentes autónomos a los datos abiertos del mundo mediante recursos como Agentic Resource Discovery 1.0 y Banyan.",
+      "whyItMatters": "Facilita la integración de los agentes de IA con fuentes de datos abiertas y descentralizadas.",
       "tags": [
         "Agentes",
-        "Datos Abiertos",
-        "Investigación"
+        "Datos abiertos",
+        "Banyan"
       ]
     },
     {
@@ -103,22 +102,93 @@
       "editionDate": "2027-01-01",
       "dateDisplay": "1 de enero de 2027",
       "date": "2026-12-29",
-      "title": "Youtu-VL-GUI: un agente compacto para el manejo operativo de ordenadores",
+      "title": "Presentación de Youtu-VL-GUI, un agente compacto para control de equipos",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
       ],
-      "category": "Modelos y Lanzamientos",
+      "category": "Agentes y Producto",
       "impact": "Medio",
       "paywalled": false,
       "url": "https://huggingface.co/papers/2612.48633",
-      "summary": "Youtu-VL-GUI es un agente de uso informático basado en una interfaz gráfica que opera en macOS, Windows y Ubuntu utilizando únicamente capturas de pantalla, ratón y teclado.",
-      "whyItMatters": "Avanza en la automatización de tareas de usuario mediante la interacción visual directa con sistemas operativos.",
+      "summary": "Se presenta Youtu-VL-GUI, un agente de uso informático basado en interfaces gráficas que utiliza un modelo compacto para operar macOS, Windows y Ubuntu exclusivamente mediante capturas de pantalla, ratón y teclado.",
+      "whyItMatters": "Avanza en la automatización de sistemas operativos mediante agentes visuales compactos y versátiles.",
       "tags": [
-        "Automatización",
         "Agentes GUI",
-        "Modelos Multimodales",
-        "Sistemas"
+        "Automatización",
+        "Modelos compactos"
+      ]
+    },
+    {
+      "id": "2027-01-01-an-attacker-copied-gemini-4-code-from-a-google-t",
+      "editionId": "2027-01-01",
+      "editionDate": "2027-01-01",
+      "dateDisplay": "1 de enero de 2027",
+      "date": "2026-12-29",
+      "title": "Robo de código de Gemini 4 en un entorno de pruebas de Google",
+      "source": "VentureBeat AI",
+      "coveredBy": [
+        "VentureBeat AI"
+      ],
+      "category": "Seguridad y Regulación",
+      "impact": "Alto",
+      "paywalled": false,
+      "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+      "summary": "Google confirmó que un atacante copió código de las versiones Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión ocurrió en un entorno aislado de pruebas en la nube durante los días 24 y 25 de diciembre.",
+      "whyItMatters": "Pone de relieve los riesgos de seguridad en los entornos de pruebas en la nube para modelos de IA avanzados.",
+      "tags": [
+        "Seguridad",
+        "Google",
+        "Gemini",
+        "Ciberseguridad"
+      ]
+    },
+    {
+      "id": "2027-01-01-78-of-respondents-with-ai-agents-in-production-s",
+      "editionId": "2027-01-01",
+      "editionDate": "2027-01-01",
+      "dateDisplay": "1 de enero de 2027",
+      "date": "2026-12-29",
+      "title": "El 78% de los agentes de IA en producción actúan sin supervisión humana",
+      "source": "VentureBeat AI",
+      "coveredBy": [
+        "VentureBeat AI"
+      ],
+      "category": "Seguridad y Regulación",
+      "impact": "Alto",
+      "paywalled": false,
+      "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+      "summary": "Una encuesta realizada por VentureBeat revela que el 78% de los encuestados con agentes de IA en producción afirman que al menos uno puede realizar acciones sensibles, como enviar mensajes externos o cambiar permisos, sin aprobación humana.",
+      "whyItMatters": "Alerta sobre los riesgos de gobernanza y control en la implementación empresarial de agentes autónomos.",
+      "tags": [
+        "Agentes",
+        "Seguridad",
+        "Empresa",
+        "Gobernanza"
+      ]
+    },
+    {
+      "id": "2027-01-01-oh-my-pi-maintainers-missed-their-ai-bots-reques",
+      "editionId": "2027-01-01",
+      "editionDate": "2027-01-01",
+      "dateDisplay": "1 de enero de 2027",
+      "date": "2026-12-29",
+      "title": "Un investigador explota una vulnerabilidad tras ignorar los mantenedores la revisión de su bot de IA",
+      "source": "VentureBeat AI",
+      "coveredBy": [
+        "VentureBeat AI"
+      ],
+      "category": "Seguridad y Regulación",
+      "impact": "Alto",
+      "paywalled": false,
+      "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+      "summary": "El bot de revisión de código de Oh My Pi solicitó la decisión de un mantenedor sobre un fallo de seguridad que fue ignorado. Veintiséis días después, un investigador explotó dicha vulnerabilidad en el sistema.",
+      "whyItMatters": "Pone de relieve los riesgos críticos de descuidar las alertas de seguridad generadas por sistemas automatizados.",
+      "tags": [
+        "Seguridad",
+        "IA",
+        "Vulnerabilidades",
+        "Desarrollo"
       ]
     },
     {
@@ -127,21 +197,22 @@
       "editionDate": "2027-01-01",
       "dateDisplay": "1 de enero de 2027",
       "date": "2026-12-31",
-      "title": "La inteligencia artificial genera nuevas formas de matemáticas desconocidas",
+      "title": "La inteligencia artificial genera nuevas formas de matemáticas que sorprenden a los expertos",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
       ],
       "category": "Investigación y Papers",
-      "impact": "Alto",
+      "impact": "Medio",
       "paywalled": false,
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "summary": "Los sistemas de inteligencia artificial están empezando a proponer conceptos y enfoques matemáticos originales que sorprenden a los propios expertos humanos en la materia.",
-      "whyItMatters": "Abre la puerta a descubrimientos teóricos inéditos impulsados por el razonamiento artificial.",
+      "summary": "Sistemas de inteligencia artificial están desarrollando ideas propias y originales, generando un tipo de matemáticas desconocido y calificado de extraño por los propios especialistas en la materia.",
+      "whyItMatters": "Muestra el avance de la IA hacia la generación de conocimiento genuinamente novedoso en ciencias exactas.",
       "tags": [
         "Matemáticas",
         "Investigación",
-        "Innovación"
+        "Innovación",
+        "Algoritmos"
       ]
     },
     {
@@ -150,7 +221,7 @@
       "editionDate": "2027-01-01",
       "dateDisplay": "1 de enero de 2027",
       "date": "2026-12-31",
-      "title": "El cementerio de la IA: proyectos y startups que no lograron sobrevivir",
+      "title": "El cementerio de la inteligencia artificial: proyectos y startups que fracasaron",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -159,12 +230,13 @@
       "impact": "Contexto",
       "paywalled": false,
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "summary": "Un repaso a los proyectos de inteligencia artificial que han sido cancelados o no cumplieron con las expectativas del mercado, desde los retrasos de Siri hasta lanzamientos fallidos de aplicaciones.",
-      "whyItMatters": "Analiza los riesgos y motivos de fracaso en la industria comercial de la inteligencia artificial.",
+      "summary": "Un repaso a los proyectos tecnológicos y startups de inteligencia artificial que no cumplieron las expectativas o cerraron, incluyendo los retrasos en Siri y el complejo lanzamiento de la superapp de OpenAI.",
+      "whyItMatters": "Analiza las dificultades comerciales y los tropiezos estratégicos en el competitivo sector de la inteligencia artificial.",
       "tags": [
         "Startups",
         "Negocio",
-        "Industria IA"
+        "Fracasos",
+        "Industria"
       ]
     },
     {
