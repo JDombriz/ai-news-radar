@@ -28,7 +28,9 @@ Este proyecto forma parte del ecosistema abierto de radares y documentación de 
 ```text
 ai-news-radar/
 ├── .github/workflows/
-│   └── deploy-pages.yml      # Tests + validación + despliegue en GitHub Pages
+│   └── deploy-pages.yml      # Cron diario/semanal, tests, validación y despliegue en Pages
+├── assets/
+│   └── template.html         # Espejo exacto de docs/index.html para artefactos autocontenidos
 ├── docs/
 │   ├── .nojekyll
 │   ├── manifest.webmanifest  # PWA instalable
@@ -42,10 +44,12 @@ ai-news-radar/
 │       ├── daily/            # Ediciones diarias: YYYY-MM-DD.json
 │       └── weekly/           # Síntesis semanales: YYYY-Www.json
 ├── scripts/
+│   ├── generate_daily.py     # Descarga RSS/HF, filtrado estricto y curación con Gemini API
 │   ├── validate_digest.py    # Validador estricto de esquema, URLs, frescura y deduplicación
 │   └── build_site.py         # index.json, feed.xml, search-index, trends, build-weekly y artefactos
 ├── tests/
-│   └── test_pipeline.py      # Suite unittest de validación, generación e invariantes de plantilla
+│   ├── test_generate_daily.py # Suite unittest de parsers, filtros, fuentes y proveedor Gemini
+│   └── test_pipeline.py       # Suite unittest de validación, generación e invariantes de plantilla
 ├── LICENSE
 └── README.md
 ```
@@ -69,44 +73,76 @@ Cada edición diaria (`docs/data/daily/YYYY-MM-DD.json`) y semanal (`docs/data/w
 
 ### Política de fuentes y muros de pago
 
-- **Fuentes diarias:** WIRED, VentureBeat AI, Ars Technica AI, The Verge AI, MIT Technology Review AI, Simon Willison’s Weblog, Hugging Face Blog y Daily Papers.
-- **Fuentes semanales:** DeepLearning.AI (The Batch), Ahead of AI (Sebastian Raschka), Import AI (Jack Clark). Si no hay edición reciente, se registran honestamente como `status: "no_new_edition"` con `itemCount: 0`.
+- **Fuentes principales configuradas (10):**
+  - *Diarias (8):* WIRED (`wired.com/feed/tag/ai/latest/rss`), Google DeepMind (Blog Oficial), VentureBeat AI (`feeds.feedburner.com/venturebeat/SZYF`, fallback `venturebeat.com/feed/` con filtro de palabras clave IA), Ars Technica AI (fallback `feeds.arstechnica.com/arstechnica/technology-lab` con filtro IA), The Verge AI, MIT Technology Review AI, Simon Willison’s Weblog, y Hugging Face Blog y Daily Papers.
+  - *Semanales (2):* Ahead of AI (Sebastian Raschka) e Import AI (Jack Clark, vía `jack-clark.net/feed/`, con fallback `importai.substack.com/feed`). Si no hay edición reciente, se registran honestamente como `status: "no_new_edition"` con `itemCount: 0`.
+  - *(Nota histórica: ediciones anteriores al 2027-01-01 conservan registros de `DeepLearning.AI (The Batch)`, sustituida en la generación autónoma por `Google DeepMind (Blog Oficial)` al no existir un feed RSS oficial.)*
+- **Fuentes de refuerzo en abierto (2):** OpenAI News (`openai.com/news/rss.xml`) y TechCrunch AI (`techcrunch.com/category/artificial-intelligence/feed/`), que se incluyen en `sourcesStatus` cuando aportan artículos verificados.
 - **Muros de pago:** Nunca se intenta eludir un paywall; toda noticia con `paywalled: true` incluye al menos una fuente abierta de dominio distinto en `openSources`.
 - **Integridad de enlaces:** Ninguna URL se infiere ni apunta a portadas o índices genéricos.
+
+## Automatización autónoma (GitHub Actions + Gemini Free Tier)
+
+El flujo [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) ejecuta de forma autónoma todo el ciclo de publicación y despliegue en GitHub Pages:
+
+- **Cron diario:** `30 6 * * *` (`06:30 UTC`). Descarga los feeds RSS/Atom y Hugging Face Daily Papers, filtra duplicados/frescura/muros de pago y cura/traduce al español con **Gemini API** (cadena de respaldo Free Tier: `gemini-3.5-flash-lite` → `gemini-3.8-flash` → `gemini-4-hydrogen` → `gemini-helium`).
+- **Secreto `GEMINI_API_KEY` y salvaguarda `--require-llm`:** Si falta el secreto o falla el LLM, la generación se omite/aborta para no publicar noticias sin traducir al español ni alterar el histórico válido.
+- **Síntesis semanal automática (domingos):** Cada domingo (o cuando se indica `weekly=true`), ejecuta `scripts/build_site.py build-weekly` sobre los últimos 7 días de ediciones diarias (determinista, coste LLM 0).
+- **Disparo manual (`workflow_dispatch`):** Permite indicar `date` (`YYYY-MM-DD`, vacío = hoy UTC), `force` (regenerar aunque exista) y `weekly` (generar la síntesis semanal ISO actual).
+- **Publicación y QA automático:** Reconstruye `index.json`, `feed.xml`, `search-index.json` y `trends.json`, valida todas las ediciones y la sintaxis JS de `docs/index.html`, hace commit en `docs/data` y despliega en GitHub Pages.
 
 ## Uso de los scripts
 
 ```bash
-# Validar una edición diaria con histórico y lista blanca de URLs verificadas
-python3 scripts/validate_digest.py docs/data/daily/2026-12-22.json \
-  --history-dir docs/data/daily \
-  --verified-urls-file .verified_urls_2026-12-22.txt
+# Ejecutar la suite completa de tests unitarios (offline)
+python3 -m unittest discover -s tests -v
 
-# Reconstruir docs/data/index.json
+# Generar o probar en seco la edición diaria (requiere GEMINI_API_KEY para curar en español)
+GEMINI_API_KEY=... python3 scripts/generate_daily.py \
+  --repo-dir . \
+  --date 2027-01-01 \
+  --verified-urls-out /tmp/verified_urls.txt \
+  --require-llm \
+  --dry-run
+
+# Validar una edición diaria con histórico y lista blanca de URLs verificadas
+python3 scripts/validate_digest.py docs/data/daily/2027-01-01.json \
+  --history-dir docs/data/daily \
+  --verified-urls-file /tmp/verified_urls.txt
+
+# Generar una edición semanal determinista a partir de los JSON diarios
+python3 scripts/build_site.py build-weekly \
+  --daily-dir docs/data/daily \
+  --start 2026-12-26 \
+  --end 2027-01-01 \
+  --id 2027-W01 \
+  --output docs/data/weekly/2027-W01.json
+
+# Reconstruir docs/data/index.json, feed.xml, search-index.json y trends.json
 python3 scripts/build_site.py rebuild-index --repo-dir .
 
 # Generar un artefacto HTML autocontenido con datos embebidos
 python3 scripts/build_site.py build-artifact \
-  --data docs/data/daily/2026-12-22.json \
+  --data docs/data/daily/2027-01-01.json \
   --template docs/index.html \
-  --output /ruta/salida/boletin_2026_12_22.html
+  --output /ruta/salida/boletin_2027_01_01.html
 
 # Calcular estadísticas semanales deterministas a partir de los JSON diarios
 python3 scripts/build_site.py weekly-stats \
   --daily-dir docs/data/daily \
-  --start 2026-12-16 \
-  --end 2026-12-22
+  --start 2026-12-26 \
+  --end 2027-01-01
 ```
 
 ## Publicación en GitHub + GitHub Pages
 
-1. Crea el repositorio público `JDombriz/ai-news-radar` (o usa la skill `ai-news-radar` en modo *bootstrap* dentro de un Proyecto de Antigravity).
-2. Sube la rama `main`:
+1. Crea el repositorio público `JDombriz/ai-news-radar` y sube la rama `main`:
    ```bash
    git remote add origin https://github.com/JDombriz/ai-news-radar.git
    git push -u origin main
    ```
-3. Activa GitHub Pages con **GitHub Actions** (workflow `.github/workflows/deploy-pages.yml`) o, como alternativa clásica, desde la rama `main` y carpeta `/docs`.
+2. Añade el secreto `GEMINI_API_KEY` en *Settings → Secrets and variables → Actions* (una clave de Google AI Studio Free Tier es suficiente).
+3. Activa GitHub Pages con **GitHub Actions** (workflow `.github/workflows/deploy-pages.yml`).
 4. El sitio quedará disponible en <https://jdombriz.github.io/ai-news-radar/>.
 
 ---
