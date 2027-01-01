@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:21:58Z",
+  "updatedAt": "2027-01-01T16:23:14Z",
   "repoUrl": "https://github.com/JDombriz/ai-news-radar",
   "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
   "latestDaily": "2027-01-01",
@@ -11,8 +11,8 @@
       "dateDisplay": "1 de enero de 2027",
       "title": "AI & WIRED News Radar",
       "path": "data/daily/2027-01-01.json",
-      "itemCount": 10,
-      "topTitle": "Anuncio del nuevo modelo Grok 5 y sus benchmarks internos"
+      "itemCount": 14,
+      "topTitle": "Entran en vigor nuevas leyes para regular la IA y las redes sociales"
     },
     {
       "id": "2026-12-31",

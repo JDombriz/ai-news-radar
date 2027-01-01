@@ -4,7 +4,7 @@
   "meta": {
     "id": "2027-01-01",
     "title": "AI & WIRED News Radar",
-    "subtitle": "Grok 5 debuta con nuevos benchmarks, un incidente de seguridad sacude a Google y la autonomía de los agentes de IA supera el umbral del 78%.",
+    "subtitle": "Nuevas normativas para la IA, fallos de seguridad y modelos avanzados marcan la agenda tecnológica actual.",
     "date": "2027-01-01",
     "dateDisplay": "1 de enero de 2027",
     "sourcesConfigured": [
@@ -47,18 +47,18 @@
       {
         "name": "Ars Technica AI",
         "cadence": "daily",
-        "status": "no_new_edition",
-        "itemCount": 0,
-        "note": "Sin nuevas publicaciones verificadas dentro de la ventana de frescura.",
-        "lastSeenDate": "2026-12-28"
+        "status": "active",
+        "itemCount": 1,
+        "note": "1 artículo(s) verificados seleccionados para la edición del 2027-01-01.",
+        "lastSeenDate": "2027-01-01"
       },
       {
         "name": "The Verge AI",
         "cadence": "daily",
-        "status": "no_new_edition",
-        "itemCount": 0,
-        "note": "Sin nuevas publicaciones verificadas dentro de la ventana de frescura.",
-        "lastSeenDate": "2026-12-31"
+        "status": "active",
+        "itemCount": 1,
+        "note": "1 artículo(s) verificados seleccionados para la edición del 2027-01-01.",
+        "lastSeenDate": "2027-01-01"
       },
       {
         "name": "MIT Technology Review AI",
@@ -96,8 +96,8 @@
         "name": "Hugging Face Blog y Daily Papers",
         "cadence": "daily",
         "status": "active",
-        "itemCount": 2,
-        "note": "2 artículo(s) verificados seleccionados para la edición del 2027-01-01.",
+        "itemCount": 4,
+        "note": "4 artículo(s) verificados seleccionados para la edición del 2027-01-01.",
         "lastSeenDate": "2026-12-30"
       },
       {
@@ -110,15 +110,67 @@
       }
     ],
     "topStoryIds": [
+      "2027-01-01-meet-the-new-tech-laws-of-2027",
       "2027-01-01-grok-5-and-river-1-base",
-      "2027-01-01-an-attacker-copied-gemini-4-code-from-a-google-t",
-      "2027-01-01-78-of-respondents-with-ai-agents-in-production-s"
+      "2027-01-01-an-attacker-copied-gemini-4-code-from-a-google-t"
     ]
   },
   "items": [
     {
+      "id": "2027-01-01-physical-ais-big-year-came-with-warning-signs-of",
+      "title": "Las tendencias en IA física transforman el trabajo, la defensa y las cadenas de suministro",
+      "source": "Ars Technica AI",
+      "coveredBy": [
+        "Ars Technica AI"
+      ],
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Hardware y Negocio",
+      "date": "2027-01-01",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "El auge de la inteligencia artificial física y la robótica durante el último año viene acompañado de señales de alerta sobre una posible desaceleración en el sector, redefiniendo el ámbito laboral, los suministros y la industria de defensa.",
+      "whyItMatters": "Permite anticipar los cuellos de botella y los desafíos regulatorios en la adopción masiva de robots e IA física.",
+      "tags": [
+        "IA Física",
+        "Robótica",
+        "Cadenas de Suministro",
+        "Tendencias"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2027-01-01-meet-the-new-tech-laws-of-2027",
+      "title": "Entran en vigor nuevas leyes para regular la IA y las redes sociales",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2027-01-01",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Numerosos estados estrenan normativas destinadas a mitigar riesgos de salud mental, costes energéticos y el uso de 'deepfakes' de IA no divulgados. Las medidas incluyen restricciones en algoritmos infantiles y mayor transparencia para modelos avanzados.",
+      "whyItMatters": "Establece un marco legal más restrictivo para las empresas de tecnología y los desarrolladores de modelos frontera en el nuevo año.",
+      "tags": [
+        "Regulación",
+        "Deepfakes",
+        "Políticas IA",
+        "Seguridad"
+      ],
+      "openSources": []
+    },
+    {
       "id": "2027-01-01-quoting-ben-collins",
-      "title": "Reflexiones sobre el impacto de agradecer el trabajo creativo",
+      "title": "Reflexiones sobre el impacto de reconocer el trabajo ajeno en internet",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -132,12 +184,13 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Una reflexión personal sobre cómo el propósito de agradecer a los creadores cuando una obra conmueve puede mejorar el día de los demás en un entorno a menudo negativo. La iniciativa busca animar a reconocer el esfuerzo ajeno.",
-      "whyItMatters": "Fomenta la conexión humana y el apoyo positivo en las comunidades digitales y creativas.",
+      "summary": "Una reflexión sobre la importancia de contactar a creadores y profesionales cuando una obra o contenido conmueve o mejora la vida de alguien. Demuestra que un simple mensaje de agradecimiento puede marcar una gran diferencia positiva frente a entornos digitales negativos.",
+      "whyItMatters": "Fomenta la empatía y el reconocimiento mutuo en comunidades técnicas y creativas frecuentemente expuestas a la toxicidad online.",
       "tags": [
-        "Cultura digital",
-        "Reflexión",
-        "Comunidad"
+        "Comunidad",
+        "Creatividad",
+        "Bienestar",
+        "Reflexión"
       ],
       "openSources": []
     },
@@ -157,8 +210,8 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Presentación de unkernel, un proyecto de código abierto que ofrece un núcleo Linux real compilado directamente en WebAssembly. A diferencia de los emuladores tradicionales de PC, gestiona las llamadas al sistema de manera más ligera y rápida.",
-      "whyItMatters": "Ofrece un mecanismo más eficiente para ejecutar Linux en entornos WebAssembly sin emular un ordenador entero.",
+      "summary": "Desarrollado por Pooya Parsa, unkernel ofrece un mecanismo más ligero y rápido para ejecutar Linux en WebAssembly gestionando las llamadas al sistema de forma nativa, superando las limitaciones de la emulación de equipos completos.",
+      "whyItMatters": "Optimiza la ejecución de cargas de trabajo de sistemas operativos dentro de entornos web con mayor eficiencia.",
       "tags": [
         "WebAssembly",
         "Linux",
@@ -169,7 +222,7 @@
     },
     {
       "id": "2027-01-01-grok-5-and-river-1-base",
-      "title": "Anuncio del nuevo modelo Grok 5 y sus benchmarks internos",
+      "title": "SpaceX anuncia Grok 5 y se posiciona entre los modelos más avanzados",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -183,18 +236,45 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "SpaceX Super Intelligence ha anunciado el lanzamiento del modelo Grok 5. Según sus pruebas internas, supera a los modelos públicos en benchmarks de ingeniería de SpaceX y Tesla, situándose cerca de los sistemas más avanzados.",
-      "whyItMatters": "Introduce un nuevo competidor de alta capacidad en el mercado de modelos de lenguaje avanzados.",
+      "summary": "Aprovechando el cierre de año, SpaceX Super Intelligence ha presentado Grok 5, un modelo que según sus benchmarks internos supera a alternativas públicas en tareas de ingeniería de Tesla y SpaceX, obteniendo puntuaciones competitivas en Artificial Analysis.",
+      "whyItMatters": "Intensifica la competencia en la cúspide de los modelos de lenguaje de gran escala y su aplicación en ingeniería especializada.",
       "tags": [
-        "Grok",
-        "Modelos",
-        "Inteligencia Artificial"
+        "Grok 5",
+        "SpaceX",
+        "Modelos de Lenguaje",
+        "IA Generativa"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2027-01-01-dreamone-video-only-dreaming-enables-self-improv",
+      "title": "DreamOne mejora la predicción de acciones en robótica mediante modelos mundo-acción",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.51192",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-30",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Investigadores presentan DreamOne, un enfoque que utiliza la generación de vídeo en modelos mundo-acción para mejorar las predicciones de acciones robóticas. La técnica aprovecha que evaluar vídeos imaginados es más sencillo que evaluar acciones directamente mediante modelos multimodales.",
+      "whyItMatters": "Facilita que los robots generalicen mejor ante tareas no vistas previamente gracias al aprendizaje basado en la imaginación visual.",
+      "tags": [
+        "Robótica",
+        "Modelos de Mundo",
+        "Visión Artificial",
+        "Investigación"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-agentic-resource-discovery-1-0-and-banyan-connec",
-      "title": "Agentic Resource Discovery 1.0 y Banyan para conectar agentes a datos",
+      "title": "Agentic Resource Discovery 1.0 y Banyan conectan agentes con datos abiertos",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -208,18 +288,19 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Propuesta técnica enfocada en conectar agentes autónomos a los datos abiertos del mundo mediante recursos como Agentic Resource Discovery 1.0 y Banyan.",
-      "whyItMatters": "Facilita la integración de los agentes de IA con fuentes de datos abiertas y descentralizadas.",
+      "summary": "Nuevas iniciativas enfocadas en conectar agentes inteligentes con los datos abiertos disponibles en la red, facilitando el descubrimiento automatizado de recursos y mejorando su integración con fuentes de información globales.",
+      "whyItMatters": "Amplía las capacidades de los agentes autónomos para interactuar de forma precisa con grandes volúmenes de datos distribuidos.",
       "tags": [
-        "Agentes",
-        "Datos abiertos",
-        "Banyan"
+        "Agentes Autónomos",
+        "Datos Abiertos",
+        "Banyan",
+        "Herramientas"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-youtu-vl-gui-a-compact-gui-only-agent-toward-hig",
-      "title": "Presentación de Youtu-VL-GUI, un agente compacto para control de equipos",
+      "title": "Presentan Youtu-VL-GUI, un agente compacto para operar sistemas operativos mediante interfaz gráfica",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -229,22 +310,49 @@
       "urlVerified": true,
       "category": "Agentes y Producto",
       "date": "2026-12-29",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Investigadores han presentado Youtu-VL-GUI, un agente de uso informático basado en modelos compactos que opera macOS, Windows y Ubuntu exclusivamente mediante capturas de pantalla, ratón y teclado, apostando por la ruta gráfica frente a la línea de comandos.",
+      "whyItMatters": "Permite automatizar tareas complejas de escritorio mediante modelos más eficientes y ligeros en diversos sistemas operativos.",
+      "tags": [
+        "Agentes IA",
+        "GUI",
+        "Automatización",
+        "Modelos Compactos"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2027-01-01-r-dit-recursive-diffusion-transformers",
+      "title": "Introducen Recursive Diffusion Transformers para escalar la capacidad de cómputo en modelos de difusión",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.48479",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-29",
       "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Se presenta Youtu-VL-GUI, un agente de uso informático basado en interfaces gráficas que utiliza un modelo compacto para operar macOS, Windows y Ubuntu exclusivamente mediante capturas de pantalla, ratón y teclado.",
-      "whyItMatters": "Avanza en la automatización de sistemas operativos mediante agentes visuales compactos y versátiles.",
+      "summary": "Se ha introducido el Transformador de Difusión Recursiva (R-DiT), un enfoque que añade la profundidad de recursividad como un nuevo eje de escalado de cómputo, refinando repetidamente su representación oculta para superar las limitaciones de memoria y parámetros.",
+      "whyItMatters": "Optimiza la generación en modelos de difusión mejorando la eficiencia sin incrementar masivamente el número de parámetros.",
       "tags": [
-        "Agentes GUI",
-        "Automatización",
-        "Modelos compactos"
+        "Transformers",
+        "Difusión",
+        "Investigación IA",
+        "Optimización"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-an-attacker-copied-gemini-4-code-from-a-google-t",
-      "title": "Robo de código de Gemini 4 en un entorno de pruebas de Google",
+      "title": "Un atacante roba código de Gemini 4 en un entorno de pruebas de Google",
       "source": "VentureBeat AI",
       "coveredBy": [
         "VentureBeat AI"
@@ -258,19 +366,19 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Google confirmó que un atacante copió código de las versiones Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión ocurrió en un entorno aislado de pruebas en la nube durante los días 24 y 25 de diciembre.",
-      "whyItMatters": "Pone de relieve los riesgos de seguridad en los entornos de pruebas en la nube para modelos de IA avanzados.",
+      "summary": "Google confirmó que un atacante logró copiar código de las versiones Gemini 4 Hydrogen y Gemini 4 Carbon durante una intrusión registrada en un entorno de pruebas en la nube aislado, lo que pone de relieve la necesidad de reforzar los controles.",
+      "whyItMatters": "Subraya la urgencia de implementar comprobaciones de seguridad estrictas en entornos de desarrollo y pruebas de inteligencia artificial.",
       "tags": [
         "Seguridad",
         "Google",
         "Gemini",
-        "Ciberseguridad"
+        "Brecha de Datos"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-78-of-respondents-with-ai-agents-in-production-s",
-      "title": "El 78% de los agentes de IA en producción actúan sin supervisión humana",
+      "title": "El 78% de las empresas afirma que sus agentes de IA ejecutan acciones sensibles sin supervisión humana",
       "source": "VentureBeat AI",
       "coveredBy": [
         "VentureBeat AI"
@@ -284,19 +392,19 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Una encuesta realizada por VentureBeat revela que el 78% de los encuestados con agentes de IA en producción afirman que al menos uno puede realizar acciones sensibles, como enviar mensajes externos o cambiar permisos, sin aprobación humana.",
-      "whyItMatters": "Alerta sobre los riesgos de gobernanza y control en la implementación empresarial de agentes autónomos.",
+      "summary": "Datos de una encuesta revelan que el 78% de los encuestados con agentes de inteligencia artificial en producción admiten que al menos uno de ellos puede realizar acciones críticas, como enviar mensajes externos o modificar permisos, sin aprobación humana.",
+      "whyItMatters": "Evidencia un riesgo operativo y de seguridad significativo ante la falta de supervisión humana en procesos automatizados corporativos.",
       "tags": [
-        "Agentes",
-        "Seguridad",
-        "Empresa",
-        "Gobernanza"
+        "Agentes IA",
+        "Empresas",
+        "Gobernanza",
+        "Seguridad"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-oh-my-pi-maintainers-missed-their-ai-bots-reques",
-      "title": "Un investigador explota una vulnerabilidad tras ignorar los mantenedores la revisión de su bot de IA",
+      "title": "Explotan una vulnerabilidad en Oh My Pi tras pasar por alto la solicitud de revisión de su bot de IA",
       "source": "VentureBeat AI",
       "coveredBy": [
         "VentureBeat AI"
@@ -306,23 +414,23 @@
       "urlVerified": true,
       "category": "Seguridad y Regulación",
       "date": "2026-12-29",
-      "impact": "Alto",
+      "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "El bot de revisión de código de Oh My Pi solicitó la decisión de un mantenedor sobre un fallo de seguridad que fue ignorado. Veintiséis días después, un investigador explotó dicha vulnerabilidad en el sistema.",
-      "whyItMatters": "Pone de relieve los riesgos críticos de descuidar las alertas de seguridad generadas por sistemas automatizados.",
+      "summary": "Los responsables de Oh My Pi pasaron por alto un aviso de su propio bot de revisión de código sobre un fallo de seguridad, permitiendo que un investigador explotara la vulnerabilidad 26 días después de la notificación inicial.",
+      "whyItMatters": "Muestra los riesgos de depender de sistemas automatizados para la gestión de parches si los mantenedores humanos ignoran las alertas.",
       "tags": [
-        "Seguridad",
-        "IA",
-        "Vulnerabilidades",
-        "Desarrollo"
+        "Ciberseguridad",
+        "Revisión de Código",
+        "Bots",
+        "Vulnerabilidades"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-ai-is-coming-up-with-math-that-even-experts-find",
-      "title": "La inteligencia artificial genera nuevas formas de matemáticas que sorprenden a los expertos",
+      "title": "La inteligencia artificial genera formulaciones matemáticas que sorprenden a los propios expertos",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -332,23 +440,23 @@
       "urlVerified": true,
       "category": "Investigación y Papers",
       "date": "2026-12-31",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Sistemas de inteligencia artificial están desarrollando ideas propias y originales, generando un tipo de matemáticas desconocido y calificado de extraño por los propios especialistas en la materia.",
-      "whyItMatters": "Muestra el avance de la IA hacia la generación de conocimiento genuinamente novedoso en ciencias exactas.",
+      "summary": "Nuevos avances indican que los sistemas de inteligencia artificial están comenzando a desarrollar ideas propias y descubrimientos originales, incluyendo un tipo de matemática inusual que desconcierta a los especialistas humanos.",
+      "whyItMatters": "Amplía el horizonte del razonamiento artificial hacia descubrimientos científicos autónomos e imprevisibles.",
       "tags": [
         "Matemáticas",
         "Investigación",
-        "Innovación",
-        "Algoritmos"
+        "Razonamiento IA",
+        "Ciencia"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-the-ai-graveyard-a-running-list-of-projects-and",
-      "title": "El cementerio de la inteligencia artificial: proyectos y startups que fracasaron",
+      "title": "Repaso al cementerio de la IA: proyectos y startups que no cumplieron las expectativas",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -362,13 +470,13 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Un repaso a los proyectos tecnológicos y startups de inteligencia artificial que no cumplieron las expectativas o cerraron, incluyendo los retrasos en Siri y el complejo lanzamiento de la superapp de OpenAI.",
-      "whyItMatters": "Analiza las dificultades comerciales y los tropiezos estratégicos en el competitivo sector de la inteligencia artificial.",
+      "summary": "Un análisis de los proyectos tecnológicos que han cerrado o no han alcanzado sus metas, desde los recurrentes retrasos en el asistente Siri de Apple hasta el complejo lanzamiento de la superaplicación de OpenAI.",
+      "whyItMatters": "Refleja la alta tasa de fracaso y los desafíos comerciales a los que se enfrentan las grandes apuestas de la industria tecnológica.",
       "tags": [
         "Startups",
         "Negocio",
-        "Fracasos",
-        "Industria"
+        "Industria IA",
+        "Fracasos Tecnológicos"
       ],
       "openSources": []
     }

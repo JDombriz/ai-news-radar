@@ -5,17 +5,41 @@
     <link>https://jdombriz.github.io/ai-news-radar/</link>
     <description>Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:21:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:23:14 +0000</lastBuildDate>
     <atom:link href="https://jdombriz.github.io/ai-news-radar/data/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Reflexiones sobre el impacto de agradecer el trabajo creativo</title>
+      <title>Las tendencias en IA física transforman el trabajo, la defensa y las cadenas de suministro</title>
+      <link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</link>
+      <guid isPermaLink="false">2027-01-01-physical-ais-big-year-came-with-warning-signs-of</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+      <category>Hardware y Negocio</category>
+      <description>El auge de la inteligencia artificial física y la robótica durante el último año viene acompañado de señales de alerta sobre una posible desaceleración en el sector, redefiniendo el ámbito laboral, los suministros y la industria de defensa.
+
+Por qué importa: Permite anticipar los cuellos de botella y los desafíos regulatorios en la adopción masiva de robots e IA física.
+
+Fuente: Ars Technica AI · Edición: 2027-01-01</description>
+    </item>
+    <item>
+      <title>Entran en vigor nuevas leyes para regular la IA y las redes sociales</title>
+      <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+      <guid isPermaLink="false">2027-01-01-meet-the-new-tech-laws-of-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>Numerosos estados estrenan normativas destinadas a mitigar riesgos de salud mental, costes energéticos y el uso de 'deepfakes' de IA no divulgados. Las medidas incluyen restricciones en algoritmos infantiles y mayor transparencia para modelos avanzados.
+
+Por qué importa: Establece un marco legal más restrictivo para las empresas de tecnología y los desarrolladores de modelos frontera en el nuevo año.
+
+Fuente: The Verge AI · Edición: 2027-01-01</description>
+    </item>
+    <item>
+      <title>Reflexiones sobre el impacto de reconocer el trabajo ajeno en internet</title>
       <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
       <guid isPermaLink="false">2027-01-01-quoting-ben-collins</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
       <category>Agentes y Producto</category>
-      <description>Una reflexión personal sobre cómo el propósito de agradecer a los creadores cuando una obra conmueve puede mejorar el día de los demás en un entorno a menudo negativo. La iniciativa busca animar a reconocer el esfuerzo ajeno.
+      <description>Una reflexión sobre la importancia de contactar a creadores y profesionales cuando una obra o contenido conmueve o mejora la vida de alguien. Demuestra que un simple mensaje de agradecimiento puede marcar una gran diferencia positiva frente a entornos digitales negativos.
 
-Por qué importa: Fomenta la conexión humana y el apoyo positivo en las comunidades digitales y creativas.
+Por qué importa: Fomenta la empatía y el reconocimiento mutuo en comunidades técnicas y creativas frecuentemente expuestas a la toxicidad online.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
     </item>
@@ -25,105 +49,129 @@ Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
       <guid isPermaLink="false">2027-01-01-unkernel</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Open-Source y Herramientas</category>
-      <description>Presentación de unkernel, un proyecto de código abierto que ofrece un núcleo Linux real compilado directamente en WebAssembly. A diferencia de los emuladores tradicionales de PC, gestiona las llamadas al sistema de manera más ligera y rápida.
+      <description>Desarrollado por Pooya Parsa, unkernel ofrece un mecanismo más ligero y rápido para ejecutar Linux en WebAssembly gestionando las llamadas al sistema de forma nativa, superando las limitaciones de la emulación de equipos completos.
 
-Por qué importa: Ofrece un mecanismo más eficiente para ejecutar Linux en entornos WebAssembly sin emular un ordenador entero.
+Por qué importa: Optimiza la ejecución de cargas de trabajo de sistemas operativos dentro de entornos web con mayor eficiencia.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Anuncio del nuevo modelo Grok 5 y sus benchmarks internos</title>
+      <title>SpaceX anuncia Grok 5 y se posiciona entre los modelos más avanzados</title>
       <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
       <guid isPermaLink="false">2027-01-01-grok-5-and-river-1-base</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Modelos y Lanzamientos</category>
-      <description>SpaceX Super Intelligence ha anunciado el lanzamiento del modelo Grok 5. Según sus pruebas internas, supera a los modelos públicos en benchmarks de ingeniería de SpaceX y Tesla, situándose cerca de los sistemas más avanzados.
+      <description>Aprovechando el cierre de año, SpaceX Super Intelligence ha presentado Grok 5, un modelo que según sus benchmarks internos supera a alternativas públicas en tareas de ingeniería de Tesla y SpaceX, obteniendo puntuaciones competitivas en Artificial Analysis.
 
-Por qué importa: Introduce un nuevo competidor de alta capacidad en el mercado de modelos de lenguaje avanzados.
+Por qué importa: Intensifica la competencia en la cúspide de los modelos de lenguaje de gran escala y su aplicación en ingeniería especializada.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Agentic Resource Discovery 1.0 y Banyan para conectar agentes a datos</title>
+      <title>DreamOne mejora la predicción de acciones en robótica mediante modelos mundo-acción</title>
+      <link>https://huggingface.co/papers/2612.51192</link>
+      <guid isPermaLink="false">2027-01-01-dreamone-video-only-dreaming-enables-self-improv</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Investigación y Papers</category>
+      <description>Investigadores presentan DreamOne, un enfoque que utiliza la generación de vídeo en modelos mundo-acción para mejorar las predicciones de acciones robóticas. La técnica aprovecha que evaluar vídeos imaginados es más sencillo que evaluar acciones directamente mediante modelos multimodales.
+
+Por qué importa: Facilita que los robots generalicen mejor ante tareas no vistas previamente gracias al aprendizaje basado en la imaginación visual.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-01</description>
+    </item>
+    <item>
+      <title>Agentic Resource Discovery 1.0 y Banyan conectan agentes con datos abiertos</title>
       <link>https://huggingface.co/blog/agentic-resource-discovery</link>
       <guid isPermaLink="false">2027-01-01-agentic-resource-discovery-1-0-and-banyan-connec</guid>
       <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
       <category>Agentes y Producto</category>
-      <description>Propuesta técnica enfocada en conectar agentes autónomos a los datos abiertos del mundo mediante recursos como Agentic Resource Discovery 1.0 y Banyan.
+      <description>Nuevas iniciativas enfocadas en conectar agentes inteligentes con los datos abiertos disponibles en la red, facilitando el descubrimiento automatizado de recursos y mejorando su integración con fuentes de información globales.
 
-Por qué importa: Facilita la integración de los agentes de IA con fuentes de datos abiertas y descentralizadas.
+Por qué importa: Amplía las capacidades de los agentes autónomos para interactuar de forma precisa con grandes volúmenes de datos distribuidos.
 
 Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Presentación de Youtu-VL-GUI, un agente compacto para control de equipos</title>
+      <title>Presentan Youtu-VL-GUI, un agente compacto para operar sistemas operativos mediante interfaz gráfica</title>
       <link>https://huggingface.co/papers/2612.48633</link>
       <guid isPermaLink="false">2027-01-01-youtu-vl-gui-a-compact-gui-only-agent-toward-hig</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
       <category>Agentes y Producto</category>
-      <description>Se presenta Youtu-VL-GUI, un agente de uso informático basado en interfaces gráficas que utiliza un modelo compacto para operar macOS, Windows y Ubuntu exclusivamente mediante capturas de pantalla, ratón y teclado.
+      <description>Investigadores han presentado Youtu-VL-GUI, un agente de uso informático basado en modelos compactos que opera macOS, Windows y Ubuntu exclusivamente mediante capturas de pantalla, ratón y teclado, apostando por la ruta gráfica frente a la línea de comandos.
 
-Por qué importa: Avanza en la automatización de sistemas operativos mediante agentes visuales compactos y versátiles.
+Por qué importa: Permite automatizar tareas complejas de escritorio mediante modelos más eficientes y ligeros en diversos sistemas operativos.
 
 Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Robo de código de Gemini 4 en un entorno de pruebas de Google</title>
+      <title>Introducen Recursive Diffusion Transformers para escalar la capacidad de cómputo en modelos de difusión</title>
+      <link>https://huggingface.co/papers/2612.48479</link>
+      <guid isPermaLink="false">2027-01-01-r-dit-recursive-diffusion-transformers</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Investigación y Papers</category>
+      <description>Se ha introducido el Transformador de Difusión Recursiva (R-DiT), un enfoque que añade la profundidad de recursividad como un nuevo eje de escalado de cómputo, refinando repetidamente su representación oculta para superar las limitaciones de memoria y parámetros.
+
+Por qué importa: Optimiza la generación en modelos de difusión mejorando la eficiencia sin incrementar masivamente el número de parámetros.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-01</description>
+    </item>
+    <item>
+      <title>Un atacante roba código de Gemini 4 en un entorno de pruebas de Google</title>
       <link>https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours</link>
       <guid isPermaLink="false">2027-01-01-an-attacker-copied-gemini-4-code-from-a-google-t</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
       <category>Seguridad y Regulación</category>
-      <description>Google confirmó que un atacante copió código de las versiones Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión ocurrió en un entorno aislado de pruebas en la nube durante los días 24 y 25 de diciembre.
+      <description>Google confirmó que un atacante logró copiar código de las versiones Gemini 4 Hydrogen y Gemini 4 Carbon durante una intrusión registrada en un entorno de pruebas en la nube aislado, lo que pone de relieve la necesidad de reforzar los controles.
 
-Por qué importa: Pone de relieve los riesgos de seguridad en los entornos de pruebas en la nube para modelos de IA avanzados.
+Por qué importa: Subraya la urgencia de implementar comprobaciones de seguridad estrictas en entornos de desarrollo y pruebas de inteligencia artificial.
 
 Fuente: VentureBeat AI · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>El 78% de los agentes de IA en producción actúan sin supervisión humana</title>
+      <title>El 78% de las empresas afirma que sus agentes de IA ejecutan acciones sensibles sin supervisión humana</title>
       <link>https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval</link>
       <guid isPermaLink="false">2027-01-01-78-of-respondents-with-ai-agents-in-production-s</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
       <category>Seguridad y Regulación</category>
-      <description>Una encuesta realizada por VentureBeat revela que el 78% de los encuestados con agentes de IA en producción afirman que al menos uno puede realizar acciones sensibles, como enviar mensajes externos o cambiar permisos, sin aprobación humana.
+      <description>Datos de una encuesta revelan que el 78% de los encuestados con agentes de inteligencia artificial en producción admiten que al menos uno de ellos puede realizar acciones críticas, como enviar mensajes externos o modificar permisos, sin aprobación humana.
 
-Por qué importa: Alerta sobre los riesgos de gobernanza y control en la implementación empresarial de agentes autónomos.
+Por qué importa: Evidencia un riesgo operativo y de seguridad significativo ante la falta de supervisión humana en procesos automatizados corporativos.
 
 Fuente: VentureBeat AI · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Un investigador explota una vulnerabilidad tras ignorar los mantenedores la revisión de su bot de IA</title>
+      <title>Explotan una vulnerabilidad en Oh My Pi tras pasar por alto la solicitud de revisión de su bot de IA</title>
       <link>https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later</link>
       <guid isPermaLink="false">2027-01-01-oh-my-pi-maintainers-missed-their-ai-bots-reques</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
       <category>Seguridad y Regulación</category>
-      <description>El bot de revisión de código de Oh My Pi solicitó la decisión de un mantenedor sobre un fallo de seguridad que fue ignorado. Veintiséis días después, un investigador explotó dicha vulnerabilidad en el sistema.
+      <description>Los responsables de Oh My Pi pasaron por alto un aviso de su propio bot de revisión de código sobre un fallo de seguridad, permitiendo que un investigador explotara la vulnerabilidad 26 días después de la notificación inicial.
 
-Por qué importa: Pone de relieve los riesgos críticos de descuidar las alertas de seguridad generadas por sistemas automatizados.
+Por qué importa: Muestra los riesgos de depender de sistemas automatizados para la gestión de parches si los mantenedores humanos ignoran las alertas.
 
 Fuente: VentureBeat AI · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>La inteligencia artificial genera nuevas formas de matemáticas que sorprenden a los expertos</title>
+      <title>La inteligencia artificial genera formulaciones matemáticas que sorprenden a los propios expertos</title>
       <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
       <guid isPermaLink="false">2027-01-01-ai-is-coming-up-with-math-that-even-experts-find</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Investigación y Papers</category>
-      <description>Sistemas de inteligencia artificial están desarrollando ideas propias y originales, generando un tipo de matemáticas desconocido y calificado de extraño por los propios especialistas en la materia.
+      <description>Nuevos avances indican que los sistemas de inteligencia artificial están comenzando a desarrollar ideas propias y descubrimientos originales, incluyendo un tipo de matemática inusual que desconcierta a los especialistas humanos.
 
-Por qué importa: Muestra el avance de la IA hacia la generación de conocimiento genuinamente novedoso en ciencias exactas.
+Por qué importa: Amplía el horizonte del razonamiento artificial hacia descubrimientos científicos autónomos e imprevisibles.
 
 Fuente: TechCrunch AI · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>El cementerio de la inteligencia artificial: proyectos y startups que fracasaron</title>
+      <title>Repaso al cementerio de la IA: proyectos y startups que no cumplieron las expectativas</title>
       <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
       <guid isPermaLink="false">2027-01-01-the-ai-graveyard-a-running-list-of-projects-and</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Hardware y Negocio</category>
-      <description>Un repaso a los proyectos tecnológicos y startups de inteligencia artificial que no cumplieron las expectativas o cerraron, incluyendo los retrasos en Siri y el complejo lanzamiento de la superapp de OpenAI.
+      <description>Un análisis de los proyectos tecnológicos que han cerrado o no han alcanzado sus metas, desde los recurrentes retrasos en el asistente Siri de Apple hasta el complejo lanzamiento de la superaplicación de OpenAI.
 
-Por qué importa: Analiza las dificultades comerciales y los tropiezos estratégicos en el competitivo sector de la inteligencia artificial.
+Por qué importa: Refleja la alta tasa de fracaso y los desafíos comerciales a los que se enfrentan las grandes apuestas de la industria tecnológica.
 
 Fuente: TechCrunch AI · Edición: 2027-01-01</description>
     </item>
@@ -258,54 +306,6 @@ Fuente: TechCrunch AI · Edición: 2026-12-31</description>
 Por qué importa: Apunta a un entorno favorable para aplicaciones que consumen API, mientras exige mucho más capital para entrenar modelos base.
 
 Fuente: TechCrunch AI · Edición: 2026-12-31</description>
-    </item>
-    <item>
-      <title>PreciseGen: planificación previa para edición e imagen precisa en modelos multimodales unificados</title>
-      <link>https://huggingface.co/papers/2612.47191</link>
-      <guid isPermaLink="false">2026-12-31-precisegen-enabling-precise-image-generation-and</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>Los modelos multimodales unificados suelen fallar en composiciones con múltiples objetos y edición espacial fina porque su módulo de comprensión no transfiere bien sus representaciones al de generación. PreciseGen propone un marco de planificar y ejecutar para cerrar esa desconexión interna.
-
-Por qué importa: Mejora el control espacial en la generación y edición de imágenes dentro de modelos unificados sin arquitecturas aisladas.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
-    </item>
-    <item>
-      <title>El FBI investiga el ciberataque en el que robaron código de modelos Gemini de Google</title>
-      <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
-      <guid isPermaLink="false">2026-12-30-googles-gemini-ai-code-breach-is-being-investiga</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>Según informa Financial Times, el FBI investiga la brecha sufrida por Google que permitió a atacantes sustraer código de dos modelos recientes de la familia Gemini 4. La compañía colabora con la agencia federal para resolver el incidente, aunque el alcance exacto de la exfiltración sigue sin detallarse públicamente.
-
-Por qué importa: Sitúa la seguridad de los activos de modelos frontera al nivel de incidente federal y eleva la presión sobre los laboratorios.
-
-Fuente: The Verge AI · Edición: 2026-12-30</description>
-    </item>
-    <item>
-      <title>Nvidia financió una oleada de neoclouds de IA que ahora encaran un 2027 turbulento</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
-      <guid isPermaLink="false">2026-12-30-nvidia-funded-an-explosion-of-ai-companies-now-i</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Hardware y Negocio</category>
-      <description>Las neoclouds —empresas que compran chips de Nvidia y alquilan capacidad de cómputo para entrenar y ejecutar modelos— se preparan para un 2027 convulso. El ecosistema creció gracias al respaldo financiero del propio fabricante en firmas como CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta e IREN.
-
-Por qué importa: Destapa el riesgo financiero y de concentración de la infraestructura que sustenta buena parte del alquiler de GPU en la nube.
-
-Fuente: The Verge AI · Edición: 2026-12-30</description>
-    </item>
-    <item>
-      <title>2026, el año en que la seguridad de la IA encadenó incidentes cada semana</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
-      <guid isPermaLink="false">2026-12-30-the-year-ai-hacked-it-all</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>The Verge repasa la oleada de fallos y desastres de ciberseguridad ligados a la IA que marcó 2026 desde el mes de abril. El reportaje recoge los incidentes sucesivos que salieron a la luz cada semana y la labor de los equipos dedicados a contenerlos.
-
-Por qué importa: Recopila los patrones de fallo más repetidos del año para entender qué vulnerabilidades priorizar en 2027.
-
-Fuente: The Verge AI · Edición: 2026-12-30</description>
     </item>
   </channel>
 </rss>
