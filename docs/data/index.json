@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2027-01-01T10:02:59Z",
+  "updatedAt": "2027-01-01T11:08:16Z",
   "repoUrl": "https://github.com/JDombriz/ai-news-radar",
   "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
-  "latestDaily": "2026-12-31",
+  "latestDaily": "2027-01-01",
   "latestWeekly": "2026-W52",
   "daily": [
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "dateDisplay": "1 de enero de 2027",
+      "title": "AI & WIRED News Radar",
+      "path": "data/daily/2027-01-01.json",
+      "itemCount": 7,
+      "topTitle": "Grok 5 and River-1-Base"
+    },
     {
       "id": "2026-12-31",
       "date": "2026-12-31",
