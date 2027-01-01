@@ -686,7 +686,8 @@ def curate_with_llm(candidates: list[dict[str, Any]], meta_date: dt.date) -> tup
         return {}, "", [], "none"
 
     system_prompt = (
-        "Eres el editor jefe de AI & WIRED News Radar. Redactas en español (España) con rigor periodístico, "
+        "Eres el editor jefe de AI & WIRED News Radar. Redactas TODOS los campos editoriales "
+        "(title, summary, whyItMatters, tags y subtitle) en español (España) con rigor periodístico, "
         "sin inventar datos, cifras ni hechos que no estén en el texto de entrada. "
         "Respondes SIEMPRE con un único objeto JSON válido."
     )
@@ -714,11 +715,16 @@ def curate_with_llm(candidates: list[dict[str, Any]], meta_date: dt.date) -> tup
             f"Categorías válidas (elige EXACTAMENTE una): {json.dumps(CATEGORY_LIST, ensure_ascii=False)}.\n"
             f"Impactos válidos (elige EXACTAMENTE uno): {json.dumps(IMPACT_LIST, ensure_ascii=False)}.\n"
             "Devuelve JSON con la estructura:\n"
-            '{"items": [{"candidate_id": "c1", "title": "...", "category": "...", "impact": "...", '
+            '{"items": [{"candidate_id": "c1", '
+            '"title": "Titular periodístico traducido al español (España), claro y descriptivo (25-110 caracteres)", '
+            '"category": "...", "impact": "...", '
             '"summary": "2-3 frases informativas (120-380 caracteres)", '
             '"whyItMatters": "1 frase concisa de implicación práctica (mínimo 35 caracteres)", '
             '"tags": ["Tag1", "Tag2", "Tag3"]}]}\n'
             "Reglas estrictas:\n"
+            "- TRADUCE SIEMPRE el campo 'title' al español (España); nunca copies el titular original en inglés. "
+            "Si el título de entrada es demasiado corto o genérico (p. ej. \"Quoting X\" o un nombre suelto), "
+            "redacta un titular informativo en español usando el snippet y conservando nombres propios de modelos, empresas o herramientas.\n"
             "- No incluyas URLs ni inventes detalles ausentes en el snippet.\n"
             "- Entre 3 y 5 tags concretos y cortos.\n"
             "- Mantén exactamente el mismo candidate_id de entrada.\n\n"
