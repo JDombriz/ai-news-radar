@@ -214,5 +214,111 @@ class TestGenerateDailyFilteringAndAssembly(unittest.TestCase):
         self.assertEqual(errs, [], errs)
 
 
+class TestGenerateDailyLLM(unittest.TestCase):
+    def test_call_llm_json_uses_gemini_free_tier_without_temperature(self) -> None:
+        from unittest.mock import patch
+
+        captured: list[tuple[str, dict]] = []
+
+        def fake_post(url: str, headers: dict, body: dict, timeout: int = 45) -> dict:
+            captured.append((url, body))
+            return {
+                "candidates": [
+                    {"content": {"parts": [{"text": '{"items": [{"candidate_id": "c1"}]}'}]}}
+                ]
+            }
+
+        with (
+            patch.dict("os.environ", {"GEMINI_API_KEY": "test-key", "GEMINI_MODEL": ""}, clear=False),
+            patch.object(generate_daily, "_post_json", side_effect=fake_post),
+        ):
+            parsed, provider = generate_daily.call_llm_json("prompt", "system")
+
+        self.assertEqual(provider, "gemini:gemini-3.5-flash-lite")
+        self.assertEqual(parsed, {"items": [{"candidate_id": "c1"}]})
+        self.assertEqual(len(captured), 1)
+        self.assertIn("gemini-3.5-flash-lite:generateContent", captured[0][0])
+        gen_cfg = captured[0][1]["generationConfig"]
+        self.assertEqual(gen_cfg, {"responseMimeType": "application/json"})
+        self.assertNotIn("temperature", gen_cfg)
+
+    def test_call_llm_json_falls_back_to_next_gemini_model(self) -> None:
+        from unittest.mock import patch
+
+        calls: list[str] = []
+
+        def fake_post(url: str, headers: dict, body: dict, timeout: int = 45) -> dict:
+            calls.append(url)
+            if "gemini-3.5-flash-lite" in url:
+                raise RuntimeError("HTTP 500: server error")
+            return {
+                "candidates": [
+                    {"content": {"parts": [{"text": '{"ok": true}'}]}}
+                ]
+            }
+
+        with (
+            patch.dict("os.environ", {"GEMINI_API_KEY": "test-key", "GEMINI_MODEL": ""}, clear=False),
+            patch.object(generate_daily, "LLM_RETRY_DELAY_SEC", 0),
+            patch.object(generate_daily, "_post_json", side_effect=fake_post),
+        ):
+            parsed, provider = generate_daily.call_llm_json("prompt", "system")
+
+        self.assertEqual(provider, "gemini:gemini-3.8-flash")
+        self.assertEqual(parsed, {"ok": True})
+        self.assertEqual(len(calls), 2)
+
+    def test_call_llm_json_requires_gemini_key_and_never_uses_github_models(self) -> None:
+        from unittest.mock import patch
+
+        with (
+            patch.dict("os.environ", {"GEMINI_API_KEY": "", "GITHUB_TOKEN": "ghp_ignored"}, clear=False),
+            patch.object(generate_daily, "_post_json") as mock_post,
+        ):
+            with self.assertRaises(RuntimeError) as ctx:
+                generate_daily.call_llm_json("prompt", "system")
+
+        self.assertIn("GEMINI_API_KEY", str(ctx.exception))
+        mock_post.assert_not_called()
+
+    def test_main_require_llm_aborts_without_writing_file(self) -> None:
+        import tempfile
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            repo_dir = Path(tmpdir)
+            raw_sample = generate_daily.parse_feed_xml(ATOM_SAMPLE, "Simon Willison’s Weblog")
+
+            def fake_fetch(cfg: dict) -> tuple[list[dict], str | None]:
+                if cfg["name"] == "Simon Willison’s Weblog":
+                    return raw_sample, None
+                return [], None
+
+            with (
+                patch.object(generate_daily, "fetch_source", side_effect=fake_fetch),
+                patch.object(
+                    generate_daily,
+                    "curate_with_llm",
+                    return_value=({}, "", [], "deterministic-fallback"),
+                ),
+                patch.object(
+                    sys,
+                    "argv",
+                    [
+                        "generate_daily.py",
+                        "--repo-dir",
+                        str(repo_dir),
+                        "--date",
+                        "2026-12-29",
+                        "--require-llm",
+                    ],
+                ),
+            ):
+                rc = generate_daily.main()
+
+            self.assertEqual(rc, 1)
+            self.assertFalse((repo_dir / "docs" / "data" / "daily" / "2026-12-29.json").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

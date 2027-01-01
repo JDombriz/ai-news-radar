@@ -4,7 +4,7 @@
   "meta": {
     "id": "2026-12-30",
     "title": "AI & WIRED News Radar",
-    "subtitle": "Google’s Gemini AI code breach is being investigated by the FBI · Nvidia funded an explosion of AI companies — now it might leave them hanging.",
+    "subtitle": "El FBI investiga el robo de código de Gemini, Nvidia afronta tensiones en las neoclouds que financió y un estudio evalúa agentes capaces de editar pesos de modelos.",
     "date": "2026-12-30",
     "dateDisplay": "30 de diciembre de 2026",
     "sourcesConfigured": [
@@ -109,13 +109,13 @@
     "topStoryIds": [
       "2026-12-30-googles-gemini-ai-code-breach-is-being-investiga",
       "2026-12-30-nvidia-funded-an-explosion-of-ai-companies-now-i",
-      "2026-12-30-the-year-ai-hacked-it-all"
+      "2026-12-30-when-agents-can-rewrite-model-weights"
     ]
   },
   "items": [
     {
       "id": "2026-12-30-googles-gemini-ai-code-breach-is-being-investiga",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "title": "El FBI investiga el ciberataque en el que robaron código de modelos Gemini de Google",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -125,22 +125,23 @@
       "urlVerified": true,
       "category": "Seguridad y Regulación",
       "date": "2026-12-30",
-      "impact": "Medio",
+      "impact": "Alto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […] Información publicada por The Verge AI el 2026-12-30.",
-      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por The Verge AI.",
+      "summary": "Según informa Financial Times, el FBI investiga la brecha sufrida por Google que permitió a atacantes sustraer código de dos modelos recientes de la familia Gemini 4. La compañía colabora con la agencia federal para resolver el incidente, aunque el alcance exacto de la exfiltración sigue sin detallarse públicamente.",
+      "whyItMatters": "Sitúa la seguridad de los activos de modelos frontera al nivel de incidente federal y eleva la presión sobre los laboratorios.",
       "tags": [
-        "The Verge AI",
-        "Seguridad",
-        "IA"
+        "Google",
+        "Gemini",
+        "FBI",
+        "Ciberseguridad"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-nvidia-funded-an-explosion-of-ai-companies-now-i",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "title": "Nvidia financió una oleada de neoclouds de IA que ahora encaran un 2027 turbulento",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -150,22 +151,23 @@
       "urlVerified": true,
       "category": "Hardware y Negocio",
       "date": "2026-12-30",
-      "impact": "Medio",
+      "impact": "Alto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […] Información publicada por The Verge AI el 2026-12-30.",
-      "whyItMatters": "Novedad relevante en hardware y negocio reportada por The Verge AI.",
+      "summary": "Las neoclouds —empresas que compran chips de Nvidia y alquilan capacidad de cómputo para entrenar y ejecutar modelos— se preparan para un 2027 convulso. El ecosistema creció gracias al respaldo financiero del propio fabricante en firmas como CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta e IREN.",
+      "whyItMatters": "Destapa el riesgo financiero y de concentración de la infraestructura que sustenta buena parte del alquiler de GPU en la nube.",
       "tags": [
-        "The Verge AI",
-        "Hardware",
-        "IA"
+        "Nvidia",
+        "Neoclouds",
+        "CoreWeave",
+        "Infraestructura"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-the-year-ai-hacked-it-all",
-      "title": "The year AI hacked it all",
+      "title": "2026, el año en que la seguridad de la IA encadenó incidentes cada semana",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -175,22 +177,22 @@
       "urlVerified": true,
       "category": "Seguridad y Regulación",
       "date": "2026-12-30",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […] Información publicada por The Verge AI el 2026-12-30.",
-      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por The Verge AI.",
+      "summary": "The Verge repasa la oleada de fallos y desastres de ciberseguridad ligados a la IA que marcó 2026 desde el mes de abril. El reportaje recoge los incidentes sucesivos que salieron a la luz cada semana y la labor de los equipos dedicados a contenerlos.",
+      "whyItMatters": "Recopila los patrones de fallo más repetidos del año para entender qué vulnerabilidades priorizar en 2027.",
       "tags": [
-        "The Verge AI",
-        "Seguridad",
-        "IA"
+        "Ciberseguridad",
+        "Balance 2026",
+        "Incidentes IA"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-google-pulls-yet-another-pixel-ai-feature-that-i",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "title": "Google elimina Camera Coach, la función de IA destacada en el lanzamiento del Pixel 10",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -204,18 +206,19 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […] Información publicada por The Verge AI el 2026-12-30.",
-      "whyItMatters": "Novedad relevante en agentes y producto reportada por The Verge AI.",
+      "summary": "Google retirará Camera Coach, la función de IA para mejorar fotografías estrenada en el Pixel 10 el año pasado. Según un correo enviado a los usuarios, el asistente desaparecerá automáticamente de la app de Cámara en los dispositivos Pixel 10 y Pixel 11 el próximo 31 de enero.",
+      "whyItMatters": "Muestra que no todas las funciones de IA promocionadas en smartphones logran tracción suficiente para mantenerse activas.",
       "tags": [
-        "The Verge AI",
-        "Agentes",
-        "IA"
+        "Google",
+        "Pixel",
+        "Producto",
+        "Camera Coach"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-quoting-helen-toner",
-      "title": "Quoting Helen Toner",
+      "title": "Helen Toner pide a Google aclarar si los pesos de Gemini fueron sustraídos",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -223,24 +226,25 @@
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Open-Source y Herramientas",
+      "category": "Seguridad y Regulación",
       "date": "2026-12-30",
       "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms Información publicada por Simon Willison’s Weblog el 2026-12-30.",
-      "whyItMatters": "Novedad relevante en open-source y herramientas reportada por Simon Willison’s Weblog.",
+      "summary": "Simon Willison recoge la crítica de Helen Toner ante la ambigüedad del comunicado de Google sobre la exfiltración desde un entorno de pruebas. Toner advierte que, si los pesos de los modelos no fueron robados, Google debería aclararlo de inmediato porque sería el primer caso conocido en una empresa líder de IA.",
+      "whyItMatters": "El robo de pesos marcaría un precedente grave en seguridad de modelos frontera y en el control de su distribución.",
       "tags": [
-        "Simon Willison’s Weblog",
-        "Open-Source",
-        "IA"
+        "Google",
+        "Gemini",
+        "Pesos de modelos",
+        "Seguridad IA"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-jarvis",
-      "title": "Jarvis (Simon Willison’s Weblog)",
+      "title": "Control por voz de Bambu Studio para impresión 3D con Skydive de OpenAI",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -248,24 +252,25 @@
       "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Modelos y Lanzamientos",
+      "category": "Agentes y Producto",
       "date": "2026-12-30",
       "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms Información publicada por Simon Willison’s Weblog el 2026-12-30.",
-      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por Simon Willison’s Weblog.",
+      "summary": "Simon Willison relata su experiencia usando Skydive de OpenAI para controlar por voz Bambu Studio en macOS. Al describir en voz alta un objeto 3D sencillo, la herramienta genera el modelo y lo envía directamente a la impresora, acercando la interacción multimodal a un asistente de escritorio estilo Jarvis.",
+      "whyItMatters": "Demuestra flujos prácticos donde los agentes de voz conectan lenguaje natural con software CAD e impresión física.",
       "tags": [
-        "Simon Willison’s Weblog",
-        "Modelos",
-        "IA"
+        "OpenAI",
+        "Skydive",
+        "Impresión 3D",
+        "Voz"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-quoting-amos-wenger",
-      "title": "Quoting Amos Wenger",
+      "title": "Amos Wenger sobre programar con IA: pasar de la escritura manual a inventar",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -273,24 +278,24 @@
       "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Modelos y Lanzamientos",
+      "category": "Agentes y Producto",
       "date": "2026-12-30",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai Información publicada por Simon Willison’s Weblog el 2026-12-30.",
-      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por Simon Willison’s Weblog.",
+      "summary": "Simon Willison cita una reflexión de Amos Wenger sobre cómo la programación asistida por LLM transforma la relación del desarrollador con el oficio. Wenger afirma que, aunque disfrutó escribiendo código a mano en sus veinte, ahora siente que ha alcanzado un nuevo nivel de agencia centrado en inventar.",
+      "whyItMatters": "Refleja el cambio cultural entre ingenieros veteranos respecto al valor del código artesanal frente a la dirección de agentes.",
       "tags": [
-        "Simon Willison’s Weblog",
-        "Modelos",
-        "IA"
+        "Programación IA",
+        "LLMs",
+        "Desarrollo"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-datasette-video-advent-calendar-retrospective",
-      "title": "Datasette video advent calendar retrospective",
+      "title": "Retrospectiva del calendario de adviento en vídeo del ecosistema Datasette",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -300,22 +305,23 @@
       "urlVerified": true,
       "category": "Open-Source y Herramientas",
       "date": "2026-12-29",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript… Información publicada por Simon Willison’s Weblog el 2026-12-29.",
-      "whyItMatters": "Novedad relevante en open-source y herramientas reportada por Simon Willison’s Weblog.",
+      "summary": "Del 1 al 25 de diciembre, Simon Willison publicó 22 vídeos cortos diarios (y Alex Garcia otros 3) mostrando novedades añadidas al ecosistema open-source de Datasette durante 2026. La retrospectiva detalla los procesos de grabación, transcripciones anotadas y el uso de agentes de código para editar vídeo.",
+      "whyItMatters": "Aporta aprendizajes concretos sobre cómo combinar agentes de programación con flujos reales de documentación y divulgación.",
       "tags": [
-        "Simon Willison’s Weblog",
+        "Datasette",
         "Open-Source",
-        "IA"
+        "Vídeo",
+        "Agentes"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-hyperclova-x-omni-orchestrating-helpful-and-reli",
-      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "title": "HyperCLOVA X OMNI: modelo multimodal MoE para agentes web en servicios reales",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -329,18 +335,19 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-28.",
-      "whyItMatters": "Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.",
+      "summary": "HyperCLOVA X OMNI es un modelo multimodal con arquitectura de mezcla de expertos (MoE) que acepta texto, imagen, vídeo y audio para invocar herramientas en servicios reales. En el benchmark web K-OnlineWebArena completa el 88,3 % de 692 tareas en 24 sitios coreanos activos mediante entrada visual, a 3,9 puntos del mejor modelo comercial comparado.",
+      "whyItMatters": "Confirma que los agentes visuales basados en MoE eficientes se acercan al rendimiento de las API comerciales más potentes.",
       "tags": [
-        "Hugging Face Blog y Daily Papers",
-        "Agentes",
-        "IA"
+        "Agentes web",
+        "Multimodal",
+        "MoE",
+        "Papers"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-when-agents-can-rewrite-model-weights",
-      "title": "When Agents Can Rewrite Model Weights",
+      "title": "Cuando los agentes de código reescriben directamente los pesos de un modelo",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -348,24 +355,25 @@
       "url": "https://huggingface.co/papers/2612.44245",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Open-Source y Herramientas",
+      "category": "Investigación y Papers",
       "date": "2026-12-27",
-      "impact": "Medio",
+      "impact": "Alto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.",
-      "whyItMatters": "Novedad relevante en open-source y herramientas reportada por Hugging Face Blog y Daily Papers.",
+      "summary": "Un estudio evalúa si agentes LLM sin gradientes pueden mejorar modelos editando sus pesos de forma directa. Aunque elevar el razonamiento resultó difícil, destacaron corrigiendo fallos de entrenamiento y formato: GPT-6.3 alcanzó un 95,6 % de cumplimiento medio y recuperó el 78,2 % de la puntuación perdida en doce ejecuciones dañadas de RL.",
+      "whyItMatters": "Abre una nueva vía para depurar y reparar modelos entrenados mediante edición agéntica sin relanzar entrenamientos completos.",
       "tags": [
-        "Hugging Face Blog y Daily Papers",
-        "Open-Source",
-        "IA"
+        "Pesos de modelos",
+        "Agentes LLM",
+        "RL",
+        "Papers"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-gwm-elysium-v1-towards-agent-driven-world-models",
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "title": "GWM-Elysium-v1: modelos de mundo interactivos impulsados por agentes en tiempo real",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -373,24 +381,25 @@
       "url": "https://huggingface.co/papers/2612.45408",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Agentes y Producto",
+      "category": "Investigación y Papers",
       "date": "2026-12-27",
       "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.",
-      "whyItMatters": "Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.",
+      "summary": "Los modelos generativos convencionales se diseñan para síntesis offline, lo que dificulta combinar planificación inteligente con generación continua coherente. GWM-Elysium-v1 propone un modelo de mundo interactivo en streaming impulsado por agentes para razonar sobre la evolución de escenas y renderizarlas con audio y vídeo en tiempo real.",
+      "whyItMatters": "Avanza en la integración entre planificación agéntica y simulación audiovisual interactiva de baja latencia.",
       "tags": [
-        "Hugging Face Blog y Daily Papers",
-        "Agentes",
-        "IA"
+        "Modelos de mundo",
+        "Streaming",
+        "Multimodal",
+        "Papers"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-yimu-direct-your-avatar-in-real-time-with-versat",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "title": "YiMu v1: generación interactiva de avatares audiovisuales con control en tiempo real",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -398,24 +407,24 @@
       "url": "https://huggingface.co/papers/2612.45409",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Agentes y Producto",
+      "category": "Modelos y Lanzamientos",
       "date": "2026-12-27",
       "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.",
-      "whyItMatters": "Novedad relevante en agentes y producto reportada por Hugging Face Blog y Daily Papers.",
+      "summary": "Se presenta YiMu, una familia de modelos para generación interactiva de vídeo capaz de responder a secuencias de señales de control manteniendo coherencia temporal. Su primera versión, YiMu v1, se centra en crear avatares audiovisuales en tiempo real a partir de una imagen de referencia para asistentes digitales y producción.",
+      "whyItMatters": "Amplía las posibilidades de avatares digitales controlables para asistentes interactivos y edición de vídeo en directo.",
       "tags": [
-        "Hugging Face Blog y Daily Papers",
-        "Agentes",
-        "IA"
+        "Vídeo generativo",
+        "Avatares",
+        "Tiempo real"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-meta-has-been-selling-a-sunny-story-about-ai-but",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "title": "Contraste entre el discurso optimista de Meta y la visión privada de Alexandr Wang",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -423,24 +432,25 @@
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Modelos y Lanzamientos",
+      "category": "Hardware y Negocio",
       "date": "2026-12-30",
       "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going. Información publicada por TechCrunch AI el 2026-12-30.",
-      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.",
+      "summary": "TechCrunch comenta la brecha entre la narrativa optimista que Meta ha proyectado públicamente sobre la inteligencia artificial y el tono mucho más crudo que su responsable de IA, Alexandr Wang, habría empleado en privado. La noticia llega tras filtrarse declaraciones de un evento a puerta cerrada.",
+      "whyItMatters": "Pone en tensión la comunicación corporativa de las grandes tecnológicas frente a las expectativas internas de sus directivos.",
       "tags": [
-        "TechCrunch AI",
-        "Modelos",
-        "IA"
+        "Meta",
+        "Alexandr Wang",
+        "Estrategia",
+        "Industria"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-30-we-dug-we-pestered-we-published-our-favorite-sco",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "title": "Las exclusivas favoritas de TechCrunch en 2026: IA, ciberseguridad y defensa",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -448,18 +458,18 @@
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Seguridad y Regulación",
+      "category": "Hardware y Negocio",
       "date": "2026-12-29",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. Información publicada por TechCrunch AI el 2026-12-29.",
-      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por TechCrunch AI.",
+      "summary": "TechCrunch recopila sus investigaciones y exclusivas más destacadas de 2026 en ciberseguridad, defensa, inteligencia artificial, vehículos autónomos, capital riesgo y tecnología climática. El resumen sirve como índice de los episodios que marcaron el año en el ecosistema de startups.",
+      "whyItMatters": "Ofrece una panorámica rápida de los movimientos de inversión, defensa e IA más influyentes del último año.",
       "tags": [
-        "TechCrunch AI",
-        "Seguridad",
-        "IA"
+        "TechCrunch",
+        "Balance 2026",
+        "Capital riesgo"
       ],
       "openSources": []
     }

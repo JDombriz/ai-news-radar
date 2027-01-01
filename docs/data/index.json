@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:46:53Z",
+  "updatedAt": "2027-01-01T10:02:59Z",
   "repoUrl": "https://github.com/JDombriz/ai-news-radar",
   "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
   "latestDaily": "2026-12-31",
@@ -12,7 +12,7 @@
       "title": "AI & WIRED News Radar",
       "path": "data/daily/2026-12-31.json",
       "itemCount": 12,
-      "topTitle": "2026’s biggest power play"
+      "topTitle": "El centro de datos de Meta en Luisiana desnuda la tensión energética de la IA en 2026"
     },
     {
       "id": "2026-12-30",
@@ -21,7 +21,7 @@
       "title": "AI & WIRED News Radar",
       "path": "data/daily/2026-12-30.json",
       "itemCount": 14,
-      "topTitle": "Google’s Gemini AI code breach is being investigated by the FBI"
+      "topTitle": "El FBI investiga el ciberataque en el que robaron código de modelos Gemini de Google"
     },
     {
       "id": "2026-12-29",
@@ -30,7 +30,7 @@
       "title": "AI & WIRED News Radar",
       "path": "data/daily/2026-12-29.json",
       "itemCount": 14,
-      "topTitle": "PlayStation has been training AI on your personal data for months"
+      "topTitle": "Anthropic retira un módulo de Claude Desktop que escaneaba el equipo en silencio"
     },
     {
       "id": "2026-12-28",

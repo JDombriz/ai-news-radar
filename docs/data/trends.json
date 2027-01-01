@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:46:53Z",
+  "updatedAt": "2027-01-01T10:02:59Z",
   "editionsCount": 7,
   "totalItems": 107,
   "dailyVolume": [
@@ -66,11 +66,10 @@
       "total": 14,
       "categories": {
         "Seguridad y Regulación": 6,
-        "Modelos y Lanzamientos": 3,
-        "Agentes y Producto": 1,
+        "Agentes y Producto": 2,
         "Open-Source y Herramientas": 2,
-        "Investigación y Papers": 1,
-        "Hardware y Negocio": 1
+        "Investigación y Papers": 2,
+        "Hardware y Negocio": 2
       }
     },
     {
@@ -80,10 +79,11 @@
       "total": 14,
       "categories": {
         "Seguridad y Regulación": 3,
-        "Hardware y Negocio": 1,
+        "Hardware y Negocio": 3,
         "Agentes y Producto": 4,
-        "Open-Source y Herramientas": 3,
-        "Modelos y Lanzamientos": 3
+        "Open-Source y Herramientas": 1,
+        "Investigación y Papers": 2,
+        "Modelos y Lanzamientos": 1
       }
     },
     {
@@ -92,21 +92,22 @@
       "dateDisplay": "31 de diciembre de 2026",
       "total": 12,
       "categories": {
-        "Hardware y Negocio": 2,
-        "Modelos y Lanzamientos": 7,
-        "Agentes y Producto": 1,
+        "Hardware y Negocio": 4,
+        "Modelos y Lanzamientos": 1,
+        "Investigación y Papers": 4,
         "Seguridad y Regulación": 1,
-        "Investigación y Papers": 1
+        "Open-Source y Herramientas": 1,
+        "Agentes y Producto": 1
       }
     }
   ],
   "categoryTotals": {
     "Seguridad y Regulación": 24,
-    "Modelos y Lanzamientos": 22,
-    "Open-Source y Herramientas": 17,
-    "Agentes y Producto": 16,
-    "Investigación y Papers": 14,
-    "Hardware y Negocio": 14
+    "Investigación y Papers": 20,
+    "Hardware y Negocio": 19,
+    "Agentes y Producto": 17,
+    "Open-Source y Herramientas": 16,
+    "Modelos y Lanzamientos": 11
   },
   "sourceTotals": {
     "Hugging Face Blog y Daily Papers": 28,
@@ -140,73 +141,52 @@
   },
   "topTags": [
     {
-      "tag": "IA",
-      "count": 40,
-      "editionsCount": 3,
-      "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Agentes",
-      "count": 14,
-      "editionsCount": 6,
-      "inLatest": true,
+      "tag": "Anthropic",
+      "count": 11,
+      "editionsCount": 5,
+      "inLatest": false,
       "isNewInLatest": false
     },
     {
       "tag": "Open-Source",
-      "count": 13,
+      "count": 11,
       "editionsCount": 4,
       "inLatest": false,
       "isNewInLatest": false
     },
     {
-      "tag": "Modelos",
-      "count": 13,
-      "editionsCount": 3,
-      "inLatest": true,
+      "tag": "OpenAI",
+      "count": 10,
+      "editionsCount": 6,
+      "inLatest": false,
       "isNewInLatest": false
     },
     {
-      "tag": "Seguridad",
-      "count": 12,
+      "tag": "Nvidia",
+      "count": 9,
       "editionsCount": 5,
       "inLatest": true,
       "isNewInLatest": false
     },
     {
-      "tag": "The Verge AI",
-      "count": 11,
-      "editionsCount": 3,
-      "inLatest": true,
+      "tag": "Agentes",
+      "count": 9,
+      "editionsCount": 4,
+      "inLatest": false,
       "isNewInLatest": false
     },
     {
-      "tag": "Hugging Face Blog y Daily Papers",
-      "count": 11,
-      "editionsCount": 3,
-      "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "TechCrunch AI",
-      "count": 10,
-      "editionsCount": 3,
-      "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Anthropic",
+      "tag": "Ciberseguridad",
       "count": 8,
       "editionsCount": 4,
       "inLatest": false,
       "isNewInLatest": false
     },
     {
-      "tag": "Nvidia",
-      "count": 7,
+      "tag": "Papers",
+      "count": 8,
       "editionsCount": 3,
-      "inLatest": false,
+      "inLatest": true,
       "isNewInLatest": false
     },
     {
@@ -222,7 +202,85 @@
       "editionsCount": 4,
       "inLatest": false,
       "isNewInLatest": false
+    },
+    {
+      "tag": "Robótica",
+      "count": 7,
+      "editionsCount": 4,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Meta",
+      "count": 6,
+      "editionsCount": 5,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "MoE",
+      "count": 5,
+      "editionsCount": 5,
+      "inLatest": false,
+      "isNewInLatest": false
     }
   ],
-  "emergingTags": []
+  "emergingTags": [
+    {
+      "tag": "VLM",
+      "count": 2,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "2027",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Agentes multimodales",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Audio y vídeo",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Edición de imagen",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Google Docs",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Guía",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "IA médica",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    }
+  ]
 }

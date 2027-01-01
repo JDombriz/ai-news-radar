@@ -3,7 +3,7 @@
 
 Descarga feeds RSS/Atom reales y Hugging Face Daily Papers, aplica filtrado
 estricto (fechas, URLs prohibidas, deduplicación histórica y regla de paywall),
-cura y traduce con Gemini API o GitHub Models (GITHUB_TOKEN, models: read),
+cura y traduce con Gemini API (Free Tier / Paid Tier vía GEMINI_API_KEY),
 blinda los campos verificados post-LLM y valida con validate_digest.py.
 """
 
@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 import urllib.error
 import urllib.request
@@ -50,13 +51,19 @@ EDITION_TITLE = "AI & WIRED News Radar"
 USER_AGENT = "ai-news-radar-bot/1.0 (+https://github.com/JDombriz/ai-news-radar)"
 FETCH_TIMEOUT_SEC = 15
 LLM_TIMEOUT_SEC = 45
-LLM_BATCH_SIZE = 5
+LLM_BATCH_SIZE = 7
+LLM_BATCH_DELAY_SEC = 1.5
+LLM_RETRY_DELAY_SEC = 4.0
 MAX_INPUT_SNIPPET = 500
 MAX_PER_SOURCE_INITIAL = 4
 
-GITHUB_MODELS_URL = "https://models.github.ai/inference/chat/completions"
-DEFAULT_GITHUB_MODEL = "openai/gpt-4.1-mini"
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODELS: tuple[str, ...] = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen",
+    "gemini-helium",
+)
+DEFAULT_GEMINI_MODEL = DEFAULT_GEMINI_MODELS[0]
 
 CONFIGURED_SOURCES: list[dict[str, Any]] = [
     {
@@ -242,15 +249,23 @@ def parse_any_date(value: str | None) -> dt.date | None:
 
 
 def fetch_url_bytes(url: str, timeout: int = FETCH_TIMEOUT_SEC) -> bytes:
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "application/rss+xml, application/atom+xml, application/xml, application/json, text/xml;q=0.9, */*;q=0.5",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Accept": "application/rss+xml, application/atom+xml, application/xml, application/json, text/xml;q=0.9, */*;q=0.5",
+    }
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.read()
+    except urllib.error.HTTPError as exc:
+        if exc.code != 403:
+            raise
+        retry_req = urllib.request.Request(
+            url,
+            headers={**headers, "Accept-Language": "en-US,en;q=0.9"},
+        )
+        with urllib.request.urlopen(retry_req, timeout=timeout) as resp:
+            return resp.read()
 
 
 def parse_feed_xml(xml_bytes: bytes, source_name: str, default_paywalled: bool = False) -> list[dict[str, Any]]:
@@ -590,20 +605,28 @@ def _post_json(url: str, headers: dict[str, str], body: dict[str, Any], timeout:
         headers={"Content-Type": "application/json", "User-Agent": USER_AGENT, **headers},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        raw = resp.read().decode("utf-8", errors="replace")
-        if not raw.strip():
-            raise RuntimeError(
-                f"Respuesta vacía HTTP {resp.status} "
-                f"(Content-Type: {resp.headers.get('Content-Type', '?')}, url: {resp.geturl()})"
-            )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = resp.read().decode("utf-8", errors="replace")
+            if not raw.strip():
+                raise RuntimeError(
+                    f"Respuesta vacía HTTP {resp.status} "
+                    f"(Content-Type: {resp.headers.get('Content-Type', '?')}, url: {resp.geturl()})"
+                )
+            try:
+                return json.loads(raw)
+            except json.JSONDecodeError as exc:
+                raise RuntimeError(
+                    f"JSON inválido HTTP {resp.status} "
+                    f"(Content-Type: {resp.headers.get('Content-Type', '?')}): {raw[:200]!r}"
+                ) from exc
+    except urllib.error.HTTPError as exc:
+        body_snippet = ""
         try:
-            return json.loads(raw)
-        except json.JSONDecodeError as exc:
-            raise RuntimeError(
-                f"JSON inválido HTTP {resp.status} "
-                f"(Content-Type: {resp.headers.get('Content-Type', '?')}): {raw[:200]!r}"
-            ) from exc
+            body_snippet = exc.read().decode("utf-8", errors="replace")[:250]
+        except Exception:  # noqa: BLE001
+            body_snippet = ""
+        raise RuntimeError(f"HTTP {exc.code}: {body_snippet or exc.reason}") from exc
 
 
 def _extract_json_object(text: str) -> dict[str, Any]:
@@ -619,55 +642,42 @@ def _extract_json_object(text: str) -> dict[str, Any]:
 
 
 def call_llm_json(prompt: str, system_prompt: str) -> tuple[dict[str, Any], str]:
-    """Llama a Gemini API (si GEMINI_API_KEY) o GitHub Models (GITHUB_TOKEN)."""
+    """Llama a Gemini API (Free Tier / Paid Tier) con cadena de fallback."""
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    github_token = (os.environ.get("GITHUB_TOKEN") or os.environ.get("MODELS_TOKEN") or "").strip()
+    if not gemini_key:
+        raise RuntimeError("No hay GEMINI_API_KEY configurado.")
+
+    env_model = os.environ.get("GEMINI_MODEL", "").strip()
+    models: list[str] = []
+    for candidate in ([env_model] if env_model else []) + list(DEFAULT_GEMINI_MODELS):
+        if candidate and candidate not in models:
+            models.append(candidate)
 
     errors: list[str] = []
-
-    if gemini_key:
-        gemini_model = os.environ.get("GEMINI_MODEL", DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{gemini_model}:generateContent?key={gemini_key}"
+    for model_name in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={gemini_key}"
         payload = {
             "systemInstruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {
-                "temperature": 0.2,
                 "responseMimeType": "application/json",
             },
         }
-        try:
-            data = _post_json(url, {}, payload)
-            text = data["candidates"][0]["content"]["parts"][0]["text"]
-            return _extract_json_object(text), "gemini"
-        except Exception as exc:  # noqa: BLE001
-            errors.append(f"gemini: {exc}")
+        for attempt in range(2):
+            try:
+                data = _post_json(url, {}, payload)
+                text = data["candidates"][0]["content"]["parts"][0]["text"]
+                return _extract_json_object(text), f"gemini:{model_name}"
+            except Exception as exc:  # noqa: BLE001
+                msg = str(exc)
+                errors.append(f"{model_name}[{attempt + 1}]: {msg}")
+                if attempt == 0 and any(code in msg for code in ("HTTP 429", "HTTP 503")):
+                    if LLM_RETRY_DELAY_SEC > 0:
+                        time.sleep(LLM_RETRY_DELAY_SEC)
+                    continue
+                break
 
-    if github_token:
-        gh_model = os.environ.get("GITHUB_MODELS_MODEL", DEFAULT_GITHUB_MODEL).strip() or DEFAULT_GITHUB_MODEL
-        payload = {
-            "model": gh_model,
-            "temperature": 0.2,
-            "response_format": {"type": "json_object"},
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": prompt},
-            ],
-        }
-        headers = {
-            "Authorization": f"Bearer {github_token}",
-            "Accept": "application/json",
-        }
-        try:
-            data = _post_json(GITHUB_MODELS_URL, headers, payload)
-            text = data["choices"][0]["message"]["content"]
-            return _extract_json_object(text), "github-models"
-        except Exception as exc:  # noqa: BLE001
-            errors.append(f"github-models: {exc}")
-
-    if errors:
-        raise RuntimeError(" | ".join(errors))
-    raise RuntimeError("No hay GEMINI_API_KEY ni GITHUB_TOKEN configurados.")
+    raise RuntimeError(" | ".join(errors))
 
 
 def curate_with_llm(candidates: list[dict[str, Any]], meta_date: dt.date) -> tuple[dict[str, dict[str, Any]], str, list[str], str]:
@@ -685,6 +695,8 @@ def curate_with_llm(candidates: list[dict[str, Any]], meta_date: dt.date) -> tup
     used_providers: list[str] = []
 
     for start in range(0, len(candidates), LLM_BATCH_SIZE):
+        if start > 0 and LLM_BATCH_DELAY_SEC > 0:
+            time.sleep(LLM_BATCH_DELAY_SEC)
         batch = candidates[start : start + LLM_BATCH_SIZE]
         compact_batch = [
             {
@@ -726,6 +738,8 @@ def curate_with_llm(candidates: list[dict[str, Any]], meta_date: dt.date) -> tup
         return {}, "", [], "deterministic-fallback"
 
     # Llamada corta final para subtitle y topStoryIds
+    if LLM_BATCH_DELAY_SEC > 0:
+        time.sleep(LLM_BATCH_DELAY_SEC)
     summary_input = [
         {
             "candidate_id": c["candidate_id"],
@@ -992,6 +1006,11 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="Valida en memoria sin escribir el archivo.")
     parser.add_argument("--verified-urls-out", type=Path, default=None, help="Ruta donde escribir URLs verificadas.")
     parser.add_argument("--max-items", type=int, default=14, help="Máximo de noticias seleccionadas.")
+    parser.add_argument(
+        "--require-llm",
+        action="store_true",
+        help="Falla sin escribir la edición si el LLM no pudo curar/traducir los artículos.",
+    )
     args = parser.parse_args()
 
     if args.date:
@@ -1041,6 +1060,12 @@ def main() -> int:
 
     curated_by_cid, llm_subtitle, llm_top_cids, provider = curate_with_llm(selected, meta_date)
     print(f"LLM provider: {provider}")
+    if args.require_llm and provider == "deterministic-fallback":
+        print(
+            "ERROR: --require-llm activo pero la curación LLM falló; se aborta para no publicar noticias sin traducir.",
+            file=sys.stderr,
+        )
+        return 1
 
     digest = assemble_digest(
         selected,

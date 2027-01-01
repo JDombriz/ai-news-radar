@@ -4,7 +4,7 @@
   "meta": {
     "id": "2026-12-29",
     "title": "AI & WIRED News Radar",
-    "subtitle": "PlayStation has been training AI on your personal data for months · Claude’s office suite is a logical step toward workplace slopification.",
+    "subtitle": "Anthropic retira un módulo de escaneo en Claude Desktop, Trump deja avanzar la ley de control de chips y PlayStation actualiza su política de entrenamiento de IA.",
     "date": "2026-12-29",
     "dateDisplay": "29 de diciembre de 2026",
     "sourcesConfigured": [
@@ -107,15 +107,15 @@
       }
     ],
     "topStoryIds": [
-      "2026-12-29-playstation-has-been-training-ai-on-your-persona",
-      "2026-12-29-claudes-office-suite-is-a-logical-step-toward-wo",
-      "2026-12-29-a-guide-to-congress-big-plans-for-big-tech"
+      "2026-12-29-anthropic-removes-claude-feature-that-silently-s",
+      "2026-12-29-trump-refuses-to-sign-tougher-ai-export-control",
+      "2026-12-29-playstation-has-been-training-ai-on-your-persona"
     ]
   },
   "items": [
     {
       "id": "2026-12-29-playstation-has-been-training-ai-on-your-persona",
-      "title": "PlayStation has been training AI on your personal data for months",
+      "title": "PlayStation lleva meses entrenando IA con datos personales de los usuarios",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -125,22 +125,23 @@
       "urlVerified": true,
       "category": "Seguridad y Regulación",
       "date": "2026-12-29",
-      "impact": "Medio",
+      "impact": "Alto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […] Información publicada por The Verge AI el 2026-12-29.",
-      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por The Verge AI.",
+      "summary": "Sony habría utilizado datos personales recopilados automáticamente de las cuentas de PlayStation para entrenar sus sistemas de IA durante los últimos meses, pese a no informar a los usuarios hasta la semana pasada. El aviso enviado a propietarios de PlayStation desde el 26 de diciembre detalla la actualización de su política de privacidad.",
+      "whyItMatters": "Reabre el debate sobre el consentimiento retroactivo y la privacidad en el entrenamiento de IA con datos de plataformas de consumo.",
       "tags": [
-        "The Verge AI",
-        "Seguridad",
-        "IA"
+        "Sony",
+        "PlayStation",
+        "Privacidad",
+        "Entrenamiento IA"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-claudes-office-suite-is-a-logical-step-toward-wo",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "title": "La suite ofimática de Claude acerca el riesgo del contenido artificial al trabajo diario",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -148,24 +149,25 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Modelos y Lanzamientos",
+      "category": "Agentes y Producto",
       "date": "2026-12-29",
       "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […] Información publicada por The Verge AI el 2026-12-29.",
-      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por The Verge AI.",
+      "summary": "The Verge analiza la apuesta de Anthropic por ofrecer una alternativa a Google Docs integrada junto a Claude para crear y compartir documentos desde el propio entorno del chatbot. Aunque resulta práctica para equipos que ya trabajan con Claude, su prueba plantea dudas sobre el aumento de contenido superfluo generado por IA en la oficina.",
+      "whyItMatters": "Ilustra el salto de los chatbots a suites colaborativas completas y la fricción entre productividad inmediata y calidad editorial.",
       "tags": [
-        "The Verge AI",
-        "Modelos",
-        "IA"
+        "Anthropic",
+        "Claude",
+        "Productividad",
+        "Ofimática"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-a-guide-to-congress-big-plans-for-big-tech",
-      "title": "A guide to Congress’ big plans for Big Tech",
+      "title": "Guía de los planes del nuevo Congreso de EE. UU. para regular a las tecnológicas y la IA",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -179,18 +181,19 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […] Información publicada por The Verge AI el 2026-12-29.",
-      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por The Verge AI.",
+      "summary": "Tras las elecciones legislativas de medio mandato de 2026, los demócratas tendrán a partir del 3 de enero la oportunidad de trasladar al Congreso sus promesas sobre regulación de la IA y las grandes tecnológicas. La agenda está marcada por la rendición de cuentas y la preocupación por el impacto de los centros de datos en la factura eléctrica.",
+      "whyItMatters": "Anticipa las prioridades regulatorias sobre energía, centros de datos y supervisión tecnológica en EE. UU. para 2027.",
       "tags": [
-        "The Verge AI",
-        "Seguridad",
-        "IA"
+        "Regulación",
+        "Congreso",
+        "Centros de datos",
+        "Energía"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-anthropic-removes-claude-feature-that-silently-s",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "title": "Anthropic retira un módulo de Claude Desktop que escaneaba el equipo en silencio",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -198,24 +201,25 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Agentes y Producto",
+      "category": "Seguridad y Regulación",
       "date": "2026-12-29",
-      "impact": "Medio",
+      "impact": "Alto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […] Información publicada por The Verge AI el 2026-12-29.",
-      "whyItMatters": "Novedad relevante en agentes y producto reportada por The Verge AI.",
+      "summary": "Anthropic ha eliminado de la aplicación Claude Desktop un módulo intrusivo que recopilaba información del dispositivo de algunos usuarios tras la polémica que lo calificó de software espía. El componente no documentado, bautizado como Umber Finch, fue descubierto por el desarrollador WildVariable al detectar 153 consultas nativas del sistema en su PC.",
+      "whyItMatters": "Refuerza el escrutinio sobre los permisos y la telemetría local de los clientes de escritorio y agentes de IA.",
       "tags": [
-        "The Verge AI",
-        "Agentes",
-        "IA"
+        "Anthropic",
+        "Claude Desktop",
+        "Privacidad",
+        "Seguridad"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-2026-was-the-year-that-ai-changed-security-forev",
-      "title": "2026 was the year that AI changed security forever",
+      "title": "2026, el año en que la IA transformó la ciberseguridad para siempre",
       "source": "Ars Technica AI",
       "coveredBy": [
         "Ars Technica AI"
@@ -225,22 +229,22 @@
       "urlVerified": true,
       "category": "Seguridad y Regulación",
       "date": "2026-12-28",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens. Información publicada por Ars Technica AI el 2026-12-28.",
-      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por Ars Technica AI.",
+      "summary": "Ars Technica hace balance del papel que la inteligencia artificial ha asumido en las estrategias actuales de ciberseguridad durante 2026. El análisis repasa los avances defensivos reales, los nuevos riesgos emergentes y qué parte del discurso sigue siendo exageración comercial.",
+      "whyItMatters": "Sirve como lectura de contexto para separar capacidades reales de IA en seguridad frente al ruido de marketing de fin de año.",
       "tags": [
-        "Ars Technica AI",
-        "Seguridad",
-        "IA"
+        "Ciberseguridad",
+        "Balance 2026",
+        "Riesgos IA"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-llada3-0-live-listening-speaking-and-delegating",
-      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "title": "LLaDA3.0-Live: modelo abierto full-duplex de voz que escucha, habla y delega en tiempo real",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -250,22 +254,23 @@
       "urlVerified": true,
       "category": "Open-Source y Herramientas",
       "date": "2026-12-27",
-      "impact": "Medio",
+      "impact": "Alto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.",
-      "whyItMatters": "Novedad relevante en open-source y herramientas reportada por Hugging Face Blog y Daily Papers.",
+      "summary": "Se presenta LLaDA3.0-Live, un modelo de código abierto voz a voz en modo full-duplex que combina un codificador de audio en streaming, un núcleo MoE de 7.9B parámetros Thinker (1.3B activos) y un decodificador expresivo Talker. Alinea percepción, generación y delegación en una línea temporal causal unificada para gestionar pausas e interrupciones.",
+      "whyItMatters": "Acerca las interfaces de voz conversacional con delegación a agentes de búsqueda y uso del ordenador al ecosistema abierto.",
       "tags": [
-        "Hugging Face Blog y Daily Papers",
         "Open-Source",
-        "IA"
+        "Voz a voz",
+        "Full-duplex",
+        "MoE"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-look-ahead-together-act-locally-learning-a-share",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "title": "Manipulación multi-robot con un cerebro predictivo compartido y control local",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -279,18 +284,18 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead… Información publicada por Hugging Face Blog y Daily Papers el 2026-12-27.",
-      "whyItMatters": "Novedad relevante en investigación y papers reportada por Hugging Face Blog y Daily Papers.",
+      "summary": "Un nuevo artículo aborda el compromiso clásico en manipulación multi-robot entre políticas descentralizadas sin contexto global y políticas centralizadas demasiado acopladas. Los autores proponen un marco basado en anticipación compartida y actuación local para coordinar equipos de robots sin sacrificar el controlador de cada unidad.",
+      "whyItMatters": "Plantea una vía más flexible para coordinar flotas de robots manteniendo autonomía en la ejecución individual.",
       "tags": [
-        "Hugging Face Blog y Daily Papers",
-        "Investigación",
-        "IA"
+        "Robótica",
+        "Multi-robot",
+        "Papers"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-publishing-git-repos-with-a-static-site-generato",
-      "title": "Publishing Git repos with a static site generator",
+      "title": "Cómo publicar repositorios Git con un generador de sitios estáticos",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -300,22 +305,22 @@
       "urlVerified": true,
       "category": "Open-Source y Herramientas",
       "date": "2026-12-27",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source Información publicada por Simon Willison’s Weblog el 2026-12-27.",
-      "whyItMatters": "Novedad relevante en open-source y herramientas reportada por Simon Willison’s Weblog.",
+      "summary": "Simon Willison destaca el trabajo de Alex Chan, que migró sus proyectos públicos desde GitHub a su propio alojamiento estático. Para lograrlo aprovecha el llamado protocolo simple de Git, que permite servir copias de solo lectura de un repositorio mediante archivos estáticos sobre HTTP.",
+      "whyItMatters": "Ofrece una alternativa sencilla y autónoma para alojar código abierto en modo lectura sin depender de forjas centralizadas.",
       "tags": [
-        "Simon Willison’s Weblog",
+        "Git",
         "Open-Source",
-        "IA"
+        "Autoalojamiento"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-you-can-t-force-people-to-fix-things-an-intervie",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "title": "Simon Willison: los agentes de programación reducen la tolerancia a la deuda técnica",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -323,24 +328,24 @@
       "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Seguridad y Regulación",
+      "category": "Agentes y Producto",
       "date": "2026-12-27",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and… Información publicada por Simon Willison’s Weblog el 2026-12-27.",
-      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por Simon Willison’s Weblog.",
+      "summary": "Al comentar una entrevista con Colin Percival en Hacker News, Simon Willison explica que apoyarse en agentes de programación ha desplomado su tolerancia a la deuda técnica. Al poder pedir a un agente que reestructure un método en una clase nueva y actualice los tests, el coste de refactorizar deja de justificar atajos.",
+      "whyItMatters": "Cambia el cálculo clásico entre velocidad inicial y mantenimiento en equipos que ya trabajan con agentes de código.",
       "tags": [
-        "Simon Willison’s Weblog",
-        "Seguridad",
-        "IA"
+        "Agentes de código",
+        "Deuda técnica",
+        "Desarrollo"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-ais-gift-to-workers-in-2027-could-be-more-securi",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "title": "El legado de la IA al empleo en 2027 podría ser más brechas de seguridad por parchear",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -354,18 +359,18 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats. Información publicada por TechCrunch AI el 2026-12-28.",
-      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por TechCrunch AI.",
+      "summary": "TechCrunch señala que la IA aún no ha desencadenado una catástrofe laboral generalizada, pero sí presiona a los programadores júnior mientras impulsa empleo en construcción. Además, el despliegue acelerado de estas herramientas podría elevar la demanda de especialistas para defenderse frente a ciberamenazas.",
+      "whyItMatters": "Apunta a un desplazamiento de perfiles técnicos hacia la defensa de ciberseguridad y el mantenimiento de infraestructura física.",
       "tags": [
-        "TechCrunch AI",
-        "Seguridad",
-        "IA"
+        "Empleo",
+        "Ciberseguridad",
+        "Tendencias 2027"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-can-a-word-guessing-game-keep-ai-under-control",
-      "title": "Can a word-guessing game keep AI under control?",
+      "title": "OpenAI plantea usar la perplejidad para medir capacidades frontera, pero hallan puntos ciegos",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -373,24 +378,25 @@
       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Modelos y Lanzamientos",
+      "category": "Investigación y Papers",
       "date": "2026-12-28",
       "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. Información publicada por TechCrunch AI el 2026-12-28.",
-      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.",
+      "summary": "OpenAI considera que la perplejidad —la capacidad de predecir palabras— puede ayudar a medir con precisión el avance de los modelos de IA frontera y fijar límites de ritmo. Sin embargo, investigadores independientes advierten que el enfoque presenta puntos ciegos importantes y no resulta tan simple como parece.",
+      "whyItMatters": "Reabre el debate sobre qué métricas sirven realmente para auditar y acotar el riesgo de modelos avanzados.",
       "tags": [
-        "TechCrunch AI",
-        "Modelos",
-        "IA"
+        "OpenAI",
+        "Evaluación",
+        "Perplejidad",
+        "Seguridad IA"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-when-openai-ships-your-roadmap-5-lessons-for-ai",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "title": "Cinco lecciones para fundadores de IA en 2027 cuando OpenAI absorbe tu hoja de ruta",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -398,24 +404,25 @@
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Modelos y Lanzamientos",
+      "category": "Hardware y Negocio",
       "date": "2026-12-28",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027. Información publicada por TechCrunch AI el 2026-12-28.",
-      "whyItMatters": "Novedad relevante en modelos y lanzamientos reportada por TechCrunch AI.",
+      "summary": "Ante la expansión continua de OpenAI y Anthropic hacia nuevos verticales de producto, un inversor de capital riesgo y dos directivos tecnológicos comparten con TechCrunch cinco recomendaciones para startups de IA. Las pautas buscan ayudar a los fundadores a mantener diferenciación competitiva durante 2027.",
+      "whyItMatters": "Resume la presión de plataforma que enfrentan las startups cuando los laboratorios frontera integran funciones antes nicho.",
       "tags": [
-        "TechCrunch AI",
-        "Modelos",
-        "IA"
+        "Startups",
+        "OpenAI",
+        "Anthropic",
+        "Estrategia"
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-trump-warns-republicans-that-chip-export-bill-wo",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "title": "Trump advierte a republicanos de que endurecer controles de chips escalaría la tensión sobre Taiwán",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -429,18 +436,19 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\" Información publicada por TechCrunch AI el 2026-12-27.",
-      "whyItMatters": "Novedad relevante en hardware y negocio reportada por TechCrunch AI.",
+      "summary": "Un mensaje enviado en nombre del presidente Donald Trump habría advertido a congresistas republicanos contra el nuevo proyecto de ley de control de exportación de chips. Según la información recogida por TechCrunch, el aviso llegaba a alertar de que la norma podría hacer inevitable un ataque sobre Taiwán y derivar en una guerra mundial.",
+      "whyItMatters": "Evidencia la división dentro de EE. UU. entre la seguridad nacional y el impacto geopolítico sobre la cadena de semiconductores.",
       "tags": [
-        "TechCrunch AI",
-        "Hardware",
-        "IA"
+        "Semiconductores",
+        "Taiwán",
+        "Geopolítica",
+        "EE. UU."
       ],
       "openSources": []
     },
     {
       "id": "2026-12-29-trump-refuses-to-sign-tougher-ai-export-control",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "title": "Trump se niega a firmar la nueva ley de exportación de IA, pero permitirá que entre en vigor",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -450,16 +458,17 @@
       "urlVerified": true,
       "category": "Seguridad y Regulación",
       "date": "2026-12-28",
-      "impact": "Medio",
+      "impact": "Alto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […] Información publicada por The Verge AI el 2026-12-28.",
-      "whyItMatters": "Novedad relevante en seguridad y regulación reportada por The Verge AI.",
+      "summary": "Donald Trump ha anunciado que no firmará el proyecto de ley que restringe el acceso de China a chips avanzados de IA, aunque permitirá que se convierta en ley sin vetarlo. En una publicación en Truth Social, el presidente calificó la legislación de equivocada y alertó de que dañará seriamente la relación con China.",
+      "whyItMatters": "Consolidará restricciones más severas sobre la exportación de hardware de IA a China con efectos directos en fabricantes y mercados.",
       "tags": [
-        "The Verge AI",
-        "Seguridad",
-        "IA"
+        "Control de exportaciones",
+        "China",
+        "Chips IA",
+        "Legislación"
       ],
       "openSources": []
     }

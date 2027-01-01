@@ -15,6 +15,11 @@ on:
         required: false
         default: false
         type: boolean
+      weekly:
+        description: "Generar edición semanal para la semana ISO actual"
+        required: false
+        default: false
+        type: boolean
   push:
     branches:
       - main
@@ -24,7 +29,6 @@ on:
 
 permissions:
   contents: write
-  models: read
   pages: write
   id-token: write
 
@@ -58,7 +62,6 @@ jobs:
       - name: Generate daily edition
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           TARGET_DATE="${{ inputs.date }}"
@@ -66,7 +69,11 @@ jobs:
             TARGET_DATE="$(date -u +%Y-%m-%d)"
           fi
           echo "TARGET_DATE=$TARGET_DATE" >> "$GITHUB_ENV"
-          ARGS=(--repo-dir . --date "$TARGET_DATE" --verified-urls-out /tmp/verified_urls.txt)
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::warning::GEMINI_API_KEY secret is not configured. Skipping daily auto-generation to avoid publishing untranslated English RSS items."
+            exit 0
+          fi
+          ARGS=(--repo-dir . --date "$TARGET_DATE" --verified-urls-out /tmp/verified_urls.txt --require-llm)
           if [ "${{ inputs.force }}" = "true" ]; then
             ARGS+=(--force)
           fi
@@ -76,7 +83,35 @@ jobs:
               --history-dir docs/data/daily \
               --verified-urls-file /tmp/verified_urls.txt
           fi
-          python3 scripts/build_site.py rebuild-index --repo-dir .
+
+      - name: Generate weekly edition (Sundays or manual)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          DAY_OF_WEEK="$(date -u -d "$TARGET_DATE" +%u)"
+          if [ "$DAY_OF_WEEK" != "7" ] && [ "${{ inputs.weekly }}" != "true" ]; then
+            echo "Not Sunday (dow=${DAY_OF_WEEK}) and weekly input is false; skipping weekly build."
+            exit 0
+          fi
+          WEEK_ID="$(date -u -d "$TARGET_DATE" +%G-W%V)"
+          START_DATE="$(date -u -d "$TARGET_DATE - 6 days" +%Y-%m-%d)"
+          OUT_FILE="docs/data/weekly/${WEEK_ID}.json"
+          if [ ! -f "$OUT_FILE" ] || [ "${{ inputs.force }}" = "true" ]; then
+            python3 scripts/build_site.py build-weekly \
+              --daily-dir docs/data/daily \
+              --start "$START_DATE" \
+              --end "$TARGET_DATE" \
+              --id "$WEEK_ID" \
+              --output "$OUT_FILE"
+            if [ -f "$OUT_FILE" ]; then
+              python3 scripts/validate_digest.py "$OUT_FILE"
+            fi
+          else
+            echo "Weekly edition $OUT_FILE already exists; skipping."
+          fi
+
+      - name: Rebuild site index & feeds
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 scripts/build_site.py rebuild-index --repo-dir .
 
       - name: Validate daily and weekly JSON editions
         run: |
@@ -103,16 +138,16 @@ jobs:
             });
           '
 
-      - name: Commit updated daily edition
+      - name: Commit updated editions
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data
           if git diff --staged --quiet; then
-            echo "No daily edition changes to commit."
+            echo "No edition changes to commit."
           else
-            git commit -m "chore(daily): edition ${TARGET_DATE}"
+            git commit -m "chore(editions): update ${TARGET_DATE}"
             git push
           fi
 

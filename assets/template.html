@@ -1621,7 +1621,11 @@
         if (appState.mode !== "pages") return;
         try {
           const url = new URL(window.location.href);
-          if (appState.currentData && appState.currentData.meta.id) url.searchParams.set("edition", appState.currentData.meta.id);
+          const idx = appState.indexData;
+          const defaultId = (idx && idx.daily && idx.daily.length) ? idx.daily[0].id : ((idx && idx.weekly && idx.weekly.length) ? idx.weekly[0].id : null);
+          const curId = appState.currentData && appState.currentData.meta.id;
+          if (curId && curId !== defaultId) url.searchParams.set("edition", curId);
+          else url.searchParams.delete("edition");
           const s = (k, v, d) => (v && v !== d) ? url.searchParams.set(k, v) : url.searchParams.delete(k);
           s("cat", appState.selectedCategory, "all"); s("src", appState.selectedSource, "all");
           s("impact", appState.selectedImpact, "all"); s("paywall", appState.selectedPaywall, "all");
