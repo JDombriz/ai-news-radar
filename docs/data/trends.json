@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:08:16Z",
+  "updatedAt": "2027-01-01T11:10:56Z",
   "editionsCount": 8,
   "totalItems": 114,
   "dailyVolume": [
@@ -106,21 +106,21 @@
       "dateDisplay": "1 de enero de 2027",
       "total": 7,
       "categories": {
-        "Agentes y Producto": 3,
+        "Agentes y Producto": 1,
         "Open-Source y Herramientas": 1,
-        "Modelos y Lanzamientos": 1,
-        "Investigación y Papers": 1,
+        "Modelos y Lanzamientos": 2,
+        "Investigación y Papers": 2,
         "Hardware y Negocio": 1
       }
     }
   ],
   "categoryTotals": {
     "Seguridad y Regulación": 24,
-    "Investigación y Papers": 21,
-    "Agentes y Producto": 20,
+    "Investigación y Papers": 22,
     "Hardware y Negocio": 20,
+    "Agentes y Producto": 18,
     "Open-Source y Herramientas": 17,
-    "Modelos y Lanzamientos": 12
+    "Modelos y Lanzamientos": 13
   },
   "sourceTotals": {
     "Hugging Face Blog y Daily Papers": 30,
@@ -247,13 +247,6 @@
       "isNewInLatest": true
     },
     {
-      "tag": "APIs",
-      "count": 1,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
       "tag": "Automatización",
       "count": 1,
       "editionsCount": 1,
@@ -261,7 +254,7 @@
       "isNewInLatest": true
     },
     {
-      "tag": "Banyan",
+      "tag": "Bienestar Digital",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
@@ -275,7 +268,7 @@
       "isNewInLatest": true
     },
     {
-      "tag": "Creadores",
+      "tag": "Creatividad",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
@@ -289,7 +282,14 @@
       "isNewInLatest": true
     },
     {
-      "tag": "Fracasos",
+      "tag": "Grok 5",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "IA",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,

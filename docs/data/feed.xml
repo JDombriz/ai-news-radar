@@ -5,89 +5,89 @@
     <link>https://jdombriz.github.io/ai-news-radar/</link>
     <description>Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:08:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:10:56 +0000</lastBuildDate>
     <atom:link href="https://jdombriz.github.io/ai-news-radar/data/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Quoting Ben Collins</title>
+      <title>El poder de agradecer: una reflexión sobre el impacto positivo en los creadores</title>
       <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
       <guid isPermaLink="false">2027-01-01-quoting-ben-collins</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
       <category>Agentes y Producto</category>
-      <description>Una reflexión sobre la importancia de contactar con creadores de contenido cuando su trabajo nos emociona o aporta valor. Destaca que, a pesar de lo que se suele pensar, el entorno digital actual puede ser hostil y los elogios marcan la diferencia.
+      <description>Una reflexión personal destaca la importancia de contactar con creadores y artistas cuando su trabajo nos emociona. En un entorno digital a menudo negativo, estos mensajes de apoyo directo consiguen animar notablemente a quienes producen contenidos.
 
-Por qué importa: Fomenta una cultura de apoyo directo y validación positiva hacia los creadores en internet.
+Por qué importa: Fomenta la conexión humana y el apoyo positivo en las comunidades digitales y creativas.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>unkernel (Simon Willison’s Weblog)</title>
+      <title>Lanzan unkernel, un núcleo de Linux real compilado para WebAssembly</title>
       <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
       <guid isPermaLink="false">2027-01-01-unkernel</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Open-Source y Herramientas</category>
-      <description>Presentación de unkernel, un proyecto que compila un núcleo Linux real a WebAssembly para ofrecer un mecanismo ligero y rápido. A diferencia de emuladores completos como v86, este enfoque gestiona las llamadas al sistema directamente de forma nativa en WASM.
+      <description>Creado por Pooya Parsa, unkernel ofrece un mecanismo rápido y ligero para ejecutar un núcleo de Linux en WebAssembly. A diferencia de los emuladores completos, gestiona las llamadas al sistema directamente mediante WASM.
 
-Por qué importa: Optimiza la ejecución de Linux en entornos web mediante una arquitectura más eficiente y rápida.
+Por qué importa: Optimiza la ejecución de entornos Linux en la web de forma más ligera y directa.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Grok 5 and River-1-Base</title>
+      <title>SpaceX Super Intelligence anuncia el lanzamiento del modelo Grok 5</title>
       <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
       <guid isPermaLink="false">2027-01-01-grok-5-and-river-1-base</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Modelos y Lanzamientos</category>
-      <description>SpaceX Super Intelligence ha anunciado el lanzamiento de Grok 5, un modelo que destaca en benchmarks internos de ingeniería de SpaceX y Tesla. Según Artificial Analysis, su rendimiento se sitúa al nivel de Gemini 4 Neon y cerca de OpenAI.
+      <description>A finales de 2026, SpaceX Super Intelligence ha presentado Grok 5. Según sus pruebas internas, supera a otros modelos en ingeniería real y alcanza puntuaciones muy competitivas en plataformas de análisis independientes.
 
-Por qué importa: Introduce un modelo avanzado competitivo en benchmarks técnicos complejos frente a los líderes del sector.
+Por qué importa: Establece un nuevo referente en las capacidades de los modelos de lenguaje para la ingeniería avanzada.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
+      <title>Presentan Agentic Resource Discovery y Banyan para conectar agentes a datos abiertos</title>
       <link>https://huggingface.co/blog/agentic-resource-discovery</link>
       <guid isPermaLink="false">2027-01-01-agentic-resource-discovery-1-0-and-banyan-connec</guid>
       <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>Aparición de herramientas y metodologías centradas en conectar agentes inteligentes con los datos abiertos disponibles en la red. Se abordan soluciones para mejorar el descubrimiento de recursos y la interoperabilidad de datos.
+      <category>Investigación y Papers</category>
+      <description>Nuevas herramientas e iniciativas enfocadas en conectar agentes de inteligencia artificial con los datos abiertos disponibles en la red de forma eficiente.
 
-Por qué importa: Facilita que los agentes de IA accedan y utilicen fuentes de datos abiertas del mundo real.
+Por qué importa: Facilita que los agentes autónomos accedan a fuentes de información abiertas y del mundo real.
 
 Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use</title>
+      <title>Youtu-VL-GUI: un agente compacto para el manejo operativo de ordenadores</title>
       <link>https://huggingface.co/papers/2612.48633</link>
       <guid isPermaLink="false">2027-01-01-youtu-vl-gui-a-compact-gui-only-agent-toward-hig</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>Presentación de Youtu-VL-GUI, un agente de uso informático basado exclusivamente en interfaz gráfica y un modelo compacto. Es capaz de controlar sistemas macOS, Windows y Ubuntu utilizando únicamente capturas de pantalla, ratón y teclado.
+      <category>Modelos y Lanzamientos</category>
+      <description>Youtu-VL-GUI es un agente de uso informático basado en una interfaz gráfica que opera en macOS, Windows y Ubuntu utilizando únicamente capturas de pantalla, ratón y teclado.
 
-Por qué importa: Permite automatizar tareas en múltiples sistemas operativos mediante interacción visual directa y modelos compactos.
+Por qué importa: Avanza en la automatización de tareas de usuario mediante la interacción visual directa con sistemas operativos.
 
 Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>AI is coming up with math that even experts find strange</title>
+      <title>La inteligencia artificial genera nuevas formas de matemáticas desconocidas</title>
       <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
       <guid isPermaLink="false">2027-01-01-ai-is-coming-up-with-math-that-even-experts-find</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Investigación y Papers</category>
-      <description>Diversas investigaciones apuntan a que los sistemas de inteligencia artificial están generando conceptos y enfoques matemáticos novedosos. Los expertos señalan que estas nuevas perspectivas matemáticas resultan inusuales y rompen con los patrones tradicionales.
+      <description>Los sistemas de inteligencia artificial están empezando a proponer conceptos y enfoques matemáticos originales que sorprenden a los propios expertos humanos en la materia.
 
-Por qué importa: Abre nuevas vías en la investigación matemática impulsada por la capacidad de razonamiento autónomo de la IA.
+Por qué importa: Abre la puerta a descubrimientos teóricos inéditos impulsados por el razonamiento artificial.
 
 Fuente: TechCrunch AI · Edición: 2027-01-01</description>
     </item>
     <item>
-      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
+      <title>El cementerio de la IA: proyectos y startups que no lograron sobrevivir</title>
       <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
       <guid isPermaLink="false">2027-01-01-the-ai-graveyard-a-running-list-of-projects-and</guid>
       <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
       <category>Hardware y Negocio</category>
-      <description>Un repaso a los proyectos y startups del sector tecnológico y de inteligencia artificial que han fracasado o se han retrasado. El listado incluye iniciativas sonadas como los retrasos en Siri de Apple o el lanzamiento de la superaplicación de OpenAI.
+      <description>Un repaso a los proyectos de inteligencia artificial que han sido cancelados o no cumplieron con las expectativas del mercado, desde los retrasos de Siri hasta lanzamientos fallidos de aplicaciones.
 
-Por qué importa: Ofrece una perspectiva crítica sobre los desafíos comerciales y los tropiezos en la industria de la IA.
+Por qué importa: Analiza los riesgos y motivos de fracaso en la industria comercial de la inteligencia artificial.
 
 Fuente: TechCrunch AI · Edición: 2027-01-01</description>
     </item>

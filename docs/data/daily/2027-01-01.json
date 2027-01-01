@@ -4,7 +4,7 @@
   "meta": {
     "id": "2027-01-01",
     "title": "AI & WIRED News Radar",
-    "subtitle": "Nuevos lanzamientos de modelos avanzados, descubrimientos matemáticos insólitos y el impacto en la industria marcan la agenda tecnológica.",
+    "subtitle": "SpaceX presenta el modelo Grok 5, nuevos avances de la IA en matemáticas y el lanzamiento de unkernel en WebAssembly.",
     "date": "2027-01-01",
     "dateDisplay": "1 de enero de 2027",
     "sourcesConfigured": [
@@ -109,13 +109,13 @@
     "topStoryIds": [
       "2027-01-01-grok-5-and-river-1-base",
       "2027-01-01-ai-is-coming-up-with-math-that-even-experts-find",
-      "2027-01-01-quoting-ben-collins"
+      "2027-01-01-unkernel"
     ]
   },
   "items": [
     {
       "id": "2027-01-01-quoting-ben-collins",
-      "title": "Quoting Ben Collins",
+      "title": "El poder de agradecer: una reflexión sobre el impacto positivo en los creadores",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -129,19 +129,18 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Una reflexión sobre la importancia de contactar con creadores de contenido cuando su trabajo nos emociona o aporta valor. Destaca que, a pesar de lo que se suele pensar, el entorno digital actual puede ser hostil y los elogios marcan la diferencia.",
-      "whyItMatters": "Fomenta una cultura de apoyo directo y validación positiva hacia los creadores en internet.",
+      "summary": "Una reflexión personal destaca la importancia de contactar con creadores y artistas cuando su trabajo nos emociona. En un entorno digital a menudo negativo, estos mensajes de apoyo directo consiguen animar notablemente a quienes producen contenidos.",
+      "whyItMatters": "Fomenta la conexión humana y el apoyo positivo en las comunidades digitales y creativas.",
       "tags": [
         "Comunidad",
-        "Reflexión",
-        "Creadores",
-        "Internet"
+        "Creatividad",
+        "Bienestar Digital"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-unkernel",
-      "title": "unkernel (Simon Willison’s Weblog)",
+      "title": "Lanzan unkernel, un núcleo de Linux real compilado para WebAssembly",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -155,19 +154,19 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Presentación de unkernel, un proyecto que compila un núcleo Linux real a WebAssembly para ofrecer un mecanismo ligero y rápido. A diferencia de emuladores completos como v86, este enfoque gestiona las llamadas al sistema directamente de forma nativa en WASM.",
-      "whyItMatters": "Optimiza la ejecución de Linux en entornos web mediante una arquitectura más eficiente y rápida.",
+      "summary": "Creado por Pooya Parsa, unkernel ofrece un mecanismo rápido y ligero para ejecutar un núcleo de Linux en WebAssembly. A diferencia de los emuladores completos, gestiona las llamadas al sistema directamente mediante WASM.",
+      "whyItMatters": "Optimiza la ejecución de entornos Linux en la web de forma más ligera y directa.",
       "tags": [
         "Linux",
         "WebAssembly",
         "Open Source",
-        "Desarrollo"
+        "WASM"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-grok-5-and-river-1-base",
-      "title": "Grok 5 and River-1-Base",
+      "title": "SpaceX Super Intelligence anuncia el lanzamiento del modelo Grok 5",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -181,19 +180,19 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "SpaceX Super Intelligence ha anunciado el lanzamiento de Grok 5, un modelo que destaca en benchmarks internos de ingeniería de SpaceX y Tesla. Según Artificial Analysis, su rendimiento se sitúa al nivel de Gemini 4 Neon y cerca de OpenAI.",
-      "whyItMatters": "Introduce un modelo avanzado competitivo en benchmarks técnicos complejos frente a los líderes del sector.",
+      "summary": "A finales de 2026, SpaceX Super Intelligence ha presentado Grok 5. Según sus pruebas internas, supera a otros modelos en ingeniería real y alcanza puntuaciones muy competitivas en plataformas de análisis independientes.",
+      "whyItMatters": "Establece un nuevo referente en las capacidades de los modelos de lenguaje para la ingeniería avanzada.",
       "tags": [
         "Grok 5",
+        "IA",
         "Modelos",
-        "SpaceX",
-        "Inteligencia Artificial"
+        "SpaceX"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-agentic-resource-discovery-1-0-and-banyan-connec",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "title": "Presentan Agentic Resource Discovery y Banyan para conectar agentes a datos abiertos",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -201,25 +200,24 @@
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Agentes y Producto",
+      "category": "Investigación y Papers",
       "date": "2026-12-30",
-      "impact": "Contexto",
+      "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Aparición de herramientas y metodologías centradas en conectar agentes inteligentes con los datos abiertos disponibles en la red. Se abordan soluciones para mejorar el descubrimiento de recursos y la interoperabilidad de datos.",
-      "whyItMatters": "Facilita que los agentes de IA accedan y utilicen fuentes de datos abiertas del mundo real.",
+      "summary": "Nuevas herramientas e iniciativas enfocadas en conectar agentes de inteligencia artificial con los datos abiertos disponibles en la red de forma eficiente.",
+      "whyItMatters": "Facilita que los agentes autónomos accedan a fuentes de información abiertas y del mundo real.",
       "tags": [
         "Agentes",
         "Datos Abiertos",
-        "Banyan",
-        "APIs"
+        "Investigación"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-youtu-vl-gui-a-compact-gui-only-agent-toward-hig",
-      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "title": "Youtu-VL-GUI: un agente compacto para el manejo operativo de ordenadores",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -227,25 +225,25 @@
       "url": "https://huggingface.co/papers/2612.48633",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Agentes y Producto",
+      "category": "Modelos y Lanzamientos",
       "date": "2026-12-29",
       "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Presentación de Youtu-VL-GUI, un agente de uso informático basado exclusivamente en interfaz gráfica y un modelo compacto. Es capaz de controlar sistemas macOS, Windows y Ubuntu utilizando únicamente capturas de pantalla, ratón y teclado.",
-      "whyItMatters": "Permite automatizar tareas en múltiples sistemas operativos mediante interacción visual directa y modelos compactos.",
+      "summary": "Youtu-VL-GUI es un agente de uso informático basado en una interfaz gráfica que opera en macOS, Windows y Ubuntu utilizando únicamente capturas de pantalla, ratón y teclado.",
+      "whyItMatters": "Avanza en la automatización de tareas de usuario mediante la interacción visual directa con sistemas operativos.",
       "tags": [
-        "Agentes GUI",
         "Automatización",
-        "Modelos Compactos",
-        "Sistemas Operativos"
+        "Agentes GUI",
+        "Modelos Multimodales",
+        "Sistemas"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-ai-is-coming-up-with-math-that-even-experts-find",
-      "title": "AI is coming up with math that even experts find strange",
+      "title": "La inteligencia artificial genera nuevas formas de matemáticas desconocidas",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -259,19 +257,18 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Diversas investigaciones apuntan a que los sistemas de inteligencia artificial están generando conceptos y enfoques matemáticos novedosos. Los expertos señalan que estas nuevas perspectivas matemáticas resultan inusuales y rompen con los patrones tradicionales.",
-      "whyItMatters": "Abre nuevas vías en la investigación matemática impulsada por la capacidad de razonamiento autónomo de la IA.",
+      "summary": "Los sistemas de inteligencia artificial están empezando a proponer conceptos y enfoques matemáticos originales que sorprenden a los propios expertos humanos en la materia.",
+      "whyItMatters": "Abre la puerta a descubrimientos teóricos inéditos impulsados por el razonamiento artificial.",
       "tags": [
         "Matemáticas",
         "Investigación",
-        "Innovación",
-        "IA"
+        "Innovación"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-01-the-ai-graveyard-a-running-list-of-projects-and",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "title": "El cementerio de la IA: proyectos y startups que no lograron sobrevivir",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -281,17 +278,16 @@
       "urlVerified": true,
       "category": "Hardware y Negocio",
       "date": "2026-12-31",
-      "impact": "Medio",
+      "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Un repaso a los proyectos y startups del sector tecnológico y de inteligencia artificial que han fracasado o se han retrasado. El listado incluye iniciativas sonadas como los retrasos en Siri de Apple o el lanzamiento de la superaplicación de OpenAI.",
-      "whyItMatters": "Ofrece una perspectiva crítica sobre los desafíos comerciales y los tropiezos en la industria de la IA.",
+      "summary": "Un repaso a los proyectos de inteligencia artificial que han sido cancelados o no cumplieron con las expectativas del mercado, desde los retrasos de Siri hasta lanzamientos fallidos de aplicaciones.",
+      "whyItMatters": "Analiza los riesgos y motivos de fracaso en la industria comercial de la inteligencia artificial.",
       "tags": [
         "Startups",
         "Negocio",
-        "Fracasos",
-        "Industria"
+        "Industria IA"
       ],
       "openSources": []
     }
