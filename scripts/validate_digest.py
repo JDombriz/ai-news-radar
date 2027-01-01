@@ -50,6 +50,10 @@ BLOCKED_HOME_URLS = {
     "https://jack-clark.net",
     "https://huggingface.co/blog",
     "https://huggingface.co/papers",
+    "https://deepmind.google",
+    "https://deepmind.google/blog",
+    "https://openai.com/news",
+    "https://techcrunch.com/category/artificial-intelligence",
 }
 
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")

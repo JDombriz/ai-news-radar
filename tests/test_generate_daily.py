@@ -320,5 +320,66 @@ class TestGenerateDailyLLM(unittest.TestCase):
             self.assertFalse((repo_dir / "docs" / "data" / "daily" / "2026-12-29.json").exists())
 
 
+class TestSourceConfiguration(unittest.TestCase):
+    def test_configured_and_supplemental_sources_are_unique_and_updated(self) -> None:
+        all_sources = generate_daily.CONFIGURED_SOURCES + generate_daily.SUPPLEMENTAL_SOURCES
+        names = [s["name"] for s in all_sources]
+        self.assertEqual(len(names), len(set(names)), f"Duplicate source names: {names}")
+
+        by_name = {s["name"]: s for s in generate_daily.CONFIGURED_SOURCES}
+        self.assertIn("Google DeepMind (Blog Oficial)", by_name)
+        self.assertIn("Import AI (Jack Clark)", by_name)
+        self.assertEqual(by_name["Import AI (Jack Clark)"]["urls"], ["https://jack-clark.net/feed/"])
+
+        all_urls = [
+            u
+            for s in all_sources
+            for u in (s.get("urls", []) + s.get("fallback_urls", []))
+        ]
+        self.assertNotIn("https://www.deeplearning.ai/the-batch/feed/", all_urls)
+        self.assertNotIn("https://venturebeat.com/category/ai/feed/", all_urls)
+        self.assertNotIn("bot", generate_daily.USER_AGENT.lower())
+
+    def test_fetch_source_does_not_fallback_when_primary_feed_has_only_non_ai_items(self) -> None:
+        from unittest.mock import patch
+
+        non_ai_rss = b"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>General News</title>
+    <item>
+      <title>Local weather forecast stays sunny this week</title>
+      <link>https://example.com/2026/12/29/weather/</link>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Clear skies expected across the coast.</description>
+    </item>
+  </channel>
+</rss>
+"""
+        called_urls: list[str] = []
+
+        def fake_fetch(url: str, timeout: int = 15) -> bytes:
+            called_urls.append(url)
+            if url == "https://primary.example/feed":
+                return non_ai_rss
+            raise AssertionError(f"Fallback URL should not be called: {url}")
+
+        cfg = {
+            "name": "Example Filtered",
+            "cadence": "daily",
+            "kind": "rss",
+            "urls": ["https://primary.example/feed"],
+            "fallback_urls": ["https://fallback.example/feed"],
+            "filter_ai_keywords": True,
+            "paywalled": False,
+        }
+        with patch.object(generate_daily, "fetch_url_bytes", side_effect=fake_fetch):
+            entries, err = generate_daily.fetch_source(cfg)
+
+        self.assertEqual(called_urls, ["https://primary.example/feed"])
+        self.assertEqual(entries, [])
+        self.assertIsNone(err)
+
+
 if __name__ == "__main__":
     unittest.main()

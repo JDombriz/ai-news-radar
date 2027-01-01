@@ -48,7 +48,7 @@ from validate_digest import (  # noqa: E402
 )
 
 EDITION_TITLE = "AI & WIRED News Radar"
-USER_AGENT = "ai-news-radar-bot/1.0 (+https://github.com/JDombriz/ai-news-radar)"
+USER_AGENT = "AI-News-Radar/1.0 (+https://github.com/JDombriz/ai-news-radar)"
 FETCH_TIMEOUT_SEC = 15
 LLM_TIMEOUT_SEC = 45
 LLM_BATCH_SIZE = 7
@@ -74,17 +74,19 @@ CONFIGURED_SOURCES: list[dict[str, Any]] = [
         "paywalled": True,
     },
     {
-        "name": "DeepLearning.AI (The Batch)",
-        "cadence": "weekly",
+        "name": "Google DeepMind (Blog Oficial)",
+        "cadence": "daily",
         "kind": "rss",
-        "urls": ["https://www.deeplearning.ai/the-batch/feed/"],
+        "urls": ["https://deepmind.google/blog/rss.xml"],
         "paywalled": False,
     },
     {
         "name": "VentureBeat AI",
         "cadence": "daily",
         "kind": "rss",
-        "urls": ["https://venturebeat.com/category/ai/feed/"],
+        "urls": ["https://feeds.feedburner.com/venturebeat/SZYF"],
+        "fallback_urls": ["https://venturebeat.com/feed/"],
+        "filter_ai_keywords": True,
         "paywalled": False,
     },
     {
@@ -128,7 +130,8 @@ CONFIGURED_SOURCES: list[dict[str, Any]] = [
         "name": "Import AI (Jack Clark)",
         "cadence": "weekly",
         "kind": "rss",
-        "urls": ["https://importai.substack.com/feed"],
+        "urls": ["https://jack-clark.net/feed/"],
+        "fallback_urls": ["https://importai.substack.com/feed"],
         "paywalled": False,
     },
     {
@@ -147,13 +150,6 @@ SUPPLEMENTAL_SOURCES: list[dict[str, Any]] = [
         "cadence": "daily",
         "kind": "rss",
         "urls": ["https://openai.com/news/rss.xml"],
-        "paywalled": False,
-    },
-    {
-        "name": "Google DeepMind (Blog Oficial)",
-        "cadence": "daily",
-        "kind": "rss",
-        "urls": ["https://deepmind.google/blog/rss.xml"],
         "paywalled": False,
     },
     {
@@ -403,15 +399,17 @@ def fetch_source(source_cfg: dict[str, Any]) -> tuple[list[dict[str, Any]], str 
         for feed_url in urls:
             try:
                 raw = fetch_url_bytes(feed_url)
-                parsed = parse_feed_xml(raw, name, default_paywalled=bool(source_cfg.get("paywalled")))
-                if source_cfg.get("filter_ai_keywords"):
-                    parsed = [
-                        e for e in parsed
-                        if AI_KEYWORD_RE.search(e["title"]) or AI_KEYWORD_RE.search(e.get("snippet", ""))
-                    ]
-                if parsed:
-                    entries.extend(parsed)
+                raw_parsed = parse_feed_xml(raw, name, default_paywalled=bool(source_cfg.get("paywalled")))
+                if raw_parsed:
                     rss_fetched = True
+                    parsed = raw_parsed
+                    if source_cfg.get("filter_ai_keywords"):
+                        parsed = [
+                            e for e in raw_parsed
+                            if AI_KEYWORD_RE.search(e["title"]) or AI_KEYWORD_RE.search(e.get("snippet", ""))
+                        ]
+                    if parsed:
+                        entries.extend(parsed)
             except Exception as exc:  # noqa: BLE001
                 errors.append(f"{feed_url}: {exc}")
 
@@ -422,7 +420,7 @@ def fetch_source(source_cfg: dict[str, Any]) -> tuple[list[dict[str, Any]], str 
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{source_cfg['papers_url']}: {exc}")
 
-    if not entries and errors:
+    if not rss_fetched and not entries and errors:
         return [], "; ".join(errors)
     return entries, None
 
