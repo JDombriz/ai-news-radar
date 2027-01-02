@@ -9,6 +9,7 @@ Boletín diario y síntesis semanal de actualidad en **Inteligencia Artificial y
 
 - **Web pública (GitHub Pages):** <https://jdombriz.github.io/ai-news-radar/>
 - **Repositorio:** <https://github.com/JDombriz/ai-news-radar>
+- **Interfaz (v5 “Signal”):** portada Bento asimétrica, feed *storystream*, grid de 3 columnas de análisis, vista de artículo (`72ch`) con TOC *sticky*, barra de progreso y `signal.json` copiable, búsqueda `⌘K`/`/`, tema oscuro/claro, ediciones diarias y semanales, pulsos en vivo de la suite, exportación/carga de JSON y modo artefacto autocontenido offline.
 
 ## Ecosistema AI Radar
 
@@ -34,7 +35,8 @@ ai-news-radar/
 ├── docs/
 │   ├── .nojekyll
 │   ├── manifest.webmanifest  # PWA instalable
-│   ├── index.html            # Plantilla HTML unificada (Pages + artefacto)
+│   ├── index.html            # Interfaz editorial unificada v5 "Signal" (Pages + artefacto)
+│   ├── v5/                   # Redirección a la portada principal (/)
 │   ├── assets/               # logo.svg, icon-192.png, icon-512.png, og-card.png, pepe.jpg
 │   └── data/
 │       ├── index.json        # Catálogo dinámico de ediciones diarias y semanales
