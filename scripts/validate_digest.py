@@ -349,6 +349,19 @@ def validate_digest(
                     f"{label}: artículo paywalled debe incluir al menos una fuente abierta de dominio distinto en openSources."
                 )
 
+        if "imageUrl" in item and item["imageUrl"] is not None and item["imageUrl"] != "":
+            img_url = item["imageUrl"]
+            if (
+                not isinstance(img_url, str)
+                or any(ch.isspace() for ch in img_url.strip())
+                or not is_valid_http_url(img_url)
+                or urlparse(img_url.strip()).scheme.lower() != "https"
+            ):
+                errors.append(f"{label}: imageUrl inválida ({img_url!r}); debe ser una URL https:// válida.")
+
+        if "imageSource" in item and item["imageSource"] is not None and not isinstance(item["imageSource"], str):
+            errors.append(f"{label}: imageSource debe ser un string.")
+
     # Validar topStoryIds
     top_ids = meta.get("topStoryIds")
     if not isinstance(top_ids, list):

@@ -501,6 +501,41 @@
     .news-grid .news-card.impact-high { border-left: 3px solid var(--accent); }
     .news-grid .news-card.impact-context { padding: 15px 17px; }
 
+    /* Story media: verified origin thumbnails + MP206 editorial SVG fallback */
+    .story-media {
+      position: relative; width: 100%; overflow: hidden; border-radius: 10px;
+      border: 1px solid var(--card-border); background: #032334; cursor: pointer; flex-shrink: 0;
+    }
+    .story-media:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .story-media-lead { aspect-ratio: 16 / 9; max-height: 248px; }
+    .story-media-side { aspect-ratio: 16 / 9; max-height: 132px; }
+    .story-media-grid { aspect-ratio: 16 / 9; max-height: 176px; margin-bottom: 10px; }
+    .story-media-editorial { aspect-ratio: 16 / 10; max-height: 185px; order: 3; flex: 1 0 100%; margin: 2px 0 0; }
+    .story-media-drawer { aspect-ratio: 16 / 9; max-height: 220px; margin-bottom: 14px; }
+    .story-media-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .story-media-img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      opacity: 0; transition: opacity 0.22s ease, transform 0.35s ease;
+      filter: saturate(0.95) contrast(1.03);
+    }
+    html.standalone-dark .story-media-img { filter: saturate(0.92) contrast(1.02) brightness(0.94); }
+    .story-media.has-photo .story-media-img.is-loaded { opacity: 1; }
+    .story-media:hover .story-media-img.is-loaded { transform: scale(1.025); }
+    .story-media-scrim {
+      position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 0.22s ease;
+      background: linear-gradient(to top, rgba(0, 20, 32, 0.72), transparent 56%);
+    }
+    .story-media.has-photo .story-media-scrim { opacity: 1; }
+    .story-media-credit {
+      position: absolute; right: 8px; bottom: 7px; z-index: 2; pointer-events: none;
+      padding: 2px 7px; border-radius: 999px; font-family: var(--font-mono); font-size: 10px; font-weight: 600;
+      letter-spacing: 0.02em; color: #F6F2E8; background: rgba(0, 28, 43, 0.78);
+      border: 1px solid rgba(246, 242, 232, 0.18); backdrop-filter: blur(4px);
+      opacity: 0; transition: opacity 0.22s ease; max-width: calc(100% - 16px);
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .story-media.has-photo .story-media-credit { opacity: 1; }
+
     /* Compact wire view */
     .news-list-compact { display: flex; flex-direction: column; border: 1px solid var(--card-border); border-radius: 14px; background: var(--card); overflow: hidden; box-shadow: var(--surface-shadow, none); }
     .compact-row { border-bottom: 1px solid var(--card-border); padding: 11px 14px; transition: background 0.13s ease, opacity 0.14s ease; }
@@ -702,6 +737,7 @@
       /* Stack category & source cleanly with NO dangling separator dot */
       .news-list-editorial .card-byline { flex-direction: column; align-items: flex-start; gap: 3px; }
       .news-list-editorial .card-byline .kicker-sep { display: none; }
+      .news-list-editorial .card-meta-top .story-media-editorial { width: 100%; max-height: 118px; margin: 6px 0 0; order: initial; flex: initial; }
       .news-list-editorial .card-body { grid-column: 2; min-width: 0; }
       .news-list-editorial .card-footer {
         grid-column: 2; padding-top: 8px; border-top: 0; flex-direction: row;
@@ -747,7 +783,7 @@
     @media print {
       .suite-bar, .toolbar-actions, .history-bar, .analytics-toggle-wrap, .filters-box,
       .results-bar, .card-actions, .card-cross-intel, .modal-backdrop, .drawer-backdrop,
-      .reader-drawer, .audio-player-bar, .back-to-top, .top3-foot-actions, .toast, #btn-toggle-sources {
+      .reader-drawer, .audio-player-bar, .back-to-top, .top3-foot-actions, .toast, #btn-toggle-sources, .story-media {
         display: none !important;
       }
       html, body, html.standalone-dark, html.standalone-light {
@@ -1397,6 +1433,108 @@
         if (typeof v !== "string") return "";
         try { const u = new URL(v.trim()); return (u.protocol === "http:" || u.protocol === "https:") ? u.href : ""; } catch (_e) { return ""; }
       }
+      function safeImageUrl(v) {
+        if (typeof v !== "string") return "";
+        const raw = v.trim();
+        if (!raw || /\s/.test(raw)) return "";
+        try { const u = new URL(raw); return u.protocol === "https:" ? u.href : ""; } catch (_e) { return ""; }
+      }
+      let mediaSvgSeq = 0;
+      function hashString(str) {
+        let h = 2166136261;
+        const s = String(str || "");
+        for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+        return h >>> 0;
+      }
+      function sourceMonogram(source) {
+        const clean = String(source || "AI").replace(/\([^)]*\)/g, "").trim();
+        const words = clean.split(/[\s’'·-]+/).filter(Boolean);
+        if (words.length >= 2) return (words[0][0] + words[1][0]).toUpperCase();
+        return clean.slice(0, 2).toUpperCase() || "AI";
+      }
+      function buildEditorialCoverSvg(item) {
+        const h = hashString(`${item.id || ""}|${item.title || ""}|${item.source || ""}`);
+        const gid = `cov-${++mediaSvgSeq}-${h % 9973}`;
+        const cat = String(item.category || "");
+        const mono = escapeHtml(sourceMonogram(item.source));
+        const shiftX = (h % 64) - 32;
+        const shiftY = ((h >> 6) % 36) - 18;
+        const palettes = {
+          "Modelos y Lanzamientos": ["#DDFF55", "#56CCF2"],
+          "Agentes y Producto": ["#56CCF2", "#5EEAD4"],
+          "Investigación y Papers": ["#5EEAD4", "#C0D6EA"],
+          "Open-Source y Herramientas": ["#FFAA5C", "#DDFF55"],
+          "Seguridad y Regulación": ["#E86A58", "#FFAA5C"],
+          "Hardware y Negocio": ["#C0D6EA", "#DDFF55"],
+        };
+        const [c1, c2] = palettes[cat] || ["#E86A58", "#DDFF55"];
+        let motif = "";
+        if (cat === "Modelos y Lanzamientos") {
+          const rx = 250 + shiftX;
+          motif = `<circle cx="${rx}" cy="${240 + shiftY}" r="92" stroke="${c1}" stroke-opacity="0.34" stroke-width="2.5" fill="none"/>
+            <circle cx="${rx}" cy="${240 + shiftY}" r="150" stroke="${c2}" stroke-opacity="0.22" stroke-width="2" fill="none"/>
+            <circle cx="${rx}" cy="${240 + shiftY}" r="215" stroke="${c1}" stroke-opacity="0.12" stroke-width="1.5" fill="none"/>
+            <line x1="${rx}" y1="${240 + shiftY}" x2="${rx + 185}" y2="${95 + shiftY}" stroke="${c1}" stroke-opacity="0.58" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="${rx}" cy="${240 + shiftY}" r="9" fill="${c1}"/>
+            <circle cx="${rx + 185}" cy="${95 + shiftY}" r="6" fill="${c2}"/>`;
+        } else if (cat === "Agentes y Producto") {
+          const ax = 170 + shiftX, ay = 190 + shiftY;
+          motif = `<path d="M${ax} ${ay} L${ax + 150} ${ay - 72} L${ax + 300} ${ay - 12} L${ax + 170} ${ay + 84} Z" stroke="${c1}" stroke-opacity="0.36" stroke-width="2" fill="none"/>
+            <line x1="${ax}" y1="${ay}" x2="${ax + 300}" y2="${ay - 12}" stroke="${c2}" stroke-opacity="0.28" stroke-width="1.8" stroke-dasharray="6 6"/>
+            <circle cx="${ax}" cy="${ay}" r="12" fill="${c1}" fill-opacity="0.9"/>
+            <circle cx="${ax + 150}" cy="${ay - 72}" r="9" fill="${c2}" fill-opacity="0.9"/>
+            <circle cx="${ax + 300}" cy="${ay - 12}" r="15" fill="${c1}" fill-opacity="0.24" stroke="${c1}" stroke-width="2.5"/>
+            <circle cx="${ax + 170}" cy="${ay + 84}" r="8" fill="${c2}" fill-opacity="0.8"/>`;
+        } else if (cat === "Investigación y Papers") {
+          const wy = 180 + shiftY;
+          motif = `<g stroke="#C0D6EA" stroke-opacity="0.11" stroke-width="1">
+              <line x1="0" y1="72" x2="640" y2="72"/><line x1="0" y1="144" x2="640" y2="144"/>
+              <line x1="0" y1="216" x2="640" y2="216"/><line x1="0" y1="288" x2="640" y2="288"/>
+              <line x1="128" y1="0" x2="128" y2="360"/><line x1="256" y1="0" x2="256" y2="360"/>
+              <line x1="384" y1="0" x2="384" y2="360"/><line x1="512" y1="0" x2="512" y2="360"/>
+            </g>
+            <path d="M40 ${wy + 55} C 160 ${wy - 90}, 280 ${wy + 110}, 410 ${wy - 35} S 540 ${wy - 70}, 600 ${wy + 10}" stroke="${c1}" stroke-opacity="0.72" stroke-width="3" fill="none"/>
+            <path d="M40 ${wy + 10} C 170 ${wy + 85}, 300 ${wy - 85}, 430 ${wy + 30} S 550 ${wy + 65}, 600 ${wy - 40}" stroke="${c2}" stroke-opacity="0.42" stroke-width="2" fill="none"/>`;
+        } else if (cat === "Open-Source y Herramientas") {
+          const bx = 260 + shiftX, by = 135 + shiftY;
+          motif = `<rect x="${bx - 90}" y="${by}" width="92" height="92" rx="14" stroke="${c1}" stroke-opacity="0.55" stroke-width="2.4" fill="${c1}" fill-opacity="0.08"/>
+            <rect x="${bx + 20}" y="${by - 32}" width="110" height="110" rx="16" stroke="${c2}" stroke-opacity="0.5" stroke-width="2.2" fill="${c2}" fill-opacity="0.08"/>
+            <rect x="${bx - 28}" y="${by + 62}" width="104" height="72" rx="12" stroke="${c1}" stroke-opacity="0.3" stroke-width="2" fill="none"/>
+            <path d="M126 150 L96 180 L126 210 M514 150 L544 180 L514 210" stroke="${c2}" stroke-opacity="0.42" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+        } else if (cat === "Seguridad y Regulación") {
+          const sx = 320 + shiftX * 0.6, sy = 180 + shiftY * 0.5;
+          motif = `<path d="M${sx} ${sy - 108} L${sx + 92} ${sy - 68} V${sy + 14} C${sx + 92} ${sy + 72} ${sx + 48} ${sy + 106} ${sx} ${sy + 124} C${sx - 48} ${sy + 106} ${sx - 92} ${sy + 72} ${sx - 92} ${sy + 14} V${sy - 68} Z" stroke="${c1}" stroke-opacity="0.55" stroke-width="2.6" fill="${c1}" fill-opacity="0.08"/>
+            <path d="M${sx} ${sy - 72} L${sx + 60} ${sy - 45} V${sy + 10} C${sx + 60} ${sy + 48} ${sx + 32} ${sy + 72} ${sx} ${sy + 85} C${sx - 32} ${sy + 72} ${sx - 60} ${sy + 48} ${sx - 60} ${sy + 10} V${sy - 45} Z" stroke="${c2}" stroke-opacity="0.42" stroke-width="2" fill="none"/>
+            <circle cx="${sx}" cy="${sy + 2}" r="12" fill="${c1}" fill-opacity="0.88"/>`;
+        } else {
+          const hx = 210 + shiftX;
+          motif = `<g fill="none" stroke="${c1}" stroke-opacity="0.34" stroke-width="2">
+              <path d="M60 110 H${hx} L${hx + 34} 144 H580"/><path d="M60 180 H580"/><path d="M60 250 H${hx + 60} L${hx + 94} 216 H580"/>
+            </g>
+            <rect x="${hx + 30}" y="118" width="160" height="124" rx="16" fill="#04293D" stroke="${c2}" stroke-opacity="0.58" stroke-width="2.4"/>
+            <rect x="${hx + 60}" y="148" width="38" height="64" rx="6" fill="${c1}" fill-opacity="0.28"/>
+            <rect x="${hx + 112}" y="136" width="38" height="76" rx="6" fill="${c2}" fill-opacity="0.42"/>`;
+        }
+        return `<svg class="story-media-svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#032334"/><stop offset="58%" stop-color="#073147"/><stop offset="100%" stop-color="#001824"/></linearGradient></defs>
+          <rect width="640" height="360" fill="url(#${gid})"/>
+          <circle cx="${520 - shiftX}" cy="${58 - shiftY}" r="190" fill="${c1}" fill-opacity="0.09"/>
+          ${motif}
+          <rect x="18" y="18" width="46" height="28" rx="8" fill="#001C2B" fill-opacity="0.72" stroke="${c1}" stroke-opacity="0.48" stroke-width="1.2"/>
+          <text x="41" y="37" text-anchor="middle" fill="#F6F2E8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="0.06em">${mono}</text>
+        </svg>`;
+      }
+      function renderStoryMediaHtml(item, variant) {
+        const cls = variant === "lead" ? "story-media-lead" : (variant === "side" ? "story-media-side" : (variant === "grid" ? "story-media-grid" : (variant === "drawer" ? "story-media-drawer" : "story-media-editorial")));
+        const imgUrl = appState.mode === "pages" ? safeImageUrl(item.imageUrl) : "";
+        const creditSrc = item.imageSource || item.source || "";
+        const creditLbl = appState.lang === "en" ? `Photo · ${creditSrc}` : `Foto · ${creditSrc}`;
+        const ariaLbl = escapeHtml(`${tr("open_drawer")}: ${item.title || ""}`);
+        const photoHtml = imgUrl
+          ? `<img class="story-media-img" src="${escapeHtml(imgUrl)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="story-media-scrim" aria-hidden="true"></span><span class="story-media-credit" aria-hidden="true">${escapeHtml(creditLbl)}</span>`
+          : "";
+        return `<div class="story-media ${cls}" data-action="open-drawer" data-item-id="${escapeHtml(item.id)}" role="button" tabindex="0" aria-label="${ariaLbl}">${buildEditorialCoverSvg(item)}${photoHtml}</div>`;
+      }
       function highlightText(raw) {
         const str = raw === null || raw === undefined ? "" : String(raw);
         const q = (appState.searchQuery || "").trim();
@@ -1591,7 +1729,9 @@
             isUpdate: it.isUpdate === true, updateNote: String(it.updateNote || ""),
             paywalled: it.paywalled === true, summary: String(it.summary || ""),
             whyItMatters: String(it.whyItMatters || ""), tags: Array.isArray(it.tags) ? it.tags.map(String) : [],
-            openSources: Array.isArray(it.openSources) ? it.openSources : []
+            openSources: Array.isArray(it.openSources) ? it.openSources : [],
+            imageUrl: String(it.imageUrl || ""),
+            imageSource: String(it.imageSource || "")
           };
         });
         const sourcesConfigured = Array.isArray(raw.meta.sourcesConfigured) && raw.meta.sourcesConfigured.length > 0
@@ -1747,6 +1887,7 @@
           const mk = getMark(item), k = itemKey(item);
           return `<article class="top3-card ${isLead ? "top3-lead" : ""}">
             <div style="display:flex;flex-direction:column;gap:${isLead ? "12px" : "9px"};">
+              ${renderStoryMediaHtml(item, isLead ? "lead" : "side")}
               <div class="top3-meta">
                 <span class="top3-rank">${isLead ? (appState.lang === "en" ? "01 · LEAD STORY" : "01 · PORTADA") : String(idx + 1).padStart(2, "0")}</span>
                 <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center;">
@@ -2065,8 +2206,11 @@
         const watched = matchesWatchlist(item);
         const sec = (item.coveredBy || []).filter((s) => s !== item.source);
         const openLinks = (item.openSources || []).map((os) => { const u = safeUrl(os.url); return u ? `<a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(os.name || u)} ↗</a>` : ""; }).filter(Boolean).join(" · ");
+        const gridMedia = appState.viewMode === "grid" ? renderStoryMediaHtml(item, "grid") : "";
+        const editorialMedia = appState.viewMode === "editorial" ? renderStoryMediaHtml(item, "editorial") : "";
         return `<article id="story-${escapeHtml(item.id)}" class="news-card ${item.impact === "Alto" ? "impact-high" : (item.impact === "Contexto" ? "impact-context" : "")} ${watched ? "is-watched" : ""} ${mk.read ? "is-read" : ""}" data-item-id="${escapeHtml(item.id)}">
           <div class="card-main-wrap">
+            ${gridMedia}
             <div class="card-meta-top">
               <div class="card-byline">
                 <span class="card-cat-line"><span class="group-dot" style="width:7px;height:7px;background:${dot};"></span><span>${escapeHtml(catLabel(item.category))}</span></span>
@@ -2081,6 +2225,7 @@
                 ${item.isUpdate ? `<span class="badge badge-accent">${appState.lang === "en" ? "Update" : "Actualización"}</span>` : ""}
                 ${item.paywalled ? `<span class="badge badge-warning">${escapeHtml(tr("paywall_badge"))}</span>` : ""}
               </div>
+              ${editorialMedia}
             </div>
             <div class="card-body">
               <h3 class="card-title">${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${highlightText(item.title)}</a>` : highlightText(item.title)}</h3>
@@ -2134,6 +2279,7 @@
         document.getElementById("drawer-badges").innerHTML = `<span class="badge ${impCls}">${escapeHtml(impactLabel(item.impact))}</span><span class="badge">${escapeHtml(catLabel(item.category))}</span>${item.paywalled ? `<span class="badge badge-warning">${escapeHtml(tr("paywall_badge"))}</span>` : ""}`;
         const openLinks = (item.openSources || []).map((os) => { const u = safeUrl(os.url); return u ? `<a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(os.name || u)} ↗</a>` : ""; }).filter(Boolean).join(" · ");
         document.getElementById("drawer-body").innerHTML = `
+          ${renderStoryMediaHtml(item, "drawer")}
           <div class="mono-note">${escapeHtml(item.source)} · ${escapeHtml(item.date)}${item.coveredBy.length > 1 ? ` · ${escapeHtml(item.coveredBy.join(", "))}` : ""}</div>
           <h2 id="drawer-title" class="drawer-title">${escapeHtml(item.title)}</h2>
           <p class="drawer-summary">${escapeHtml(item.summary)}</p>
@@ -2640,8 +2786,31 @@
         document.getElementById("btn-close-shortcuts").addEventListener("click", () => scModal.classList.add("hidden"));
         document.getElementById("btn-close-shortcuts-2").addEventListener("click", () => scModal.classList.add("hidden"));
 
+        document.addEventListener("load", (e) => {
+          const img = e.target;
+          if (!img || img.tagName !== "IMG" || !img.classList || !img.classList.contains("story-media-img")) return;
+          if (img.naturalWidth >= 120 && img.naturalHeight >= 80) {
+            img.classList.add("is-loaded");
+            const wrap = img.closest(".story-media");
+            if (wrap) wrap.classList.add("has-photo");
+          } else {
+            img.remove();
+          }
+        }, true);
+        document.addEventListener("error", (e) => {
+          const img = e.target;
+          if (!img || img.tagName !== "IMG" || !img.classList || !img.classList.contains("story-media-img")) return;
+          img.remove();
+        }, true);
+
         document.addEventListener("keydown", (e) => {
           const tag = document.activeElement ? document.activeElement.tagName : "", typing = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
+          if ((e.key === "Enter" || e.key === " ") && document.activeElement && document.activeElement.classList && document.activeElement.classList.contains("story-media")) {
+            e.preventDefault();
+            const id = document.activeElement.getAttribute("data-item-id");
+            if (id) openReaderDrawer(id, false);
+            return;
+          }
           if (e.key === "Escape") {
             lModal.classList.add("hidden"); fModal.classList.add("hidden"); bModal.classList.add("hidden");
             scModal.classList.add("hidden"); wlModal.classList.add("hidden"); closeReaderDrawer();

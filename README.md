@@ -60,7 +60,7 @@ Cada edición diaria (`docs/data/daily/YYYY-MM-DD.json`) y semanal (`docs/data/w
 
 - `editionType`: `"daily"` o `"weekly"`.
 - `meta`: `id`, `title`, `subtitle`, `date` (`YYYY-MM-DD`), `dateDisplay`, `sourcesConfigured`, `sourcesStatus` (`name`, `cadence`, `status`, `itemCount`, opcional `lastSeenDate` / `note`), `topStoryIds`. En ediciones semanales se añaden `weekRange`, `dailyEditionsIncluded` y `weeklyHighlights` (`executiveSummary`, `dominantTrends`, `categoryEvolution`).
-- `items[]`: `id`, `title`, `source`, `coveredBy`, `url`, `urlSource`, `urlVerified`, `category`, `date`, `impact` (`"Alto" | "Medio" | "Contexto"`), `isUpdate`, `updateNote`, `paywalled`, `summary`, `whyItMatters`, `tags`, `openSources`.
+- `items[]`: `id`, `title`, `source`, `coveredBy`, `url`, `urlSource`, `urlVerified`, `category`, `date`, `impact` (`"Alto" | "Medio" | "Contexto"`), `isUpdate`, `updateNote`, `paywalled`, `summary`, `whyItMatters`, `tags`, `openSources`, y opcionalmente `imageUrl` (`https://` verificado en el feed RSS/Atom, API de Hugging Face o `og:image` público en abierto) + `imageSource` (fuente atribuida). En ausencia de imagen remota o en modo artefacto offline, la interfaz renderiza una portada SVG geométrica editorial MP206 por categoría.
 
 ### Categorías válidas
 

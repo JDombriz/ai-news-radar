@@ -197,6 +197,11 @@ class TestTemplateInvariants(unittest.TestCase):
         self.assertTrue((REPO_ROOT / "docs" / "manifest.webmanifest").exists())
         self.assertTrue((REPO_ROOT / "docs" / "assets" / "icon-192.png").exists())
         self.assertTrue((REPO_ROOT / "docs" / "assets" / "icon-512.png").exists())
+        # Hybrid story media invariants: SVG fallback + strict remote https loading only in Pages mode
+        for token in ("buildEditorialCoverSvg", "story-media-img", 'referrerpolicy="no-referrer"'):
+            self.assertIn(token, docs_html, f"Missing media token: {token}")
+        media_fn = docs_html.split("function renderStoryMediaHtml(item, variant)", 1)[1].split("function highlightText", 1)[0]
+        self.assertIn('appState.mode === "pages"', media_fn)
 
     def test_og_card_png_dimensions(self) -> None:
         og_path = REPO_ROOT / "docs" / "assets" / "og-card.png"

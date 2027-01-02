@@ -566,5 +566,157 @@ class TestAuditHardening(unittest.TestCase):
         self.assertEqual(notes["WIRED"]["omittedPaywall"], 1)
 
 
+class TestGenerateDailyImages(unittest.TestCase):
+    def test_extracts_media_content_thumbnail_enclosure_and_inline_img(self) -> None:
+        rss_xml = b"""<?xml version="1.0" encoding="UTF-8"?>
+        <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+          <channel>
+            <item>
+              <title>Story with multiple media tags</title>
+              <link>https://example.com/news/1</link>
+              <pubDate>Tue, 29 Dec 2026 07:00:00 GMT</pubDate>
+              <media:content url="https://cdn.example.com/tiny.jpg" width="120" medium="image" />
+              <media:content url="https://cdn.example.com/hero-lg.jpg" width="1200" medium="image" />
+              <media:content url="https://cdn.example.com/hero-md.jpg" width="600" medium="image" />
+              <description>Lead story.</description>
+            </item>
+            <item>
+              <title>Story with thumbnail only</title>
+              <link>https://example.com/news/2</link>
+              <pubDate>Tue, 29 Dec 2026 07:00:00 GMT</pubDate>
+              <media:thumbnail url="https://cdn.example.com/thumb.webp" width="320" />
+              <description>Thumbnail story.</description>
+            </item>
+            <item>
+              <title>Story with enclosure only</title>
+              <link>https://example.com/news/3</link>
+              <pubDate>Tue, 29 Dec 2026 07:00:00 GMT</pubDate>
+              <enclosure url="https://cdn.example.com/enc.png" type="image/png" length="12345" />
+              <description>Enclosure story.</description>
+            </item>
+            <item>
+              <title>Story with tracker and valid inline img</title>
+              <link>https://example.com/news/4</link>
+              <pubDate>Tue, 29 Dec 2026 07:00:00 GMT</pubDate>
+              <description><![CDATA[
+                <img src="https://cdn.example.com/pixel.gif" width="1" height="1" />
+                <img src="https://cdn.example.com/favicon.ico" />
+                <img src="http://insecure.example.com/old.jpg" />
+                <img src="https://cdn.example.com/article-photo.jpg" width="800" height="450" />
+              ]]></description>
+            </item>
+          </channel>
+        </rss>
+        """
+        items = generate_daily.parse_feed_xml(rss_xml, "Example")
+        self.assertEqual(items[0]["imageUrl"], "https://cdn.example.com/hero-lg.jpg")
+        self.assertEqual(items[1]["imageUrl"], "https://cdn.example.com/thumb.webp")
+        self.assertEqual(items[2]["imageUrl"], "https://cdn.example.com/enc.png")
+        self.assertEqual(items[3]["imageUrl"], "https://cdn.example.com/article-photo.jpg")
+
+    def test_hf_daily_papers_extracts_thumbnail(self) -> None:
+        payload = json.dumps([
+            {
+                "title": "Paper with Official Thumbnail",
+                "summary": "Summary text for paper with official thumbnail preview image.",
+                "publishedAt": "2026-12-29T02:00:00.000Z",
+                "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11111.png",
+                "paper": {"id": "2612.11111", "upvotes": 50},
+            },
+        ]).encode("utf-8")
+        items = generate_daily.parse_hf_daily_papers(payload, "Hugging Face Blog y Daily Papers")
+        self.assertEqual(
+            items[0]["imageUrl"],
+            "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11111.png",
+        )
+
+    def test_extract_og_image_from_html_handles_attr_order_and_relative(self) -> None:
+        html_a = '<html><head><meta content="/assets/hero.jpg" property="og:image" /></head><body></body></html>'
+        self.assertEqual(
+            generate_daily.extract_og_image_from_html(html_a, "https://example.org/blog/post"),
+            "https://example.org/assets/hero.jpg",
+        )
+        html_b = (
+            '<html><head>'
+            '<meta property="og:image" content="http://insecure.example.org/bad.jpg">'
+            '<meta name="twitter:image" content="https://cdn.example.org/tw-card.webp">'
+            '</head></html>'
+        )
+        self.assertEqual(
+            generate_daily.extract_og_image_from_html(html_b, "https://example.org/post"),
+            "https://cdn.example.org/tw-card.webp",
+        )
+        self.assertEqual(generate_daily.clean_image_url("data:image/png;base64,AAAA"), "")
+        self.assertEqual(generate_daily.clean_image_url("https://example.org/images/logo-icon.svg"), "")
+
+    def test_paywall_inherits_open_source_image_and_llm_cannot_override(self) -> None:
+        raw_by_source = {
+            "WIRED": [
+                {
+                    "title": "Inside Silicon Valley's Secret Fight Over Frontier Chips",
+                    "url": "https://www.wired.com/story/secret-fight-frontier-chips/",
+                    "date": "2026-12-29",
+                    "snippet": "Broadcom, Anthropic and TSMC negotiate 160 billion custom ASIC rent deals for training clusters.",
+                    "source": "WIRED",
+                    "urlSource": "direct",
+                    "paywalled": True,
+                    "imageUrl": "",
+                },
+            ],
+            "TechCrunch AI": [
+                {
+                    "title": "Anthropic signs massive Broadcom custom ASIC agreement",
+                    "url": "https://techcrunch.com/2026/12/29/anthropic-broadcom-asic/",
+                    "date": "2026-12-29",
+                    "snippet": "TSMC will fabricate custom ASIC chips under a 160 billion deal covering Anthropic training clusters.",
+                    "source": "TechCrunch AI",
+                    "urlSource": "direct",
+                    "paywalled": False,
+                    "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/asic.jpg",
+                }
+            ],
+        }
+        selected, notes = generate_daily.filter_and_select_candidates(
+            raw_by_source, {}, dt.date(2026, 12, 29), set(), [], max_items=10
+        )
+        wired = next(c for c in selected if c["source"] == "WIRED")
+        self.assertEqual(wired["imageUrl"], "https://techcrunch.com/wp-content/uploads/2026/12/asic.jpg")
+        self.assertEqual(wired["imageSource"], "TechCrunch AI")
+
+        curated = {
+            wired["candidate_id"]: {
+                "candidate_id": wired["candidate_id"],
+                "title": "Anthropic firma un acuerdo masivo de chips ASIC con Broadcom",
+                "category": "Hardware y Negocio",
+                "impact": "Alto",
+                "summary": "Anthropic, Broadcom y TSMC negocian un despliegue masivo de chips ASIC personalizados para entrenamiento de modelos.",
+                "whyItMatters": "Reduce la dependencia exclusiva de GPUs comerciales para grandes clústeres de IA.",
+                "tags": ["Anthropic", "Broadcom", "ASIC"],
+                "imageUrl": "https://evil.example/spoof.jpg",
+                "imageSource": "Evil Source",
+            }
+        }
+        digest = generate_daily.assemble_digest(
+            selected, notes, curated, "Subtítulo de prueba.", [wired["candidate_id"]], dt.date(2026, 12, 29), []
+        )
+        wired_item = next(it for it in digest["items"] if it["source"] == "WIRED")
+        self.assertEqual(wired_item["imageUrl"], "https://techcrunch.com/wp-content/uploads/2026/12/asic.jpg")
+        self.assertEqual(wired_item["imageSource"], "TechCrunch AI")
+        self.assertNotIn("evil.example", json.dumps(digest))
+
+        verified = {validate_digest.normalize_url(u) for u in generate_daily.collect_verified_urls(digest)}
+        self.assertEqual(validate_digest.validate_digest(digest, verified_urls=verified), [])
+
+        bad_digest = json.loads(json.dumps(digest))
+        bad_digest["items"][0]["imageUrl"] = "http://insecure.example/img.jpg"
+        errs = validate_digest.validate_digest(bad_digest, verified_urls=verified)
+        self.assertTrue(any("imageUrl" in e for e in errs), errs)
+
+        js_digest = json.loads(json.dumps(digest))
+        js_digest["items"][0]["imageUrl"] = "javascript:alert(1)"
+        errs_js = validate_digest.validate_digest(js_digest, verified_urls=verified)
+        self.assertTrue(any("imageUrl" in e for e in errs_js), errs_js)
+
+
 if __name__ == "__main__":
     unittest.main()

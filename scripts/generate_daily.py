@@ -25,6 +25,7 @@ from collections import Counter
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
+from urllib.parse import urljoin, urlparse
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
@@ -172,6 +173,21 @@ AI_KEYWORD_RE = re.compile(
 HTML_TAG_RE = re.compile(r"<[^>]+>")
 WHITESPACE_RE = re.compile(r"\s+")
 SLUG_NON_ALNUM_RE = re.compile(r"[^a-z0-9]+")
+IMG_TAG_RE = re.compile(r"<img\b([^>]*)>", re.IGNORECASE)
+IMG_SRC_RE = re.compile(r"""<img\b[^>]*?\bsrc=["']([^"']+)["']""", re.IGNORECASE)
+META_TAG_RE = re.compile(r"<meta\b([^>]*)>", re.IGNORECASE)
+ATTR_RE = re.compile(r"""([a-zA-Z_:][\w:.-]*)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+))""")
+IMAGE_EXT_RE = re.compile(r"\.(?:jpe?g|png|webp|avif)(?:$|\?)", re.IGNORECASE)
+BAD_IMAGE_PATTERNS = re.compile(
+    r"(?:1x1|pixel|spacer|blank\.|tracker|beacon|doubleclick|gravatar\.com|"
+    r"favicon|apple-touch-icon|sprite|feedburner|feedsportal|wordpress\.com/b\.gif|"
+    r"s0\.wp\.com/i/|\.ico(?:$|\?)|logo-default|placeholder|^data:)",
+    re.IGNORECASE,
+)
+SVG_EXT_RE = re.compile(r"\.svg(?:$|\?)", re.IGNORECASE)
+SVG_ICON_NAME_RE = re.compile(r"(?:logo|icon|badge)", re.IGNORECASE)
+OG_FETCH_MAX_BYTES = 65536
+OG_FETCH_TIMEOUT_SEC = 8
 
 CATEGORY_LIST = sorted(VALID_CATEGORIES)
 IMPACT_LIST = ["Alto", "Medio", "Contexto"]
@@ -264,6 +280,195 @@ def fetch_url_bytes(url: str, timeout: int = FETCH_TIMEOUT_SEC) -> bytes:
             return resp.read()
 
 
+def _parse_int_attr(value: str | None) -> int | None:
+    if not value:
+        return None
+    m = re.search(r"\d+", str(value))
+    if not m:
+        return None
+    try:
+        return int(m.group(0))
+    except ValueError:
+        return None
+
+
+def _parse_tag_attrs(attr_str: str) -> dict[str, str]:
+    attrs: dict[str, str] = {}
+    for match in ATTR_RE.finditer(attr_str or ""):
+        key = match.group(1).lower()
+        val = match.group(2) if match.group(2) is not None else (
+            match.group(3) if match.group(3) is not None else (match.group(4) or "")
+        )
+        attrs[key] = html.unescape(val).strip()
+    return attrs
+
+
+def clean_image_url(raw_url: str | None, base_url: str = "") -> str:
+    """Valida y normaliza URLs https:// de imágenes, descartando trackers e iconos."""
+    if not raw_url or not isinstance(raw_url, str):
+        return ""
+    candidate = html.unescape(raw_url).strip()
+    if not candidate or any(ch.isspace() for ch in candidate):
+        return ""
+    if candidate.lower().startswith("data:"):
+        return ""
+    if candidate.startswith("//"):
+        candidate = f"https:{candidate}"
+    elif base_url and urlparse(candidate).scheme == "":
+        candidate = urljoin(base_url, candidate)
+    if len(candidate) > 1000:
+        return ""
+    if not is_valid_http_url(candidate):
+        return ""
+    if urlparse(candidate).scheme.lower() != "https":
+        return ""
+    if BAD_IMAGE_PATTERNS.search(candidate):
+        return ""
+    if SVG_EXT_RE.search(candidate) and SVG_ICON_NAME_RE.search(candidate):
+        return ""
+    return candidate
+
+
+def _extract_feed_image(entry: ET.Element, is_atom: bool, raw_html_parts: list[str], entry_url: str) -> str:
+    media_content: list[tuple[int, str]] = []
+    media_thumbs: list[tuple[int, str]] = []
+    enclosures: list[str] = []
+
+    for elem in entry.iter():
+        ename = local_name(elem.tag)
+        attrib = elem.attrib or {}
+        if ename == "content" and attrib.get("url"):
+            medium = (attrib.get("medium") or "").lower()
+            ctype = (attrib.get("type") or "").lower()
+            raw_u = attrib.get("url") or ""
+            is_img = medium == "image" or ctype.startswith("image/") or bool(IMAGE_EXT_RE.search(raw_u))
+            if not is_img:
+                continue
+            width = _parse_int_attr(attrib.get("width"))
+            if width is not None and width < 200:
+                continue
+            cleaned = clean_image_url(raw_u, entry_url)
+            if cleaned:
+                media_content.append((width or 0, cleaned))
+        elif ename == "thumbnail" and attrib.get("url"):
+            width = _parse_int_attr(attrib.get("width"))
+            if width is not None and width < 160:
+                continue
+            cleaned = clean_image_url(attrib.get("url"), entry_url)
+            if cleaned:
+                media_thumbs.append((width or 0, cleaned))
+        elif not is_atom and ename == "enclosure":
+            ctype = (attrib.get("type") or "").lower()
+            if ctype.startswith("image/"):
+                cleaned = clean_image_url(attrib.get("url"), entry_url)
+                if cleaned:
+                    enclosures.append(cleaned)
+        elif is_atom and ename == "link":
+            rel = (attrib.get("rel") or "").lower()
+            ctype = (attrib.get("type") or "").lower()
+            if rel == "enclosure" and ctype.startswith("image/"):
+                cleaned = clean_image_url(attrib.get("href"), entry_url)
+                if cleaned:
+                    enclosures.append(cleaned)
+
+    if media_content:
+        media_content.sort(key=lambda pair: pair[0], reverse=True)
+        return media_content[0][1]
+    if media_thumbs:
+        media_thumbs.sort(key=lambda pair: pair[0], reverse=True)
+        return media_thumbs[0][1]
+    if enclosures:
+        return enclosures[0]
+
+    for raw_html in raw_html_parts:
+        if not raw_html:
+            continue
+        decoded = html.unescape(raw_html)
+        for img_match in IMG_TAG_RE.finditer(decoded):
+            attrs = _parse_tag_attrs(img_match.group(1))
+            w = _parse_int_attr(attrs.get("width"))
+            h = _parse_int_attr(attrs.get("height"))
+            if (w is not None and w < 120) or (h is not None and h < 80):
+                continue
+            cleaned = clean_image_url(attrs.get("src"), entry_url)
+            if cleaned:
+                return cleaned
+    return ""
+
+
+def extract_og_image_from_html(html_text: str, page_url: str) -> str:
+    """Extrae og:image / twitter:image desde el <head> HTML público."""
+    if not html_text:
+        return ""
+    head_end = html_text.lower().find("</head>")
+    head_slice = html_text[:head_end] if head_end != -1 else html_text[:OG_FETCH_MAX_BYTES]
+    by_key: dict[str, list[str]] = {}
+    for match in META_TAG_RE.finditer(head_slice):
+        attrs = _parse_tag_attrs(match.group(1))
+        key = (attrs.get("property") or attrs.get("name") or "").lower()
+        content = attrs.get("content") or ""
+        if key in {"og:image:secure_url", "og:image", "twitter:image", "twitter:image:src"} and content:
+            by_key.setdefault(key, []).append(content)
+    for pref in ("og:image:secure_url", "og:image", "twitter:image", "twitter:image:src"):
+        for raw_val in by_key.get(pref, []):
+            cleaned = clean_image_url(raw_val, page_url)
+            if cleaned:
+                return cleaned
+    return ""
+
+
+def fetch_og_image(article_url: str, timeout: int = OG_FETCH_TIMEOUT_SEC) -> str:
+    """Lee hasta 64 KB de un artículo abierto para extraer su og:image público."""
+    if not is_valid_http_url(article_url):
+        return ""
+    if bare_domain(article_url) in PAYWALLED_DOMAINS:
+        return ""
+    req = urllib.request.Request(
+        article_url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        ctype = (resp.headers.get("Content-Type") or "").lower()
+        if ctype and "html" not in ctype:
+            return ""
+        raw_bytes = resp.read(OG_FETCH_MAX_BYTES)
+        final_url = resp.geturl() or article_url
+    return extract_og_image_from_html(raw_bytes.decode("utf-8", errors="ignore"), final_url)
+
+
+def enrich_candidate_images(candidates: list[dict[str, Any]]) -> int:
+    """Completa imageUrl leyendo og:image solo en candidatos abiertos sin miniatura RSS."""
+    total_with_img = 0
+    for cand in candidates:
+        existing = clean_image_url(cand.get("imageUrl"))
+        if existing:
+            cand["imageUrl"] = existing
+            cand.setdefault("imageSource", cand["source"])
+            total_with_img += 1
+            continue
+        target_url = ""
+        target_source = cand["source"]
+        if cand.get("paywalled") or bare_domain(cand["url"]) in PAYWALLED_DOMAINS:
+            target_url = str(cand.get("_open_image_fallback_url") or "")
+            target_source = str(cand.get("_open_image_fallback_source") or cand["source"])
+        else:
+            target_url = str(cand.get("url") or "")
+        if not target_url or bare_domain(target_url) in PAYWALLED_DOMAINS:
+            continue
+        try:
+            og_url = fetch_og_image(target_url)
+        except Exception:  # noqa: BLE001
+            og_url = ""
+        if og_url:
+            cand["imageUrl"] = og_url
+            cand["imageSource"] = target_source
+            total_with_img += 1
+    return total_with_img
+
+
 def parse_feed_xml(xml_bytes: bytes, source_name: str, default_paywalled: bool = False) -> list[dict[str, Any]]:
     """Parsea un feed RSS 2.0 o Atom y devuelve candidatos normalizados."""
     try:
@@ -283,6 +488,7 @@ def parse_feed_xml(xml_bytes: bytes, source_name: str, default_paywalled: bool =
             link = ""
             date_str = ""
             summary = ""
+            raw_html_parts: list[str] = []
             for child in entry:
                 cname = local_name(child.tag)
                 if cname == "title" and not title:
@@ -290,16 +496,21 @@ def parse_feed_xml(xml_bytes: bytes, source_name: str, default_paywalled: bool =
                 elif cname == "link":
                     rel = (child.attrib.get("rel") or "alternate").lower()
                     href = (child.attrib.get("href") or "").strip()
-                    if href and (rel == "alternate" or not link):
+                    if href and (rel == "alternate" or not link) and rel != "enclosure":
                         link = href
                 elif cname in {"published", "updated"}:
                     val = "".join(child.itertext()).strip()
                     if val and (cname == "published" or not date_str):
                         date_str = val
-                elif cname in {"summary", "content"} and not summary:
-                    summary = strip_html("".join(child.itertext()))
+                elif cname in {"summary", "content"} and not child.attrib.get("url"):
+                    raw_text = "".join(child.itertext())
+                    if raw_text:
+                        raw_html_parts.append(raw_text)
+                    if not summary:
+                        summary = strip_html(raw_text)
             parsed_date = parse_any_date(date_str)
             if title and link and parsed_date:
+                img_url = _extract_feed_image(entry, True, raw_html_parts, link)
                 entries.append({
                     "title": title,
                     "url": link,
@@ -309,6 +520,7 @@ def parse_feed_xml(xml_bytes: bytes, source_name: str, default_paywalled: bool =
                     "urlSource": "direct",
                     "paywalled": default_paywalled or bare_domain(link) in PAYWALLED_DOMAINS,
                     "priority": 1,
+                    "imageUrl": img_url,
                 })
     else:
         # RSS 2.0 / RDF
@@ -319,6 +531,7 @@ def parse_feed_xml(xml_bytes: bytes, source_name: str, default_paywalled: bool =
             link = ""
             date_str = ""
             summary = ""
+            raw_html_parts = []
             for child in item:
                 cname = local_name(child.tag)
                 if cname == "title" and not title:
@@ -327,10 +540,15 @@ def parse_feed_xml(xml_bytes: bytes, source_name: str, default_paywalled: bool =
                     link = "".join(child.itertext()).strip()
                 elif cname in {"pubdate", "date", "published", "updated"} and not date_str:
                     date_str = "".join(child.itertext()).strip()
-                elif cname in {"description", "encoded", "summary"} and not summary:
-                    summary = strip_html("".join(child.itertext()))
+                elif cname in {"description", "encoded", "summary"}:
+                    raw_text = "".join(child.itertext())
+                    if raw_text:
+                        raw_html_parts.append(raw_text)
+                    if not summary:
+                        summary = strip_html(raw_text)
             parsed_date = parse_any_date(date_str)
             if title and link and parsed_date:
+                img_url = _extract_feed_image(item, False, raw_html_parts, link)
                 entries.append({
                     "title": title,
                     "url": link,
@@ -340,6 +558,7 @@ def parse_feed_xml(xml_bytes: bytes, source_name: str, default_paywalled: bool =
                     "urlSource": "direct",
                     "paywalled": default_paywalled or bare_domain(link) in PAYWALLED_DOMAINS,
                     "priority": 1,
+                    "imageUrl": img_url,
                 })
 
     return entries
@@ -366,6 +585,8 @@ def parse_hf_daily_papers(payload_bytes: bytes, source_name: str, limit: int = 8
             continue
         summary = strip_html(str(row.get("summary") or paper.get("summary") or ""))
         upvotes = int(paper.get("upvotes") or row.get("upvotes") or 0)
+        raw_thumb = row.get("thumbnail") or paper.get("thumbnail") or ""
+        img_url = clean_image_url(str(raw_thumb), "https://huggingface.co/") if raw_thumb else ""
         parsed.append({
             "title": title,
             "url": f"https://huggingface.co/papers/{paper_id}",
@@ -376,6 +597,7 @@ def parse_hf_daily_papers(payload_bytes: bytes, source_name: str, limit: int = 8
             "paywalled": False,
             "priority": 2,
             "upvotes": upvotes,
+            "imageUrl": img_url,
         })
 
     parsed.sort(key=lambda item: (item.get("upvotes", 0), item["date"]), reverse=True)
@@ -556,6 +778,11 @@ def filter_and_select_candidates(
             best_open = matches[0][1]
             cand["openSources"] = [{"name": best_open["source"], "url": best_open["url"]}]
             cand["coveredBy"] = [cand["source"], best_open["source"]] if best_open["source"] != cand["source"] else [cand["source"]]
+            if not clean_image_url(cand.get("imageUrl")) and clean_image_url(best_open.get("imageUrl")):
+                cand["imageUrl"] = clean_image_url(best_open["imageUrl"])
+                cand["imageSource"] = best_open["source"]
+            cand["_open_image_fallback_url"] = best_open["url"]
+            cand["_open_image_fallback_source"] = best_open["source"]
         else:
             cand["coveredBy"] = [cand["source"]]
 
@@ -886,8 +1113,8 @@ def assemble_digest(
         used_ids.add(item_id)
         cid_to_item_id[cid] = item_id
 
-        # Blindaje estricto: URL, fecha, fuente, paywall y openSources salen SIEMPRE del candidato verificado
-        items.append({
+        # Blindaje estricto: URL, fecha, fuente, paywall, openSources e imagen salen SIEMPRE del candidato verificado
+        item_entry: dict[str, Any] = {
             "id": item_id,
             "title": title,
             "source": cand["source"],
@@ -905,7 +1132,14 @@ def assemble_digest(
             "whyItMatters": why,
             "tags": tags,
             "openSources": list(cand["openSources"]),
-        })
+        }
+        verified_img = clean_image_url(cand.get("imageUrl"))
+        if verified_img:
+            item_entry["imageUrl"] = verified_img
+            item_entry["imageSource"] = str(cand.get("imageSource") or cand["source"])
+        cand.pop("_open_image_fallback_url", None)
+        cand.pop("_open_image_fallback_source", None)
+        items.append(item_entry)
 
     if not items:
         raise RuntimeError("Tras el ensamblado no quedó ningún artículo válido para la edición diaria.")
@@ -1032,6 +1266,11 @@ def main() -> int:
         action="store_true",
         help="Falla sin escribir la edición si el LLM no pudo curar/traducir los artículos.",
     )
+    parser.add_argument(
+        "--no-og-fetch",
+        action="store_true",
+        help="Omite la lectura remota de meta og:image en artículos abiertos sin miniatura RSS.",
+    )
     args = parser.parse_args()
 
     if args.date:
@@ -1078,6 +1317,12 @@ def main() -> int:
             file=sys.stderr,
         )
         return 0
+
+    if not args.no_og_fetch:
+        with_img = enrich_candidate_images(selected)
+    else:
+        with_img = sum(1 for c in selected if clean_image_url(c.get("imageUrl")))
+    print(f"IMAGES: {with_img}/{len(selected)} candidatos con imagen de origen verificada.")
 
     curated_by_cid, llm_subtitle, llm_top_cids, provider = curate_with_llm(selected, meta_date)
     print(f"LLM provider: {provider}")
