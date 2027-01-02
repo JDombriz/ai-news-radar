@@ -5,8 +5,92 @@
     <link>https://jdombriz.github.io/ai-news-radar/</link>
     <description>Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:23:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:11:09 +0000</lastBuildDate>
     <atom:link href="https://jdombriz.github.io/ai-news-radar/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Los modelos de IA redefinen lo trivial en el desarrollo de software</title>
+      <link>https://simonwillison.net/2027/Jan/2/trivial/</link>
+      <guid isPermaLink="false">2027-01-02-no-more-trivial-problems</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>Simon Willison reflexiona sobre cómo los modelos avanzados están transformando la programación tradicional. Al facilitar la creación de soluciones que antes requerían conocimientos específicos, la distinción clásica entre problemas sencillos y complejos queda desdibujada en el desarrollo de software.
+
+Por qué importa: Modifica las competencias esenciales del programador al transferir la implementación técnica rutinaria a agentes de código.
+
+Fuente: Simon Willison’s Weblog · Edición: 2027-01-02</description>
+    </item>
+    <item>
+      <title>Predicciones de Sebastian Raschka sobre el futuro de la IA para 2027</title>
+      <link>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</link>
+      <guid isPermaLink="false">2027-01-02-my-ai-predictions-for-2027</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
+      <category>Investigación y Papers</category>
+      <description>El investigador Sebastian Raschka publica su balance de previsiones anuales en torno a la inteligencia artificial de cara a 2027. La entrega da inicio al año analizando las perspectivas técnicas que marcarán la evolución del sector.
+
+Por qué importa: Permite anticipar debates metodológicos y avances técnicos procedentes de especialistas reconocidos en la comunidad investigadora.
+
+Fuente: Ahead of AI (Sebastian Raschka) · Edición: 2027-01-02</description>
+    </item>
+    <item>
+      <title>Plaud sufre una brecha de seguridad que compromete grabaciones y transcripciones de voz</title>
+      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+      <guid isPermaLink="false">2027-01-02-plaud-says-a-hacker-may-have-accessed-your-priva</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>La empresa de grabadoras con IA Plaud ha confirmado una filtración tras el acceso no autorizado de un atacante a sus servidores. El incidente podría haber dejado al descubierto grabaciones de audio completas, transcripciones y resúmenes generados por IA de conversaciones privadas.
+
+Por qué importa: Evidencia los riesgos críticos para la privacidad derivados de delegar el almacenamiento y procesado de audio confidencial en la nube.
+
+Fuente: The Verge AI · Edición: 2027-01-02</description>
+    </item>
+    <item>
+      <title>Anthropic envió por error títulos de chats de Claude y datos de ubicación a la plataforma Sift</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+      <guid isPermaLink="false">2027-01-02-anthropic-says-it-unintentionally-sent-chat-and</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+      <category>Seguridad y Regulación</category>
+      <description>Anthropic reconoció haber transmitido de forma involuntaria títulos de conversaciones de Claude y datos de ubicación al servicio antifraude Sift durante más de dos años. La tecnológica admitió públicamente que el proveedor externo no requería esta información para operar.
+
+Por qué importa: Demuestra debilidades en la gobernanza de datos y la fuga inadvertida de metadatos sensibles en proveedores de IA de primer nivel.
+
+Fuente: The Verge AI · Edición: 2027-01-02</description>
+    </item>
+    <item>
+      <title>Balance de 2026 en modelos de lenguaje: consolidación de agentes e hitos de mercado</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="false">2027-01-02-2026-in-llms-the-year-of-tools-in-a-loop</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+      <category>Hardware y Negocio</category>
+      <description>Simon Willison resume 2026 como un año decisivo para los modelos de lenguaje, marcado por la salida a bolsa de Anthropic y la madurez de los agentes. Además, subraya que la generación de código mediante IA se ha convertido en el estándar de la industria del software.
+
+Por qué importa: Constata la transición de los LLM desde meros asistentes conversacionales hacia plataformas operativas y rentables en producción.
+
+Fuente: Simon Willison’s Weblog · Edición: 2027-01-02</description>
+    </item>
+    <item>
+      <title>ABForge: un marco para diseñar estudios de ablación controlados mediante LLM</title>
+      <link>https://huggingface.co/papers/2612.49973</link>
+      <guid isPermaLink="false">2027-01-02-abforge-advancing-experimental-reasoning-in-llms</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Investigación y Papers</category>
+      <description>Investigadores presentan ABForge, un entorno de post-entrenamiento enfocado en el razonamiento experimental dentro de modelos de lenguaje. El sistema automatiza tanto la identificación de objetivos de ablación como la síntesis de experimentos controlados a partir de artículos científicos.
+
+Por qué importa: Acelera la validación rigurosa de hipótesis científicas al aislar con precisión qué componentes generan mejoras en un modelo.
+
+Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-02</description>
+    </item>
+    <item>
+      <title>Estrategias para recuperar el control del contenido en las redes sociales</title>
+      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+      <guid isPermaLink="false">2027-01-02-how-to-regain-control-of-your-feed-if-youre-stic</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+      <category>Agentes y Producto</category>
+      <description>TechCrunch analiza métodos prácticos para aquellos usuarios que prefieren no abandonar las redes sociales pero buscan reducir la sobrecarga de sus muros. El artículo detalla cómo configurar las aplicaciones para filtrar contenidos no deseados y reorganizar las recomendaciones algorítmicas.
+
+Por qué importa: Ofrece alternativas prácticas para combatir la fatiga informativa y limitar la influencia de algoritmos opacos de recomendación.
+
+Fuente: TechCrunch AI · Edición: 2027-01-02</description>
+    </item>
     <item>
       <title>Las tendencias en IA física transforman el trabajo, la defensa y las cadenas de suministro</title>
       <link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</link>
@@ -222,90 +306,6 @@ Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
 Por qué importa: Explora cómo aplicar modelos de mundo a series clínicas heterogéneas para generalizar mejor entre distintas tareas sanitarias.
 
 Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
-    </item>
-    <item>
-      <title>SkyCUA: marco de doble velocidad para acelerar agentes de uso del ordenador</title>
-      <link>https://huggingface.co/papers/2612.48821</link>
-      <guid isPermaLink="false">2026-12-31-skycua-towards-real-time-computer-use-agents</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>Generar una traza de razonamiento antes de cada clic penaliza gravemente la latencia de los agentes de uso del ordenador basados en VLM. SkyCUA plantea un marco de doble velocidad sobre un modelo base congelado que destila el estado oculto previo a la acción de un profesor lento para predecir clics en una sola pasada.
-
-Por qué importa: Reduce la latencia por paso en agentes de interfaz gráfica, clave para hacerlos viables en tareas interactivas reales.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
-    </item>
-    <item>
-      <title>Una grabación filtrada expone los augurios de Alexandr Wang sobre una sociedad sin trabajo humano</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
-      <guid isPermaLink="false">2026-12-31-metas-ai-chief-called-humans-stupid-and-predicte</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Seguridad y Regulación</category>
-      <description>Según una grabación obtenida por The New York Times y recogida por The Verge, Alexandr Wang —jefe de IA de Meta de 29 años— afirmó en un evento privado ante fundadores que la IA superará con claridad las capacidades humanas. Sus palabras despectivas hacia los humanos y su pronóstico de una sociedad post-IA sin empleo humano han generado controversia.
-
-Por qué importa: Reaviva el debate social y regulatorio sobre cómo las élites de los laboratorios de IA conciben el desplazamiento laboral futuro.
-
-Fuente: The Verge AI · Edición: 2026-12-31</description>
-    </item>
-    <item>
-      <title>WoRV-0: un VLM compacto de 9B para control robótico con memoria y razonamiento</title>
-      <link>https://huggingface.co/papers/2612.47164</link>
-      <guid isPermaLink="false">2026-12-31-worv-0-native-robot-control-with-memory-and-reas</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Open-Source y Herramientas</category>
-      <description>En RoboMME, GPT-6 Astra logra un 92,1 % de éxito zero-shot frente al 2,6-18,5 % de tres modelos abiertos evaluados para control robótico. WoRV-0 introduce un VLM compacto de 9B entrenado en simulación capaz de recordar evidencias ya no visibles, inferir reglas a partir de resultados previos y controlar el robot mediante texto.
-
-Por qué importa: Intenta cerrar la enorme brecha en robótica con memoria entre los modelos frontera propietarios y las alternativas abiertas.
-
-Fuente: Hugging Face Blog y Daily Papers · Edición: 2026-12-31</description>
-    </item>
-    <item>
-      <title>Cómo desactivar las ventanas emergentes de Gemini en Google Docs</title>
-      <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
-      <guid isPermaLink="false">2026-12-31-how-to-get-the-ai-pop-ups-in-your-google-docs-to</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Agentes y Producto</category>
-      <description>TechCrunch publica una guía práctica paso a paso para deshabilitar los avisos intrusivos de redacción con Gemini dentro de Google Docs. El artículo responde a la molestia habitual entre usuarios que prefieren editar documentos sin sugerencias emergentes constantes de IA.
-
-Por qué importa: Refleja la fatiga creciente ante la integración agresiva de asistentes de IA en herramientas ofimáticas cotidianas.
-
-Fuente: TechCrunch AI · Edición: 2026-12-31</description>
-    </item>
-    <item>
-      <title>El CEO de XPeng prevé que sus robots humanoides superen en beneficio a sus coches</title>
-      <link>https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/</link>
-      <guid isPermaLink="false">2026-12-31-xpeng-ceo-says-humanoid-robots-could-become-more</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Hardware y Negocio</category>
-      <description>El fundador y consejero delegado de XPeng, He Xiaopeng, declaró a TechCrunch que espera que la división de robótica humanoide de la compañía genere más beneficios que su negocio automovilístico. Según sus previsiones, ese punto de inflexión podría llegar en un plazo de tres a cuatro años.
-
-Por qué importa: Confirma el giro estratégico de fabricantes de vehículos eléctricos hacia la robótica física como motor principal de márgenes.
-
-Fuente: TechCrunch AI · Edición: 2026-12-31</description>
-    </item>
-    <item>
-      <title>Las mayores apuestas de Nvidia en startups desde 2023, de laboratorios a robótica</title>
-      <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
-      <guid isPermaLink="false">2026-12-31-nvidias-biggest-startup-bets-since-2023-from-ai</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Hardware y Negocio</category>
-      <description>En los últimos años Nvidia ha aprovechado su crecimiento extraordinario para invertir en más de un centenar de startups de inteligencia artificial. TechCrunch repasa las mayores operaciones realizadas desde 2023 por el gigante de los semiconductores, abarcando desde laboratorios de modelos hasta empresas de robótica.
-
-Por qué importa: Mapea cómo Nvidia consolida demanda futura y ventaja estratégica más allá de la venta directa de aceleradores.
-
-Fuente: TechCrunch AI · Edición: 2026-12-31</description>
-    </item>
-    <item>
-      <title>Inversores y fundadores prevén en 2027 una IA más barata de usar y más cara de construir</title>
-      <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</link>
-      <guid isPermaLink="false">2026-12-31-ai-will-get-cheaper-to-use-and-pricier-to-build</guid>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Hardware y Negocio</category>
-      <description>Inversores y fundadores consultados por TechCrunch anticipan para 2027 un abaratamiento de la inteligencia por token, una consolidación de la infraestructura y mayor presión sobre el poder de fijación de precios de los laboratorios frontera. Esta pinza redefinirá la competencia y el destino del capital.
-
-Por qué importa: Apunta a un entorno favorable para aplicaciones que consumen API, mientras exige mucho más capital para entrenar modelos base.
-
-Fuente: TechCrunch AI · Edición: 2026-12-31</description>
     </item>
   </channel>
 </rss>

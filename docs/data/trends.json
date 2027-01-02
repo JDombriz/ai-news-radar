@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T16:23:14Z",
-  "editionsCount": 8,
-  "totalItems": 121,
+  "updatedAt": "2027-01-02T10:11:09Z",
+  "editionsCount": 9,
+  "totalItems": 128,
   "dailyVolume": [
     {
       "id": "2026-12-18",
@@ -113,24 +113,36 @@
         "Modelos y Lanzamientos": 1,
         "Investigación y Papers": 3
       }
+    },
+    {
+      "id": "2027-01-02",
+      "date": "2027-01-02",
+      "dateDisplay": "2 de enero de 2027",
+      "total": 7,
+      "categories": {
+        "Agentes y Producto": 2,
+        "Investigación y Papers": 2,
+        "Seguridad y Regulación": 2,
+        "Hardware y Negocio": 1
+      }
     }
   ],
   "categoryTotals": {
-    "Seguridad y Regulación": 28,
-    "Investigación y Papers": 23,
-    "Hardware y Negocio": 21,
-    "Agentes y Producto": 20,
+    "Seguridad y Regulación": 30,
+    "Investigación y Papers": 25,
+    "Agentes y Producto": 22,
+    "Hardware y Negocio": 22,
     "Open-Source y Herramientas": 17,
     "Modelos y Lanzamientos": 12
   },
   "sourceTotals": {
-    "Hugging Face Blog y Daily Papers": 32,
-    "The Verge AI": 22,
-    "Simon Willison’s Weblog": 17,
-    "TechCrunch AI": 12,
+    "Hugging Face Blog y Daily Papers": 33,
+    "The Verge AI": 24,
+    "Simon Willison’s Weblog": 19,
+    "TechCrunch AI": 13,
     "VentureBeat AI": 9,
     "Ars Technica AI": 7,
-    "Ahead of AI (Sebastian Raschka)": 3,
+    "Ahead of AI (Sebastian Raschka)": 4,
     "MIT Technology Review AI": 3,
     "WIRED": 2,
     "DeepLearning.AI (The Batch)": 2,
@@ -156,9 +168,9 @@
   "topTags": [
     {
       "tag": "Anthropic",
-      "count": 11,
-      "editionsCount": 5,
-      "inLatest": false,
+      "count": 13,
+      "editionsCount": 6,
+      "inLatest": true,
       "isNewInLatest": false
     },
     {
@@ -173,6 +185,13 @@
       "count": 10,
       "editionsCount": 6,
       "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Ciberseguridad",
+      "count": 10,
+      "editionsCount": 6,
+      "inLatest": true,
       "isNewInLatest": false
     },
     {
@@ -193,14 +212,7 @@
       "tag": "Robótica",
       "count": 9,
       "editionsCount": 5,
-      "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Ciberseguridad",
-      "count": 9,
-      "editionsCount": 5,
-      "inLatest": true,
+      "inLatest": false,
       "isNewInLatest": false
     },
     {
@@ -218,6 +230,13 @@
       "isNewInLatest": false
     },
     {
+      "tag": "Privacidad",
+      "count": 7,
+      "editionsCount": 3,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
       "tag": "Simon Willison",
       "count": 7,
       "editionsCount": 4,
@@ -225,72 +244,65 @@
       "isNewInLatest": false
     },
     {
-      "tag": "Meta",
-      "count": 6,
-      "editionsCount": 5,
-      "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
       "tag": "Seguridad",
-      "count": 6,
-      "editionsCount": 4,
+      "count": 7,
+      "editionsCount": 5,
       "inLatest": true,
       "isNewInLatest": false
     }
   ],
   "emergingTags": [
     {
-      "tag": "Agentes IA",
+      "tag": "Desarrollo de software",
       "count": 2,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Agentes Autónomos",
+      "tag": "ABForge",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Automatización",
+      "tag": "Agentes de IA",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Banyan",
+      "tag": "Algoritmos",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Bienestar",
+      "tag": "Brecha de datos",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Bots",
+      "tag": "Estudios de ablación",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Brecha de Datos",
+      "tag": "Gestión digital",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Cadenas de Suministro",
+      "tag": "LLM",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,

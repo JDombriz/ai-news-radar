@@ -1,0 +1,301 @@
+{
+  "schemaVersion": "2.0",
+  "editionType": "daily",
+  "meta": {
+    "id": "2027-01-02",
+    "title": "AI & WIRED News Radar",
+    "subtitle": "Brechas de seguridad en Plaud y filtraciones de datos en Anthropic marcan la actualidad de la IA.",
+    "date": "2027-01-02",
+    "dateDisplay": "2 de enero de 2027",
+    "sourcesConfigured": [
+      "WIRED",
+      "Google DeepMind (Blog Oficial)",
+      "VentureBeat AI",
+      "Ars Technica AI",
+      "The Verge AI",
+      "MIT Technology Review AI",
+      "Simon Willison’s Weblog",
+      "Ahead of AI (Sebastian Raschka)",
+      "Import AI (Jack Clark)",
+      "Hugging Face Blog y Daily Papers"
+    ],
+    "sourcesStatus": [
+      {
+        "name": "WIRED",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "note": "Artículos recientes omitidos por muro de pago sin fuente abierta coincidente verificada.",
+        "lastSeenDate": "2026-12-31"
+      },
+      {
+        "name": "Google DeepMind (Blog Oficial)",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "note": "Sin nuevas publicaciones verificadas dentro de la ventana de frescura.",
+        "lastSeenDate": "2026-12-27"
+      },
+      {
+        "name": "VentureBeat AI",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "note": "Sin nuevas publicaciones verificadas dentro de la ventana de frescura.",
+        "lastSeenDate": "2026-12-29"
+      },
+      {
+        "name": "Ars Technica AI",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "note": "Sin nuevas publicaciones verificadas dentro de la ventana de frescura.",
+        "lastSeenDate": "2027-01-01"
+      },
+      {
+        "name": "The Verge AI",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 2,
+        "note": "2 artículo(s) verificados seleccionados para la edición del 2027-01-02.",
+        "lastSeenDate": "2027-01-01"
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "cadence": "daily",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "note": "Sin nuevas publicaciones verificadas dentro de la ventana de frescura.",
+        "lastSeenDate": "2026-12-24"
+      },
+      {
+        "name": "Simon Willison’s Weblog",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 2,
+        "note": "2 artículo(s) verificados seleccionados para la edición del 2027-01-02.",
+        "lastSeenDate": "2027-01-02"
+      },
+      {
+        "name": "Ahead of AI (Sebastian Raschka)",
+        "cadence": "weekly",
+        "status": "active",
+        "itemCount": 1,
+        "note": "1 artículo(s) verificados seleccionados para la edición del 2027-01-02.",
+        "lastSeenDate": "2027-01-02"
+      },
+      {
+        "name": "Import AI (Jack Clark)",
+        "cadence": "weekly",
+        "status": "no_new_edition",
+        "itemCount": 0,
+        "note": "Sin nuevas publicaciones verificadas dentro de la ventana de frescura.",
+        "lastSeenDate": "2026-12-07"
+      },
+      {
+        "name": "Hugging Face Blog y Daily Papers",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "note": "1 artículo(s) verificados seleccionados para la edición del 2027-01-02.",
+        "lastSeenDate": "2026-12-31"
+      },
+      {
+        "name": "TechCrunch AI",
+        "cadence": "daily",
+        "status": "active",
+        "itemCount": 1,
+        "note": "1 artículo(s) de refuerzo en abierto verificados.",
+        "lastSeenDate": "2027-01-01"
+      }
+    ],
+    "topStoryIds": [
+      "2027-01-02-plaud-says-a-hacker-may-have-accessed-your-priva",
+      "2027-01-02-anthropic-says-it-unintentionally-sent-chat-and",
+      "2027-01-02-2026-in-llms-the-year-of-tools-in-a-loop"
+    ]
+  },
+  "items": [
+    {
+      "id": "2027-01-02-no-more-trivial-problems",
+      "title": "Los modelos de IA redefinen lo trivial en el desarrollo de software",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Agentes y Producto",
+      "date": "2027-01-02",
+      "impact": "Contexto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Simon Willison reflexiona sobre cómo los modelos avanzados están transformando la programación tradicional. Al facilitar la creación de soluciones que antes requerían conocimientos específicos, la distinción clásica entre problemas sencillos y complejos queda desdibujada en el desarrollo de software.",
+      "whyItMatters": "Modifica las competencias esenciales del programador al transferir la implementación técnica rutinaria a agentes de código.",
+      "tags": [
+        "Programación",
+        "Agentes de código",
+        "Desarrollo de software"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2027-01-02-my-ai-predictions-for-2027",
+      "title": "Predicciones de Sebastian Raschka sobre el futuro de la IA para 2027",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "coveredBy": [
+        "Ahead of AI (Sebastian Raschka)"
+      ],
+      "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2027-01-02",
+      "impact": "Contexto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "El investigador Sebastian Raschka publica su balance de previsiones anuales en torno a la inteligencia artificial de cara a 2027. La entrega da inicio al año analizando las perspectivas técnicas que marcarán la evolución del sector.",
+      "whyItMatters": "Permite anticipar debates metodológicos y avances técnicos procedentes de especialistas reconocidos en la comunidad investigadora.",
+      "tags": [
+        "Sebastian Raschka",
+        "Predicciones IA",
+        "Tendencias 2027"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2027-01-02-plaud-says-a-hacker-may-have-accessed-your-priva",
+      "title": "Plaud sufre una brecha de seguridad que compromete grabaciones y transcripciones de voz",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2027-01-01",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "La empresa de grabadoras con IA Plaud ha confirmado una filtración tras el acceso no autorizado de un atacante a sus servidores. El incidente podría haber dejado al descubierto grabaciones de audio completas, transcripciones y resúmenes generados por IA de conversaciones privadas.",
+      "whyItMatters": "Evidencia los riesgos críticos para la privacidad derivados de delegar el almacenamiento y procesado de audio confidencial en la nube.",
+      "tags": [
+        "Plaud",
+        "Ciberseguridad",
+        "Privacidad",
+        "Brecha de datos"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2027-01-02-anthropic-says-it-unintentionally-sent-chat-and",
+      "title": "Anthropic envió por error títulos de chats de Claude y datos de ubicación a la plataforma Sift",
+      "source": "The Verge AI",
+      "coveredBy": [
+        "The Verge AI"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Seguridad y Regulación",
+      "date": "2027-01-01",
+      "impact": "Alto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Anthropic reconoció haber transmitido de forma involuntaria títulos de conversaciones de Claude y datos de ubicación al servicio antifraude Sift durante más de dos años. La tecnológica admitió públicamente que el proveedor externo no requería esta información para operar.",
+      "whyItMatters": "Demuestra debilidades en la gobernanza de datos y la fuga inadvertida de metadatos sensibles en proveedores de IA de primer nivel.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Privacidad",
+        "Sift",
+        "Seguridad"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2027-01-02-2026-in-llms-the-year-of-tools-in-a-loop",
+      "title": "Balance de 2026 en modelos de lenguaje: consolidación de agentes e hitos de mercado",
+      "source": "Simon Willison’s Weblog",
+      "coveredBy": [
+        "Simon Willison’s Weblog"
+      ],
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Hardware y Negocio",
+      "date": "2027-01-01",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Simon Willison resume 2026 como un año decisivo para los modelos de lenguaje, marcado por la salida a bolsa de Anthropic y la madurez de los agentes. Además, subraya que la generación de código mediante IA se ha convertido en el estándar de la industria del software.",
+      "whyItMatters": "Constata la transición de los LLM desde meros asistentes conversacionales hacia plataformas operativas y rentables en producción.",
+      "tags": [
+        "LLM",
+        "Agentes de IA",
+        "Anthropic",
+        "Desarrollo de software"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2027-01-02-abforge-advancing-experimental-reasoning-in-llms",
+      "title": "ABForge: un marco para diseñar estudios de ablación controlados mediante LLM",
+      "source": "Hugging Face Blog y Daily Papers",
+      "coveredBy": [
+        "Hugging Face Blog y Daily Papers"
+      ],
+      "url": "https://huggingface.co/papers/2612.49973",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Investigación y Papers",
+      "date": "2026-12-30",
+      "impact": "Medio",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "Investigadores presentan ABForge, un entorno de post-entrenamiento enfocado en el razonamiento experimental dentro de modelos de lenguaje. El sistema automatiza tanto la identificación de objetivos de ablación como la síntesis de experimentos controlados a partir de artículos científicos.",
+      "whyItMatters": "Acelera la validación rigurosa de hipótesis científicas al aislar con precisión qué componentes generan mejoras en un modelo.",
+      "tags": [
+        "Investigación",
+        "ABForge",
+        "Estudios de ablación",
+        "Razonamiento experimental"
+      ],
+      "openSources": []
+    },
+    {
+      "id": "2027-01-02-how-to-regain-control-of-your-feed-if-youre-stic",
+      "title": "Estrategias para recuperar el control del contenido en las redes sociales",
+      "source": "TechCrunch AI",
+      "coveredBy": [
+        "TechCrunch AI"
+      ],
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "urlSource": "direct",
+      "urlVerified": true,
+      "category": "Agentes y Producto",
+      "date": "2027-01-01",
+      "impact": "Contexto",
+      "isUpdate": false,
+      "updateNote": "",
+      "paywalled": false,
+      "summary": "TechCrunch analiza métodos prácticos para aquellos usuarios que prefieren no abandonar las redes sociales pero buscan reducir la sobrecarga de sus muros. El artículo detalla cómo configurar las aplicaciones para filtrar contenidos no deseados y reorganizar las recomendaciones algorítmicas.",
+      "whyItMatters": "Ofrece alternativas prácticas para combatir la fatiga informativa y limitar la influencia de algoritmos opacos de recomendación.",
+      "tags": [
+        "Redes sociales",
+        "Algoritmos",
+        "Gestión digital",
+        "Productividad"
+      ],
+      "openSources": []
+    }
+  ]
+}
