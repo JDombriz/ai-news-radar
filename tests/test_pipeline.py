@@ -212,6 +212,29 @@ class TestTemplateInvariants(unittest.TestCase):
         width, height = struct.unpack(">II", header[16:24])
         self.assertEqual((width, height), (1200, 630), f"Unexpected og-card.png size: {(width, height)}")
 
+    def test_v5_preview_invariants(self) -> None:
+        v5_dir = REPO_ROOT / "docs" / "v5"
+        html_path = v5_dir / "index.html"
+        css_path = v5_dir / "styles.css"
+        js_path = v5_dir / "app.js"
+        for p in (html_path, css_path, js_path):
+            self.assertTrue(p.exists(), f"Missing v5 preview file: {p}")
+        html = html_path.read_text(encoding="utf-8")
+        css = css_path.read_text(encoding="utf-8")
+        js = js_path.read_text(encoding="utf-8")
+        first_tab_idx = html.find('class="suite-tab')
+        self.assertGreater(first_tab_idx, 0, "Missing .suite-tab in v5 index.html")
+        first_tab_chunk = html[first_tab_idx : first_tab_idx + 120]
+        self.assertIn(">Hub<", first_tab_chunk, "Hub must be the first .suite-tab in v5 index.html")
+        self.assertIn("ai-radar-suite-theme", html)
+        self.assertIn("ai-radar-suite-theme", js)
+        self.assertIn("☀", html)
+        self.assertIn("☀", js)
+        self.assertIn("☾", js)
+        self.assertIn("--accent: #E86A58", css)
+        self.assertIn("initSuitePulse", js)
+        self.assertIn('referrerpolicy="no-referrer"', js)
+
 
 if __name__ == "__main__":
     unittest.main()
