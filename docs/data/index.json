@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:11:09Z",
+  "updatedAt": "2027-01-02T10:32:48Z",
   "repoUrl": "https://github.com/JDombriz/ai-news-radar",
   "pagesUrl": "https://jdombriz.github.io/ai-news-radar/",
   "latestDaily": "2027-01-02",
@@ -12,7 +12,7 @@
       "title": "AI & WIRED News Radar",
       "path": "data/daily/2027-01-02.json",
       "itemCount": 7,
-      "topTitle": "Plaud sufre una brecha de seguridad que compromete grabaciones y transcripciones de voz"
+      "topTitle": "Plaud sufre una brecha de seguridad que expone grabaciones privadas"
     },
     {
       "id": "2027-01-01",

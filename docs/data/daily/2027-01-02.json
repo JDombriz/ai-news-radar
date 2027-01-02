@@ -4,7 +4,7 @@
   "meta": {
     "id": "2027-01-02",
     "title": "AI & WIRED News Radar",
-    "subtitle": "Brechas de seguridad en Plaud y filtraciones de datos en Anthropic marcan la actualidad de la IA.",
+    "subtitle": "Graves brechas de seguridad y privacidad en Plaud y Anthropic marcan la actualidad de la IA.",
     "date": "2027-01-02",
     "dateDisplay": "2 de enero de 2027",
     "sourcesConfigured": [
@@ -31,10 +31,9 @@
       {
         "name": "Google DeepMind (Blog Oficial)",
         "cadence": "daily",
-        "status": "no_new_edition",
+        "status": "error",
         "itemCount": 0,
-        "note": "Sin nuevas publicaciones verificadas dentro de la ventana de frescura.",
-        "lastSeenDate": "2026-12-27"
+        "note": "No se pudo leer el feed: https://deepmind.google/blog/rss.xml: XML inválido: not well-formed (invalid token): line 1, column 0"
       },
       {
         "name": "VentureBeat AI",
@@ -118,7 +117,7 @@
   "items": [
     {
       "id": "2027-01-02-no-more-trivial-problems",
-      "title": "Los modelos de IA redefinen lo trivial en el desarrollo de software",
+      "title": "El impacto de los modelos avanzados en la programación actual",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -128,22 +127,23 @@
       "urlVerified": true,
       "category": "Agentes y Producto",
       "date": "2027-01-02",
-      "impact": "Contexto",
+      "impact": "Medio",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Simon Willison reflexiona sobre cómo los modelos avanzados están transformando la programación tradicional. Al facilitar la creación de soluciones que antes requerían conocimientos específicos, la distinción clásica entre problemas sencillos y complejos queda desdibujada en el desarrollo de software.",
-      "whyItMatters": "Modifica las competencias esenciales del programador al transferir la implementación técnica rutinaria a agentes de código.",
+      "summary": "La llegada de modelos de inteligencia artificial avanzados redefine el concepto de desarrollo de software. Tareas que antes requerían conocimientos complejos ahora se resuelven con facilidad mediante agentes de código.",
+      "whyItMatters": "Modifica de forma drástica las expectativas y los flujos de trabajo tradicionales en la ingeniería de software.",
       "tags": [
         "Programación",
-        "Agentes de código",
-        "Desarrollo de software"
+        "Agentes",
+        "Desarrollo",
+        "IA"
       ],
       "openSources": []
     },
     {
       "id": "2027-01-02-my-ai-predictions-for-2027",
-      "title": "Predicciones de Sebastian Raschka sobre el futuro de la IA para 2027",
+      "title": "Predicciones y perspectivas sobre inteligencia artificial para 2027",
       "source": "Ahead of AI (Sebastian Raschka)",
       "coveredBy": [
         "Ahead of AI (Sebastian Raschka)"
@@ -151,24 +151,27 @@
       "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Investigación y Papers",
+      "category": "Hardware y Negocio",
       "date": "2027-01-02",
       "impact": "Contexto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "El investigador Sebastian Raschka publica su balance de previsiones anuales en torno a la inteligencia artificial de cara a 2027. La entrega da inicio al año analizando las perspectivas técnicas que marcarán la evolución del sector.",
-      "whyItMatters": "Permite anticipar debates metodológicos y avances técnicos procedentes de especialistas reconocidos en la comunidad investigadora.",
+      "summary": "Un análisis inicial sobre las expectativas y tendencias que marcarán el desarrollo de la inteligencia artificial durante el año 2027. Se evalúan los principales retos tecnológicos y comerciales del sector.",
+      "whyItMatters": "Ofrece una visión orientativa sobre las prioridades estratégicas de la industria para el nuevo año.",
       "tags": [
-        "Sebastian Raschka",
-        "Predicciones IA",
-        "Tendencias 2027"
+        "Tendencias",
+        "Predicciones",
+        "Negocio",
+        "IA"
       ],
-      "openSources": []
+      "openSources": [],
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!j4-T!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5261aed-b4f8-4b1d-afd8-922cb822437e_3000x3000.png",
+      "imageSource": "Ahead of AI (Sebastian Raschka)"
     },
     {
       "id": "2027-01-02-plaud-says-a-hacker-may-have-accessed-your-priva",
-      "title": "Plaud sufre una brecha de seguridad que compromete grabaciones y transcripciones de voz",
+      "title": "Plaud sufre una brecha de seguridad que expone grabaciones privadas",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -182,19 +185,21 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "La empresa de grabadoras con IA Plaud ha confirmado una filtración tras el acceso no autorizado de un atacante a sus servidores. El incidente podría haber dejado al descubierto grabaciones de audio completas, transcripciones y resúmenes generados por IA de conversaciones privadas.",
-      "whyItMatters": "Evidencia los riesgos críticos para la privacidad derivados de delegar el almacenamiento y procesado de audio confidencial en la nube.",
+      "summary": "La popular marca de grabadoras de voz con IA, Plaud, ha sufrido una brecha de seguridad. Un atacante ha podido acceder a grabaciones, transcripciones y resúmenes de conversaciones privadas de los usuarios.",
+      "whyItMatters": "Pone de relieve los riesgos críticos de privacidad asociados al almacenamiento de datos de voz en dispositivos de IA.",
       "tags": [
-        "Plaud",
-        "Ciberseguridad",
+        "Seguridad",
         "Privacidad",
-        "Brecha de datos"
+        "Brecha de datos",
+        "Plaud"
       ],
-      "openSources": []
+      "openSources": [],
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "imageSource": "The Verge AI"
     },
     {
       "id": "2027-01-02-anthropic-says-it-unintentionally-sent-chat-and",
-      "title": "Anthropic envió por error títulos de chats de Claude y datos de ubicación a la plataforma Sift",
+      "title": "Anthropic admite haber enviado datos de chat y ubicación a terceros",
       "source": "The Verge AI",
       "coveredBy": [
         "The Verge AI"
@@ -208,20 +213,21 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Anthropic reconoció haber transmitido de forma involuntaria títulos de conversaciones de Claude y datos de ubicación al servicio antifraude Sift durante más de dos años. La tecnológica admitió públicamente que el proveedor externo no requería esta información para operar.",
-      "whyItMatters": "Demuestra debilidades en la gobernanza de datos y la fuga inadvertida de metadatos sensibles en proveedores de IA de primer nivel.",
+      "summary": "Anthropic reconoció que compartió de forma involuntaria títulos de chats de Claude y datos de ubicación con la plataforma antifraude Sift durante más de dos años. La compañía admitió que Sift no requería dicha información.",
+      "whyItMatters": "Plantea interrogantes sobre el control interno y la gobernanza en la gestión de datos sensibles de los usuarios.",
       "tags": [
         "Anthropic",
-        "Claude",
         "Privacidad",
-        "Sift",
+        "Claude",
         "Seguridad"
       ],
-      "openSources": []
+      "openSources": [],
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageSource": "The Verge AI"
     },
     {
       "id": "2027-01-02-2026-in-llms-the-year-of-tools-in-a-loop",
-      "title": "Balance de 2026 en modelos de lenguaje: consolidación de agentes e hitos de mercado",
+      "title": "Balance de 2026 en grandes modelos de lenguaje y agentes autónomos",
       "source": "Simon Willison’s Weblog",
       "coveredBy": [
         "Simon Willison’s Weblog"
@@ -229,25 +235,27 @@
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "urlSource": "direct",
       "urlVerified": true,
-      "category": "Hardware y Negocio",
+      "category": "Modelos y Lanzamientos",
       "date": "2027-01-01",
-      "impact": "Medio",
+      "impact": "Alto",
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Simon Willison resume 2026 como un año decisivo para los modelos de lenguaje, marcado por la salida a bolsa de Anthropic y la madurez de los agentes. Además, subraya que la generación de código mediante IA se ha convertido en el estándar de la industria del software.",
-      "whyItMatters": "Constata la transición de los LLM desde meros asistentes conversacionales hacia plataformas operativas y rentables en producción.",
+      "summary": "El año 2026 consolidó los modelos de lenguaje y los agentes de software como herramientas comerciales clave. Con importantes hitos económicos y mejoras en la práctica de programación, el sector experimenta un crecimiento sin precedentes.",
+      "whyItMatters": "Resume la maduración comercial y operativa de la inteligencia artificial generativa en el tejido empresarial.",
       "tags": [
-        "LLM",
-        "Agentes de IA",
-        "Anthropic",
-        "Desarrollo de software"
+        "LLMs",
+        "Agentes",
+        "Industria",
+        "Desarrollo"
       ],
-      "openSources": []
+      "openSources": [],
+      "imageUrl": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+      "imageSource": "Simon Willison’s Weblog"
     },
     {
       "id": "2027-01-02-abforge-advancing-experimental-reasoning-in-llms",
-      "title": "ABForge: un marco para diseñar estudios de ablación controlados mediante LLM",
+      "title": "ABForge: un marco para optimizar el razonamiento experimental en LLMs",
       "source": "Hugging Face Blog y Daily Papers",
       "coveredBy": [
         "Hugging Face Blog y Daily Papers"
@@ -261,19 +269,21 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "Investigadores presentan ABForge, un entorno de post-entrenamiento enfocado en el razonamiento experimental dentro de modelos de lenguaje. El sistema automatiza tanto la identificación de objetivos de ablación como la síntesis de experimentos controlados a partir de artículos científicos.",
-      "whyItMatters": "Acelera la validación rigurosa de hipótesis científicas al aislar con precisión qué componentes generan mejoras en un modelo.",
+      "summary": "Presentación de ABForge, un marco de post-entrenamiento diseñado para automatizar y mejorar los estudios de ablación en la investigación con grandes modelos de lenguaje mediante la identificación de objetivos y síntesis de experimentos.",
+      "whyItMatters": "Facilita la validación científica rigurosa y automatizada de los componentes clave en arquitecturas de IA.",
       "tags": [
         "Investigación",
-        "ABForge",
-        "Estudios de ablación",
-        "Razonamiento experimental"
+        "LLMs",
+        "Metodología",
+        "Papers"
       ],
-      "openSources": []
+      "openSources": [],
+      "imageUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49973.png",
+      "imageSource": "Hugging Face Blog y Daily Papers"
     },
     {
       "id": "2027-01-02-how-to-regain-control-of-your-feed-if-youre-stic",
-      "title": "Estrategias para recuperar el control del contenido en las redes sociales",
+      "title": "Estrategias para recuperar el control de tus algoritmos en redes sociales",
       "source": "TechCrunch AI",
       "coveredBy": [
         "TechCrunch AI"
@@ -287,15 +297,16 @@
       "isUpdate": false,
       "updateNote": "",
       "paywalled": false,
-      "summary": "TechCrunch analiza métodos prácticos para aquellos usuarios que prefieren no abandonar las redes sociales pero buscan reducir la sobrecarga de sus muros. El artículo detalla cómo configurar las aplicaciones para filtrar contenidos no deseados y reorganizar las recomendaciones algorítmicas.",
-      "whyItMatters": "Ofrece alternativas prácticas para combatir la fatiga informativa y limitar la influencia de algoritmos opacos de recomendación.",
+      "summary": "Consejos prácticos para los usuarios que desean seguir utilizando plataformas de redes sociales pero buscan limpiar y reconfigurar sus algoritmos de recomendación para mejorar su experiencia digital.",
+      "whyItMatters": "Permite mitigar la fatiga digital y optimizar el consumo de contenidos personalizados.",
       "tags": [
         "Redes sociales",
         "Algoritmos",
-        "Gestión digital",
-        "Productividad"
+        "Bienestar digital"
       ],
-      "openSources": []
+      "openSources": [],
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+      "imageSource": "TechCrunch AI"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:11:09Z",
+  "updatedAt": "2027-01-02T10:32:48Z",
   "editionsCount": 9,
   "totalItems": 128,
   "dailyVolume": [
@@ -121,19 +121,20 @@
       "total": 7,
       "categories": {
         "Agentes y Producto": 2,
-        "Investigación y Papers": 2,
+        "Hardware y Negocio": 1,
         "Seguridad y Regulación": 2,
-        "Hardware y Negocio": 1
+        "Modelos y Lanzamientos": 1,
+        "Investigación y Papers": 1
       }
     }
   ],
   "categoryTotals": {
     "Seguridad y Regulación": 30,
-    "Investigación y Papers": 25,
+    "Investigación y Papers": 24,
     "Agentes y Producto": 22,
     "Hardware y Negocio": 22,
     "Open-Source y Herramientas": 17,
-    "Modelos y Lanzamientos": 12
+    "Modelos y Lanzamientos": 13
   },
   "sourceTotals": {
     "Hugging Face Blog y Daily Papers": 33,
@@ -168,8 +169,15 @@
   "topTags": [
     {
       "tag": "Anthropic",
-      "count": 13,
+      "count": 12,
       "editionsCount": 6,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Agentes",
+      "count": 11,
+      "editionsCount": 5,
       "inLatest": true,
       "isNewInLatest": false
     },
@@ -188,23 +196,9 @@
       "isNewInLatest": false
     },
     {
-      "tag": "Ciberseguridad",
-      "count": 10,
-      "editionsCount": 6,
-      "inLatest": true,
-      "isNewInLatest": false
-    },
-    {
       "tag": "Nvidia",
       "count": 9,
       "editionsCount": 5,
-      "inLatest": false,
-      "isNewInLatest": false
-    },
-    {
-      "tag": "Agentes",
-      "count": 9,
-      "editionsCount": 4,
       "inLatest": false,
       "isNewInLatest": false
     },
@@ -216,10 +210,24 @@
       "isNewInLatest": false
     },
     {
-      "tag": "Papers",
-      "count": 8,
-      "editionsCount": 3,
+      "tag": "Ciberseguridad",
+      "count": 9,
+      "editionsCount": 5,
       "inLatest": false,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Papers",
+      "count": 9,
+      "editionsCount": 4,
+      "inLatest": true,
+      "isNewInLatest": false
+    },
+    {
+      "tag": "Seguridad",
+      "count": 8,
+      "editionsCount": 5,
+      "inLatest": true,
       "isNewInLatest": false
     },
     {
@@ -242,39 +250,25 @@
       "editionsCount": 4,
       "inLatest": false,
       "isNewInLatest": false
-    },
-    {
-      "tag": "Seguridad",
-      "count": 7,
-      "editionsCount": 5,
-      "inLatest": true,
-      "isNewInLatest": false
     }
   ],
   "emergingTags": [
     {
-      "tag": "Desarrollo de software",
+      "tag": "IA",
       "count": 2,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "ABForge",
-      "count": 1,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
-      "tag": "Agentes de IA",
-      "count": 1,
-      "editionsCount": 1,
-      "inLatest": true,
-      "isNewInLatest": true
-    },
-    {
       "tag": "Algoritmos",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Bienestar digital",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
@@ -288,21 +282,28 @@
       "isNewInLatest": true
     },
     {
-      "tag": "Estudios de ablación",
+      "tag": "Metodología",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "Gestión digital",
+      "tag": "Plaud",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,
       "isNewInLatest": true
     },
     {
-      "tag": "LLM",
+      "tag": "Predicciones",
+      "count": 1,
+      "editionsCount": 1,
+      "inLatest": true,
+      "isNewInLatest": true
+    },
+    {
+      "tag": "Programación",
       "count": 1,
       "editionsCount": 1,
       "inLatest": true,

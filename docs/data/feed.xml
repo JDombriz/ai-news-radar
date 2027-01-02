@@ -5,89 +5,89 @@
     <link>https://jdombriz.github.io/ai-news-radar/</link>
     <description>Boletín diario y síntesis semanal curada de actualidad en Inteligencia Artificial y WIRED.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:11:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:32:48 +0000</lastBuildDate>
     <atom:link href="https://jdombriz.github.io/ai-news-radar/data/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Los modelos de IA redefinen lo trivial en el desarrollo de software</title>
+      <title>El impacto de los modelos avanzados en la programación actual</title>
       <link>https://simonwillison.net/2027/Jan/2/trivial/</link>
       <guid isPermaLink="false">2027-01-02-no-more-trivial-problems</guid>
       <pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
       <category>Agentes y Producto</category>
-      <description>Simon Willison reflexiona sobre cómo los modelos avanzados están transformando la programación tradicional. Al facilitar la creación de soluciones que antes requerían conocimientos específicos, la distinción clásica entre problemas sencillos y complejos queda desdibujada en el desarrollo de software.
+      <description>La llegada de modelos de inteligencia artificial avanzados redefine el concepto de desarrollo de software. Tareas que antes requerían conocimientos complejos ahora se resuelven con facilidad mediante agentes de código.
 
-Por qué importa: Modifica las competencias esenciales del programador al transferir la implementación técnica rutinaria a agentes de código.
+Por qué importa: Modifica de forma drástica las expectativas y los flujos de trabajo tradicionales en la ingeniería de software.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-02</description>
     </item>
     <item>
-      <title>Predicciones de Sebastian Raschka sobre el futuro de la IA para 2027</title>
+      <title>Predicciones y perspectivas sobre inteligencia artificial para 2027</title>
       <link>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</link>
       <guid isPermaLink="false">2027-01-02-my-ai-predictions-for-2027</guid>
       <pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
-      <category>Investigación y Papers</category>
-      <description>El investigador Sebastian Raschka publica su balance de previsiones anuales en torno a la inteligencia artificial de cara a 2027. La entrega da inicio al año analizando las perspectivas técnicas que marcarán la evolución del sector.
+      <category>Hardware y Negocio</category>
+      <description>Un análisis inicial sobre las expectativas y tendencias que marcarán el desarrollo de la inteligencia artificial durante el año 2027. Se evalúan los principales retos tecnológicos y comerciales del sector.
 
-Por qué importa: Permite anticipar debates metodológicos y avances técnicos procedentes de especialistas reconocidos en la comunidad investigadora.
+Por qué importa: Ofrece una visión orientativa sobre las prioridades estratégicas de la industria para el nuevo año.
 
 Fuente: Ahead of AI (Sebastian Raschka) · Edición: 2027-01-02</description>
     </item>
     <item>
-      <title>Plaud sufre una brecha de seguridad que compromete grabaciones y transcripciones de voz</title>
+      <title>Plaud sufre una brecha de seguridad que expone grabaciones privadas</title>
       <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
       <guid isPermaLink="false">2027-01-02-plaud-says-a-hacker-may-have-accessed-your-priva</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
       <category>Seguridad y Regulación</category>
-      <description>La empresa de grabadoras con IA Plaud ha confirmado una filtración tras el acceso no autorizado de un atacante a sus servidores. El incidente podría haber dejado al descubierto grabaciones de audio completas, transcripciones y resúmenes generados por IA de conversaciones privadas.
+      <description>La popular marca de grabadoras de voz con IA, Plaud, ha sufrido una brecha de seguridad. Un atacante ha podido acceder a grabaciones, transcripciones y resúmenes de conversaciones privadas de los usuarios.
 
-Por qué importa: Evidencia los riesgos críticos para la privacidad derivados de delegar el almacenamiento y procesado de audio confidencial en la nube.
+Por qué importa: Pone de relieve los riesgos críticos de privacidad asociados al almacenamiento de datos de voz en dispositivos de IA.
 
 Fuente: The Verge AI · Edición: 2027-01-02</description>
     </item>
     <item>
-      <title>Anthropic envió por error títulos de chats de Claude y datos de ubicación a la plataforma Sift</title>
+      <title>Anthropic admite haber enviado datos de chat y ubicación a terceros</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
       <guid isPermaLink="false">2027-01-02-anthropic-says-it-unintentionally-sent-chat-and</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
       <category>Seguridad y Regulación</category>
-      <description>Anthropic reconoció haber transmitido de forma involuntaria títulos de conversaciones de Claude y datos de ubicación al servicio antifraude Sift durante más de dos años. La tecnológica admitió públicamente que el proveedor externo no requería esta información para operar.
+      <description>Anthropic reconoció que compartió de forma involuntaria títulos de chats de Claude y datos de ubicación con la plataforma antifraude Sift durante más de dos años. La compañía admitió que Sift no requería dicha información.
 
-Por qué importa: Demuestra debilidades en la gobernanza de datos y la fuga inadvertida de metadatos sensibles en proveedores de IA de primer nivel.
+Por qué importa: Plantea interrogantes sobre el control interno y la gobernanza en la gestión de datos sensibles de los usuarios.
 
 Fuente: The Verge AI · Edición: 2027-01-02</description>
     </item>
     <item>
-      <title>Balance de 2026 en modelos de lenguaje: consolidación de agentes e hitos de mercado</title>
+      <title>Balance de 2026 en grandes modelos de lenguaje y agentes autónomos</title>
       <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
       <guid isPermaLink="false">2027-01-02-2026-in-llms-the-year-of-tools-in-a-loop</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
-      <category>Hardware y Negocio</category>
-      <description>Simon Willison resume 2026 como un año decisivo para los modelos de lenguaje, marcado por la salida a bolsa de Anthropic y la madurez de los agentes. Además, subraya que la generación de código mediante IA se ha convertido en el estándar de la industria del software.
+      <category>Modelos y Lanzamientos</category>
+      <description>El año 2026 consolidó los modelos de lenguaje y los agentes de software como herramientas comerciales clave. Con importantes hitos económicos y mejoras en la práctica de programación, el sector experimenta un crecimiento sin precedentes.
 
-Por qué importa: Constata la transición de los LLM desde meros asistentes conversacionales hacia plataformas operativas y rentables en producción.
+Por qué importa: Resume la maduración comercial y operativa de la inteligencia artificial generativa en el tejido empresarial.
 
 Fuente: Simon Willison’s Weblog · Edición: 2027-01-02</description>
     </item>
     <item>
-      <title>ABForge: un marco para diseñar estudios de ablación controlados mediante LLM</title>
+      <title>ABForge: un marco para optimizar el razonamiento experimental en LLMs</title>
       <link>https://huggingface.co/papers/2612.49973</link>
       <guid isPermaLink="false">2027-01-02-abforge-advancing-experimental-reasoning-in-llms</guid>
       <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
       <category>Investigación y Papers</category>
-      <description>Investigadores presentan ABForge, un entorno de post-entrenamiento enfocado en el razonamiento experimental dentro de modelos de lenguaje. El sistema automatiza tanto la identificación de objetivos de ablación como la síntesis de experimentos controlados a partir de artículos científicos.
+      <description>Presentación de ABForge, un marco de post-entrenamiento diseñado para automatizar y mejorar los estudios de ablación en la investigación con grandes modelos de lenguaje mediante la identificación de objetivos y síntesis de experimentos.
 
-Por qué importa: Acelera la validación rigurosa de hipótesis científicas al aislar con precisión qué componentes generan mejoras en un modelo.
+Por qué importa: Facilita la validación científica rigurosa y automatizada de los componentes clave en arquitecturas de IA.
 
 Fuente: Hugging Face Blog y Daily Papers · Edición: 2027-01-02</description>
     </item>
     <item>
-      <title>Estrategias para recuperar el control del contenido en las redes sociales</title>
+      <title>Estrategias para recuperar el control de tus algoritmos en redes sociales</title>
       <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
       <guid isPermaLink="false">2027-01-02-how-to-regain-control-of-your-feed-if-youre-stic</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
       <category>Agentes y Producto</category>
-      <description>TechCrunch analiza métodos prácticos para aquellos usuarios que prefieren no abandonar las redes sociales pero buscan reducir la sobrecarga de sus muros. El artículo detalla cómo configurar las aplicaciones para filtrar contenidos no deseados y reorganizar las recomendaciones algorítmicas.
+      <description>Consejos prácticos para los usuarios que desean seguir utilizando plataformas de redes sociales pero buscan limpiar y reconfigurar sus algoritmos de recomendación para mejorar su experiencia digital.
 
-Por qué importa: Ofrece alternativas prácticas para combatir la fatiga informativa y limitar la influencia de algoritmos opacos de recomendación.
+Por qué importa: Permite mitigar la fatiga digital y optimizar el consumo de contenidos personalizados.
 
 Fuente: TechCrunch AI · Edición: 2027-01-02</description>
     </item>
