@@ -91,6 +91,16 @@ El flujo [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.y
 - **Disparo manual (`workflow_dispatch`):** Permite indicar `date` (`YYYY-MM-DD`, vacío = hoy UTC), `force` (regenerar aunque exista) y `weekly` (generar la síntesis semanal ISO actual).
 - **Publicación y QA automático:** Reconstruye `index.json`, `feed.xml`, `search-index.json` y `trends.json`, valida todas las ediciones y la sintaxis JS de `docs/index.html`, hace commit en `docs/data` y despliega en GitHub Pages.
 
+### Retrasos conocidos del planificador `schedule` de GitHub Actions
+
+El workflow está activo y sano, pero la cola pública de `schedule` de GitHub Actions **no garantiza puntualidad** (especialmente en franjas concurridas como `06:00–06:30 UTC`). En operación real (30 dic – 1 ene), los crons diarios se han llegado a ejecutar con **~8–9 horas de retraso** (`14:36–15:12 UTC` / `15:36–16:12 CET`), y el mismo desfase afecta a los radares hermanos.
+
+- **Ejecución inmediata:** si necesitas la edición a primera hora sin esperar la cola, lánzala desde *Actions → Run workflow* o con:
+  ```bash
+  gh workflow run deploy-pages.yml --repo JDombriz/ai-news-radar --ref main -f date=$(date -u +%Y-%m-%d)
+  ```
+- **Sin duplicados ni gasto extra de cuota:** cuando GitHub Actions dispara más tarde el `schedule` del mismo día, `scripts/generate_daily.py` detecta que `docs/data/daily/YYYY-MM-DD.json` ya existe y omite la regeneración salvo que se pase `force=true`.
+
 ## Uso de los scripts
 
 ```bash
